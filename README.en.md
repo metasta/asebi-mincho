@@ -22,7 +22,7 @@ Set Asebi Mincho as your browser’s default font to use it wherever a site reli
 
 ### Kanji coverage and glyph selection
 
-Version 2.001 covers 12,101 kanji in total. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208.
+Version 2.002 covers 12,101 kanji in total. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. This version also uses I.Ming Seiji glyphs for 94 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji.
 
 Most kanji in this edition use glyphs from I.Ming Seiji v1.1. When adding or revising glyphs, this edition follows the published I.Ming Seiji selection criteria. [I.Ming Seiji v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) · [Selection criteria](https://github.com/epistularum/kanji-restoration#正字-criteria)
 
