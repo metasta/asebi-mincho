@@ -4,7 +4,7 @@
 
 馬酔木（あせび）明朝は、日本語を正字で組むための明朝体です。
 
-[フォントをダウンロード](https://github.com/metasta/asebi-mincho/releases)
+[書体を見る・試し書き](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [フォントをダウンロード](https://github.com/metasta/asebi-mincho/releases)
 
 ![『夢十夜』の横組みと『みだれ髪』の縦組みを総ルビで組んだ見本](asebi-specimen.png)
 

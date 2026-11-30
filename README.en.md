@@ -4,7 +4,7 @@
 
 Asebi Mincho is a Japanese serif typeface for setting text in traditional kanji forms.
 
-[Download the font](https://github.com/metasta/asebi-mincho/releases)
+[Specimens and live preview (Japanese)](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [Download the font](https://github.com/metasta/asebi-mincho/releases)
 
 ![Horizontal text from Ten Nights of Dreams and vertical text from Tangled Hair, both with ruby readings](asebi-specimen.png)
 
