@@ -22,9 +22,9 @@ Set Asebi Mincho as your browser’s default font to use it wherever a site reli
 
 ### Kanji coverage and glyph selection
 
-Version 2.005 covers 12,101 kanji in total. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. The horizontal glyphs for 93 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji, come from I.Ming Seiji. In vertical text, the Meiji, Taishō, Shōwa, Heisei, and Reiwa ligatures stack their two kanji.
+Version 2.006 covers 12,103 kanji in total, including the newly added 〇 and 仝. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. The horizontal glyphs for 93 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji, come from I.Ming Seiji. In vertical text, the Meiji, Taishō, Shōwa, Heisei, and Reiwa ligatures stack their two kanji.
 
-The font also includes 16 kanbun marks for reading Classical Chinese in Japanese. The corporation ligature ㍿ (株式會社) has glyphs for both horizontal and vertical text.
+The font also includes 16 kanbun marks for reading Classical Chinese in Japanese. The corporation ligature ㍿ (株式會社) has glyphs for both horizontal and vertical text. Asebi Mincho and all six Seiji fonts share a core repertoire of 844 characters, including kana, punctuation, Greek, and Cyrillic.
 
 Most kanji in this edition use glyphs from I.Ming Seiji v1.1. When adding or revising glyphs, this edition follows the published I.Ming Seiji selection criteria. [I.Ming Seiji v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) · [Selection criteria](https://github.com/epistularum/kanji-restoration#正字-criteria)
 
