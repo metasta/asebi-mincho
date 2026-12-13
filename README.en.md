@@ -22,7 +22,7 @@ Set Asebi Mincho as your browser’s default font to use it wherever a site reli
 
 ### Kanji coverage and glyph selection
 
-Version 2.006 covers 12,103 kanji in total, including the newly added 〇 and 仝. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. The horizontal glyphs for 93 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji, come from I.Ming Seiji. In vertical text, the Meiji, Taishō, Shōwa, Heisei, and Reiwa ligatures stack their two kanji.
+Version 2.007 covers 12,103 kanji, including 〇 and 仝. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. The horizontal glyphs for 93 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji, come from I.Ming Seiji. In vertical text, the Meiji, Taishō, Shōwa, Heisei, and Reiwa ligatures stack their two kanji.
 
 The font also includes 16 kanbun marks for reading Classical Chinese in Japanese. The corporation ligature ㍿ (株式會社) has glyphs for both horizontal and vertical text. Asebi Mincho and all six Seiji fonts share a core repertoire of 844 characters, including kana, punctuation, Greek, and Cyrillic.
 
@@ -48,7 +48,7 @@ These rules apply to the character sequences registered in the font. A line brea
 
 The following documents are in Japanese.
 
-- [Kanji coverage and Aozora Bunko character notes](docs/coverage.md)
+- [Character coverage](docs/coverage.md)
 - [Kanji glyph selection and review records](docs/glyph-differences.md)
 - [Contextual forms and ideographic variation sequences](docs/contextual-forms.md)
 - [Known issues and workarounds](docs/known-issues.md)
