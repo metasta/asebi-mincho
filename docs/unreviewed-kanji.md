@@ -198,14 +198,6 @@
 
 『康熙字典』所引『玉篇』は売る義を載せる。『古事記』の青空文庫版では校訂注が底本の神名にあった字として明示する。独立した音義と校訂注での字形を保ち、心偏と玄を持つ形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=怰>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001349/card51729.html>)・[漢語大字典2449頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2449>)
 
-<a name="u6166"></a>
-
-## 慦 `U+6166`　（再照合前）
-
-旧資料の採用字形　慦
-
-漢語大字典2507頁の『集韻』『類篇』引用には慎む義と悦ぶ義がある。青空文庫の本文の「なまじい」は日本語での用法。両用法に対して救と心を備えた採用形を残し、推薦形體表とも一致。 [漢語大字典2507頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2507>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000989/card350.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=慦>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=152>)
-
 <a name="u61da"></a>
 
 ## 懚 `U+61DA`　（再照合前）
