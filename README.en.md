@@ -4,61 +4,84 @@
 
 Asebi Mincho is a Japanese serif typeface for setting text in traditional kanji forms.
 
-[Specimens and live preview (Japanese)](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [Download the font](https://github.com/metasta/asebi-mincho/releases)
+[Try the font (Japanese)](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [Download](https://github.com/metasta/asebi-mincho/releases)
 
 ![Horizontal text from Ten Nights of Dreams and vertical text from Tangled Hair, both with ruby readings](asebi-specimen.png)
 
-[Natsume Sōseki, Ten Nights of Dreams, First Night](https://www.aozora.gr.jp/cards/000148/files/799_14972.html) · [Yosano Akiko, Tangled Hair](https://www.aozora.gr.jp/cards/000885/files/51307_47033.html)
+Horizontal text from [Natsume Sōseki’s *Ten Nights of Dreams*, First Night](https://www.aozora.gr.jp/cards/000148/files/799_14972.html)<br>
+Vertical text from [Yosano Akiko’s *Tangled Hair*](https://www.aozora.gr.jp/cards/000885/files/51307_47033.html)
+
+Type the modern forms 静 and 写 to display the traditional forms 靜 and 寫.
 
 ## Installation
 
-Extract the release ZIP and install `AsebiMincho2-Light.otf`. The family name is **Asebi Mincho 2** in English and **馬酔木明朝 2** in Japanese. The PostScript name is `AsebiMincho2-Light`, and the weight is Light. You can install this edition alongside the previous one.
+Extract the release ZIP and install `AsebiMincho2-Light.otf`. In your application’s font menu, select **Asebi Mincho 2** or **馬酔木明朝 2**. You can keep version 1 installed alongside version 2.
 
-Set Asebi Mincho as your browser’s default font to use it wherever a site relies on that default. In browsers without a default font picker, such as Safari on macOS, a user style sheet may let you apply the font.
+The weight is Light. The PostScript name is `AsebiMincho2-Light`.
 
-[Chrome settings](https://support.google.com/chrome/answer/96810?hl=en) · [Firefox settings](https://support.mozilla.org/en-US/kb/change-fonts-and-colors-websites-use) · [Safari settings](https://support.apple.com/en-ie/guide/safari/ibrw1075/mac) · [WebKit’s tracking prevention](https://webkit.org/tracking-prevention/)
+## About the typeface
 
-## Changes from the previous edition
+### Character coverage
 
-### Kanji coverage and glyph selection
+**Kanji**<br>
+Asebi Mincho covers 12,103 kanji, including all four levels of JIS X 0213, Unicode compatibility ideographs, and kanji identified in Aozora Bunko’s annotations for characters outside JIS X 0208.
 
-Version 2.007 covers 12,103 kanji, including 〇 and 仝. This includes levels 1–4 of JIS X 0213, the two Unicode CJK Compatibility Ideographs blocks and their canonical equivalents, and kanji from Aozora Bunko’s annotations for characters outside JIS X 0208. The horizontal glyphs for 93 symbols containing kanji, including the Reiwa ligature ㋿ and enclosed kanji, come from I.Ming Seiji. In vertical text, the Meiji, Taishō, Shōwa, Heisei, and Reiwa ligatures stack their two kanji.
+**Other characters**<br>
+The font covers rows 1–8 of JIS X 0208, including kana, Latin letters, digits, Greek, Cyrillic, punctuation, and box-drawing characters. It also includes halfwidth katakana, 16 marks for reading Classical Chinese in Japanese, and ligatures for the Japanese era names from Meiji through Reiwa.
 
-The font also includes 16 kanbun marks for reading Classical Chinese in Japanese. The corporation ligature ㍿ (株式會社) has glyphs for both horizontal and vertical text. Asebi Mincho and all six Seiji fonts share a core repertoire of 844 characters, including kana, punctuation, Greek, and Cyrillic.
+[Character coverage (Japanese)](docs/coverage.md)
 
-Most kanji in this edition use glyphs from I.Ming Seiji v1.1. When adding or revising glyphs, this edition follows the published I.Ming Seiji selection criteria. [I.Ming Seiji v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) · [Selection criteria](https://github.com/epistularum/kanji-restoration#正字-criteria)
+### Glyph sources
 
-The previous edition selected traditional forms using Kadokawa’s *Shinjigen* dictionary. The new criteria base glyph selection on character origins. One visible change is the removal of some decorative details from traditional Mincho printing type, including the small hook at the start of the right-falling stroke in 文 and 校. [Previous edition](https://metasta.github.io/asebi/)
+Most kanji glyphs come from [I.Ming Seiji](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1). Its selection criteria take into account pronunciation, meaning, and the relationships between variant forms, as documented in dictionaries such as the *Dai Kan-Wa Jiten* (大漢和辞典), *Hanyu Da Zidian* (漢語大字典), and *Dictionary of Chinese Character Variants* (異體字字典).
 
-### Distinguishing kanji that share a modern form
+Asebi Mincho includes some kanji that I.Ming Seiji does not cover. For others, the [selection records](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv) do not show whether the character was checked against dictionaries. In both cases, glyph selection for Asebi Mincho followed the same [criteria](https://github.com/epistularum/kanji-restoration/blob/v1.1/README.md#正字-criteria), drawing on dictionaries and examples of usage.
 
-#### Selecting forms with ideographic variation sequences
+Most kana, alphabetic characters, punctuation, and symbols come from Nishiki Mincho. Additions and revisions include the wavy dash and horizontal forms of the *ku-no-ji-ten* (くの字点), a kana repetition mark.
 
-餘 (“remainder”) and 余 (a first-person pronoun) are distinct kanji that share the form 余 in modern Japanese. Asebi Mincho displays 余 as 餘 by default. To display the form 余 in an app that supports ideographic variation sequences (IVS), enter `余󠄀` (余, U+4F59, followed by variation selector U+E0100). This option covers 17 kanji, including 余, 予, 灯, and 芸.
+#### Source fonts
 
-#### Selecting forms automatically from context
+| Font | Glyphs used in Asebi Mincho |
+| --- | --- |
+| [I.Ming Seiji v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) | Kanji and symbols containing kanji, such as ㊫ and ㋿. |
+| [Nishiki Mincho](https://www.akenotsuki.com/eyeben/fonts/nishiki.html) 1.111 | Kana, alphabetic characters, punctuation, and symbols. |
+| [Sanban Mincho 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | Halfwidth katakana and punctuation, plus characters missing from Nishiki Mincho, such as the square katakana symbol ㌀ and the radical symbol ⺅. |
+| [IPAmj Mincho 006.01](https://moji.or.jp/mojikiban/font/) | Sixteen glyphs, including 予 and 余, which can be displayed separately from 豫 and 餘. |
 
-辯, 辨, and 瓣 are distinct kanji that share the form 弁 in modern Japanese. 雄弁 appears as 雄辯 by default. With the OpenType `calt` feature enabled, 弁別 and 花弁 appear as 辨別 and 花瓣, respectively. The contextual rules cover 10 kanji, including 弁, 芸, 台, and 欠.
+[Glyph sources (Japanese)](docs/sources.md)
 
-These rules apply to the character sequences registered in the font. A line break within a sequence can prevent a rule from applying, even when the app inserts the break automatically. To get the intended forms regardless of line breaks, enter 雄辯, 辨別, or 花瓣 directly.
+## Changes from version 1
 
-[Contextual rules and IVS reference (Japanese)](docs/contextual-forms.md)
+### A new basis for selecting traditional forms
+
+[Version 1](https://metasta.github.io/asebi/) used the older forms (*kyūjitai*, 旧字体) listed in Kadokawa’s *Shinjigen* dictionary. Version 2 follows I.Ming Seiji in selecting forms (*seiji*, 正字) based on the origins of the characters.
+
+This change also removed some decorative details of traditional Mincho type. In each pair below, the version 1 glyph (left) has a small projection at the start of the right-falling stroke. The version 2 glyph (right) omits it.
+
+<img src="docs/asebi-editions.png" width="600" alt="In 文 and 校, the small projection at the start of the right-falling stroke appears in version 1 and is absent in version 2.">
+
+### Two features for distinguishing kanji that share a modern form
+
+- **[Contextual alternates (calt)](docs/contextual-forms.md)**<br>
+  The displayed form depends on the surrounding characters. For example, with this feature enabled, 弁別 appears as 辨別 and 花弁 as 花瓣.
+- **[Ideographic variation sequences (IVS)](docs/ivs.md)**<br>
+  You can specify the form you want. For example, when 余 means “I,” you can preserve that form in place of the default 餘.
+
+## License
+
+Asebi Mincho is distributed under the [IPA Font License Agreement v1.0](IPA_Font_License_Agreement_v1.0.txt). The release ZIP includes copyright notices for the source fonts, instructions for restoring the original fonts, and OpenType tables in TTX format for editing.
 
 ## Technical documentation
 
-The following documents are in Japanese.
+These documents are in Japanese.
 
 - [Character coverage](docs/coverage.md)
+- [Glyph sources](docs/sources.md)
 - [Kanji glyph selection and review records](docs/glyph-differences.md)
-- [Contextual forms and ideographic variation sequences](docs/contextual-forms.md)
-- [Known issues and workarounds](docs/known-issues.md)
+- [Contextual alternates (calt)](docs/contextual-forms.md) · [Contextual rules and examples](docs/context-dictionary.md)
+- [Ideographic variation sequences (IVS)](docs/ivs.md)
+- [Usage notes and known issues](docs/known-issues.md)
 
-## License and sources
+## Feedback
 
-Asebi Mincho is distributed under the IPA Font License Agreement v1.0. The release ZIP includes copyright notices for the source fonts, instructions for reverting to the original typefaces, and editable OpenType table data in TTX format. [License text](IPA_Font_License_Agreement_v1.0.txt)
-
-Nishiki Mincho 1.111 is the main source for kana, punctuation, and Latin characters, with additional material from Sanban Mincho 1.001 and IPAmj Mincho 006.01. [Sanban Mincho](https://www.akenotsuki.com/eyeben/fonts/sammin.html) · [IPAmj Mincho](https://moji.or.jp/mojikiban/font/)
-
-Nishiki Mincho 1.111 was distributed under its own license. The final release, Nishiki Mincho 3.000, was distributed under the SIL Open Font License 1.1. [Nishiki Mincho 3.000 license information](https://www.akenotsuki.com/eyeben/fonts/nishiki.html)
-
-Questions and bug reports are welcome on GitHub. [Issues](https://github.com/metasta/asebi-mincho/issues)
+Questions, suggestions, and bug reports are welcome on [GitHub Issues](https://github.com/metasta/asebi-mincho/issues).
