@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（94件）
+## 再照合済み（104件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -24,6 +24,7 @@
 | [㟛 `U+37DB`](glyph-records/01.md#u37db) | — |
 | [㠝 `U+381D`](glyph-records/01.md#u381d) | — |
 | [㢧 `U+38A7`](glyph-records/01.md#u38a7) | — |
+| [㣣 `U+38E3`](glyph-records/09.md#u38e3) | [㣣 `U+2F89B`](glyph-records/09.md#u2f89b) |
 | [㤉 `U+3909`](glyph-records/01.md#u3909) | — |
 | [㦣 `U+39A3`](glyph-records/01.md#u39a3) | — |
 | [㧡 `U+39E1`](glyph-records/01.md#u39e1) | — |
@@ -57,6 +58,7 @@
 | [廾 `U+5EFE`](glyph-records/04.md#u5efe) | [廾 `U+2F890`](glyph-records/04.md#u2f890) |
 | [忴 `U+5FF4`](glyph-records/01.md#u5ff4) | — |
 | [慦 `U+6166`](glyph-records/02.md#u6166) | — |
+| [扝 `U+625D`](glyph-records/09.md#u625d) | [扝 `U+2F8B4`](glyph-records/09.md#u2f8b4) |
 | [扴 `U+6274`](glyph-records/02.md#u6274) | — |
 | [揤 `U+63E4`](glyph-records/05.md#u63e4) | [揤 `U+2F8BD`](glyph-records/05.md#u2f8bd) |
 | [摷 `U+6477`](glyph-records/08.md#u6477) | [摷 `U+2F8C6`](glyph-records/08.md#u2f8c6) |
@@ -65,6 +67,7 @@
 | [洉 `U+6D09`](glyph-records/02.md#u6d09) | — |
 | [洖 `U+6D16`](glyph-records/05.md#u6d16) | [洖 `U+2F8FF`](glyph-records/05.md#u2f8ff) |
 | [滆 `U+6EC6`](glyph-records/02.md#u6ec6) | — |
+| [灷 `U+7077`](glyph-records/09.md#u7077) | [灷 `U+2F919`](glyph-records/09.md#u2f919) |
 | [熞 `U+719E`](glyph-records/02.md#u719e) | — |
 | [犕 `U+7295`](glyph-records/06.md#u7295) | [犕 `U+2F925`](glyph-records/06.md#u2f925) |
 | [狊 `U+72CA`](glyph-records/02.md#u72ca) | — |
@@ -78,6 +81,7 @@
 | [罺 `U+7F7A`](glyph-records/05.md#u7f7a) | [罺 `U+2F976`](glyph-records/05.md#u2f976) |
 | [羵 `U+7FB5`](glyph-records/03.md#u7fb5) | — |
 | [舁 `U+8201`](glyph-records/04.md#u8201) | [舁 `U+2F893`](glyph-records/04.md#u2f893) |
+| [菧 `U+83E7`](glyph-records/09.md#u83e7) | [菧 `U+2F99E`](glyph-records/09.md#u2f99e) |
 | [蒚 `U+849A`](glyph-records/03.md#u849a) | — |
 | [蔖 `U+8516`](glyph-records/06.md#u8516) | [蔖 `U+2F9AA`](glyph-records/06.md#u2f9aa) |
 | [蛢 `U+86E2`](glyph-records/03.md#u86e2) | [蛢 `U+2F9BA`](glyph-records/03.md#u2f9ba) |
@@ -88,29 +92,34 @@
 | [鄛 `U+911B`](glyph-records/05.md#u911b) | [鄛 `U+2F9E6`](glyph-records/05.md#u2f9e6) |
 | [醙 `U+9199`](glyph-records/06.md#u9199) | [醙 `U+FAC4`](glyph-records/06.md#ufac4) |
 | [鍎 `U+934E`](glyph-records/03.md#u934e) | — |
+| [雃 `U+96C3`](glyph-records/09.md#u96c3) | [雃 `U+2F9F3`](glyph-records/09.md#u2f9f3) |
 | [駂 `U+99C2`](glyph-records/05.md#u99c2) | [駂 `U+2FA06`](glyph-records/05.md#u2fa06) |
+| [鳽 `U+9CFD`](glyph-records/09.md#u9cfd) | [鳽 `U+2FA0C`](glyph-records/09.md#u2fa0c) |
 | [鵧 `U+9D67`](glyph-records/05.md#u9d67) | [鵧 `U+2FA0F`](glyph-records/05.md#u2fa0f) |
 | [鸅 `U+9E05`](glyph-records/03.md#u9e05) | — |
+| [𡚨 `U+216A8`](glyph-records/09.md#u216a8) | [𡚨 `U+2F860`](glyph-records/09.md#u2f860) |
 | [𡬘 `U+21B18`](glyph-records/08.md#u21b18) | [𡬘 `U+2F871`](glyph-records/08.md#u2f871) |
+| [𢛔 `U+226D4`](glyph-records/09.md#u226d4) | [𢛔 `U+2F8A4`](glyph-records/09.md#u2f8a4) |
 | [𣴞 `U+23D1E`](glyph-records/07.md#u23d1e) | [𣴞 `U+2F906`](glyph-records/07.md#u2f906) |
+| [𣻑 `U+23ED1`](glyph-records/09.md#u23ed1) | [𣻑 `U+2F90D`](glyph-records/09.md#u2f90d) |
 | [𤜵 `U+24735`](glyph-records/07.md#u24735) | [𤜵 `U+2F926`](glyph-records/07.md#u2f926) |
 | [𥛅 `U+256C5`](glyph-records/07.md#u256c5) | [𥛅 `U+2F955`](glyph-records/07.md#u2f955) |
 | [𥳐 `U+25CD0`](glyph-records/07.md#u25cd0) | [𥳐 `U+FAD6`](glyph-records/07.md#ufad6) |
 | [𦵫 `U+26D6B`](glyph-records/07.md#u26d6b) | [𦵫 `U+2F9A5`](glyph-records/07.md#u2f9a5) |
+| [𧻓 `U+27ED3`](glyph-records/09.md#u27ed3) | [𧻓 `U+FAD7`](glyph-records/09.md#ufad7) |
 | [𧿹 `U+27FF9`](glyph-records/03.md#u27ff9) | — |
 | [𩈚 `U+2921A`](glyph-records/07.md#u2921a) | [𩈚 `U+2F9F7`](glyph-records/07.md#u2f9f7) |
 | [𩖶 `U+295B6`](glyph-records/07.md#u295b6) | [𩖶 `U+2FA01`](glyph-records/07.md#u2fa01) |
 | [𪃎 `U+2A0CE`](glyph-records/07.md#u2a0ce) | [𪃎 `U+2FA10`](glyph-records/07.md#u2fa10) |
 | [𪎒 `U+2A392`](glyph-records/08.md#u2a392) | [𪎒 `U+2F88F`](glyph-records/08.md#u2f88f) |
 
-## 再照合前（318件）
+## 再照合前（308件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
 | [㒹 `U+34B9`](compatibility-glyph-differences.md#u2f813) | [㒹 `U+2F813`](compatibility-glyph-differences.md#u2f813) |
 | [㒻 `U+34BB`](compatibility-glyph-differences.md#u2f9ca) | [㒻 `U+2F9CA`](compatibility-glyph-differences.md#u2f9ca) |
 | [㡼 `U+387C`](compatibility-glyph-differences.md#u2f88a) | [㡼 `U+2F88A`](compatibility-glyph-differences.md#u2f88a) |
-| [㣣 `U+38E3`](compatibility-glyph-differences.md#u2f89b) | [㣣 `U+2F89B`](compatibility-glyph-differences.md#u2f89b) |
 | [㤜 `U+391C`](compatibility-glyph-differences.md#u2f8a2) | [㤜 `U+2F8A2`](compatibility-glyph-differences.md#u2f8a2) |
 | [㧓 `U+39D3`](unreviewed-kanji.md#u39d3) | — |
 | [㩬 `U+3A6C`](compatibility-glyph-differences.md#u2f8c7) | [㩬 `U+2F8C7`](compatibility-glyph-differences.md#u2f8c7) |
@@ -176,7 +185,6 @@
 | [忹 `U+5FF9`](compatibility-glyph-differences.md#u2f89f) | [忹 `U+2F89F`](compatibility-glyph-differences.md#u2f89f) |
 | [怰 `U+6030`](unreviewed-kanji.md#u6030) | — |
 | [懚 `U+61DA`](unreviewed-kanji.md#u61da) | — |
-| [扝 `U+625D`](compatibility-glyph-differences.md#u2f8b4) | [扝 `U+2F8B4`](compatibility-glyph-differences.md#u2f8b4) |
 | [抇 `U+6287`](unreviewed-kanji.md#u6287) | — |
 | [挒 `U+6312`](unreviewed-kanji.md#u6312) | — |
 | [槄 `U+69C4`](unreviewed-kanji.md#u69c4) | — |
@@ -185,7 +193,6 @@
 | [氕 `U+6C15`](unreviewed-kanji.md#u6c15) | — |
 | [湼 `U+6E7C`](unreviewed-kanji.md#u6e7c) | — |
 | [溆 `U+6E86`](unreviewed-kanji.md#u6e86) | — |
-| [灷 `U+7077`](compatibility-glyph-differences.md#u2f919) | [灷 `U+2F919`](compatibility-glyph-differences.md#u2f919) |
 | [燩 `U+71E9`](unreviewed-kanji.md#u71e9) | — |
 | [犿 `U+72BF`](unreviewed-kanji.md#u72bf) | — |
 | [瑘 `U+7458`](unreviewed-kanji.md#u7458) | — |
@@ -199,7 +206,6 @@
 | [翑 `U+7FD1`](unreviewed-kanji.md#u7fd1) | — |
 | [膧 `U+81A7`](unreviewed-kanji.md#u81a7) | — |
 | [苼 `U+82FC`](unreviewed-kanji.md#u82fc) | — |
-| [菧 `U+83E7`](compatibility-glyph-differences.md#u2f99e) | [菧 `U+2F99E`](compatibility-glyph-differences.md#u2f99e) |
 | [蕳 `U+8573`](unreviewed-kanji.md#u8573) | — |
 | [藧 `U+85E7`](unreviewed-kanji.md#u85e7) | — |
 | [蘝 `U+861D`](unreviewed-kanji.md#u861d) | — |
@@ -210,12 +216,10 @@
 | [蹚 `U+8E5A`](unreviewed-kanji.md#u8e5a) | — |
 | [邔 `U+9094`](compatibility-glyph-differences.md#u2f9e2) | [邔 `U+2F9E2`](compatibility-glyph-differences.md#u2f9e2) |
 | [鈢 `U+9222`](supplemental-glyph-review.md#u9222) | — |
-| [雃 `U+96C3`](compatibility-glyph-differences.md#u2f9f3) | [雃 `U+2F9F3`](compatibility-glyph-differences.md#u2f9f3) |
 | [頋 `U+980B`](compatibility-glyph-differences.md#ufacb) | [頋 `U+FACB`](compatibility-glyph-differences.md#ufacb)・[頋 `U+2F9FE`](compatibility-glyph-differences.md#u2f9fe)・[頋 `U+2F9FF`](compatibility-glyph-differences.md#u2f9ff) |
 | [驆 `U+9A46`](unreviewed-kanji.md#u9a46) | — |
 | [鮁 `U+9B81`](unreviewed-kanji.md#u9b81) | — |
 | [鯓 `U+9BD3`](unreviewed-kanji.md#u9bd3) | — |
-| [鳽 `U+9CFD`](compatibility-glyph-differences.md#u2fa0c) | [鳽 `U+2FA0C`](compatibility-glyph-differences.md#u2fa0c) |
 | [鷼 `U+9DFC`](unreviewed-kanji.md#u9dfc) | — |
 | [麣 `U+9EA3`](unreviewed-kanji.md#u9ea3) | — |
 | [黅 `U+9EC5`](unreviewed-kanji.md#u9ec5) | — |
@@ -241,7 +245,6 @@
 | [𡓤 `U+214E4`](compatibility-glyph-differences.md#u2f859) | [𡓤 `U+2F859`](compatibility-glyph-differences.md#u2f859) |
 | [𡘞 `U+2161E`](unreviewed-kanji.md#u2161e) | — |
 | [𡚁 `U+21681`](unreviewed-kanji.md#u21681) | — |
-| [𡚨 `U+216A8`](compatibility-glyph-differences.md#u2f860) | [𡚨 `U+2F860`](compatibility-glyph-differences.md#u2f860) |
 | [𡛪 `U+216EA`](supplemental-glyph-review.md#u2f861) | [𡛪 `U+2F861`](supplemental-glyph-review.md#u2f861) |
 | [𡢳 `U+218B3`](unreviewed-kanji.md#u218b3) | — |
 | [𡥅 `U+21945`](unreviewed-kanji.md#u21945) | — |
@@ -258,7 +261,6 @@
 | [𢇇 `U+221C7`](unreviewed-kanji.md#u221c7) | — |
 | [𢌱 `U+22331`](compatibility-glyph-differences.md#u2f891) | [𢌱 `U+2F891`](compatibility-glyph-differences.md#u2f891)・[𢌱 `U+2F892`](compatibility-glyph-differences.md#u2f892) |
 | [𢙾 `U+2267E`](unreviewed-kanji.md#u2267e) | — |
-| [𢛔 `U+226D4`](compatibility-glyph-differences.md#u2f8a4) | [𢛔 `U+2F8A4`](compatibility-glyph-differences.md#u2f8a4) |
 | [𢡄 `U+22844`](compatibility-glyph-differences.md#ufad0) | [𢡄 `U+FAD0`](compatibility-glyph-differences.md#ufad0) |
 | [𢡊 `U+2284A`](compatibility-glyph-differences.md#ufacf) | [𢡊 `U+FACF`](compatibility-glyph-differences.md#ufacf) |
 | [𢤱 `U+22931`](unreviewed-kanji.md#u22931) | — |
@@ -277,7 +279,6 @@
 | [𣫔 `U+23AD4`](supplemental-glyph-review.md#u23ad4) | — |
 | [𣫺 `U+23AFA`](compatibility-glyph-differences.md#u2f8f9) | [𣫺 `U+2F8F9`](compatibility-glyph-differences.md#u2f8f9) |
 | [𣲼 `U+23CBC`](compatibility-glyph-differences.md#u2f8fb) | [𣲼 `U+2F8FB`](compatibility-glyph-differences.md#u2f8fb) |
-| [𣻑 `U+23ED1`](compatibility-glyph-differences.md#u2f90d) | [𣻑 `U+2F90D`](compatibility-glyph-differences.md#u2f90d) |
 | [𣽞 `U+23F5E`](compatibility-glyph-differences.md#u2f910) | [𣽞 `U+2F910`](compatibility-glyph-differences.md#u2f910) |
 | [𣾎 `U+23F8E`](supplemental-glyph-review.md#u2f911) | [𣾎 `U+2F911`](supplemental-glyph-review.md#u2f911) |
 | [𤆦 `U+241A6`](supplemental-glyph-review.md#u241a6) | — |
@@ -354,7 +355,6 @@
 | [𧤽 `U+2793D`](unreviewed-kanji.md#u2793d) | — |
 | [𧥦 `U+27966`](compatibility-glyph-differences.md#u2f9cc) | [𧥦 `U+2F9CC`](compatibility-glyph-differences.md#u2f9cc) |
 | [𧲨 `U+27CA8`](compatibility-glyph-differences.md#u2f9d3) | [𧲨 `U+2F9D3`](compatibility-glyph-differences.md#u2f9d3) |
-| [𧻓 `U+27ED3`](compatibility-glyph-differences.md#ufad7) | [𧻓 `U+FAD7`](compatibility-glyph-differences.md#ufad7) |
 | [𨀥 `U+28025`](unreviewed-kanji.md#u28025) | — |
 | [𨈭 `U+2822D`](unreviewed-kanji.md#u2822d) | — |
 | [𨍏 `U+2834F`](unreviewed-kanji.md#u2834f) | — |
