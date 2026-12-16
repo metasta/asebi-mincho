@@ -4,26 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="uf91c"></a>
-
-## 卵 `U+F91C`　（再照合前）
-
-正準対応先　卵 `U+5375`
-
-旧資料の採用字形　卵
-
-韓国字源の原字図（K0-516B）は内側に二つの点を持つ卵です。正準対応先に一点明朝正字が割り当てる卵の字形を共用します。 [Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/UF900.pdf#page=2)
-
-<a name="uf9f7"></a>
-
-## 立 `U+F9F7`　（再照合前）
-
-正準対応先　立 `U+7ACB`
-
-旧資料の採用字形　立
-
-檢校表は、独立した立の起筆を縦の点とし、辛・童などの部品に現れる横画の形と区別します。独立した立の字形を共用します。 [檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=79)
-
 <a name="ufa0d"></a>
 
 ## 嗀 `U+FA0D`　（再照合前）
@@ -43,16 +23,6 @@
 旧資料の採用字形　嬨
 
 『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1159頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1159)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=141)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/UF900.pdf#page=12)
-
-<a name="ufab0"></a>
-
-## 練 `U+FAB0`　（再照合前）
-
-正準対応先　練 `U+7DF4`
-
-旧資料の採用字形　練
-
-『異體字字典』は練の声符を柬とし、東を含む形は柬からの訛りとします。一点明朝正字の練が採る糸＋柬の字形を共用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=-33620)
 
 <a name="ufac4"></a>
 
@@ -168,16 +138,6 @@
 
 『異體字字典』は丽を麗の異体とし、麗の古文に由来する形とします。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A04756-002)
 
-<a name="u2f802"></a>
-
-## 乁 `U+2F802`　（再照合前）
-
-正準対応先　乁 `U+4E41`
-
-旧資料の採用字形　乁
-
-Unicodeの原字図と正準対応先の乁は、ともに一本の曲線から成ります。乁の字形を共用します。 [Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=2)
-
 <a name="u2f803"></a>
 
 ## 𠄢 `U+2F803`　（再照合前）
@@ -238,16 +198,6 @@ Unicodeの原字図と正準対応先の乁は、ともに一本の曲線から�
 
 『異體字字典』は冷寒を表す㵾の異体に𩇟を挙げます。一点明朝正字で儬に割り当てる㵾の字形は、水偏と声符の靚から成ります。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=90678&la=0)
 
-<a name="u2f81f"></a>
-
-## 㓟 `U+2F81F`　（再照合前）
-
-正準対応先　㓟 `U+34DF`
-
-旧資料の採用字形　㓟
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典363頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=363)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=292)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=2)
-
 <a name="u2f834"></a>
 
 ## 𠨬 `U+2F834`　（再照合前）
@@ -277,16 +227,6 @@ Unicodeの原字図と正準対応先の乁は、ともに一本の曲線から�
 旧資料の採用字形　咞
 
 『漢語大字典』633頁は「哯」と同じ吐く義と、「蜆」と同じ貝の義を分けます。原字図と採用字形の口偏の同形で両義に対応できる。 [漢語大字典633頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=633)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
-
-<a name="u2f84a"></a>
-
-## 嗂 `U+2F84A`　（再照合前）
-
-正準対応先　嗂 `U+55C2`
-
-旧資料の採用字形　嗂
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典721頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=721)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=131)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=4)
 
 <a name="u2f859"></a>
 
@@ -347,16 +287,6 @@ Unicodeの原字図と正準対応先の乁は、ともに一本の曲線から�
 旧資料の採用字形　㞁
 
 『漢語大字典』『異體字字典』の対照表では独立見出しです。左下に尢、内に㫐を置く同じ構成です。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典599頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=599)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
-<a name="u2f878"></a>
-
-## 屮 `U+2F878`　（再照合前）
-
-正準対応先　屮 `U+5C6E`
-
-旧資料の採用字形　屮
-
-Unicodeの原字図は凵から草の芽を示す画が下へ通る形です。檢校表の屮の形に基づき、屮の字形を共用します。 [檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
 
 <a name="u2f879"></a>
 
@@ -448,16 +378,6 @@ Unicodeの原字図は凵から草の芽を示す画が下へ通る形です。�
 
 『漢語大字典』『異體字字典』の対照表では独立見出しです。麻の下に凡を置く同じ構成です。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典5040頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5040)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
 
-<a name="u2f890"></a>
-
-## 廾 `U+2F890`　（再照合前）
-
-正準対応先　廾 `U+5EFE`
-
-旧資料の採用字形　廾
-
-檢校表は、持ち上げる両手を表す廾の横画を一本とします。この基準に沿い、横画が左右につながる廾の字形を共用します。 [檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=88)
-
 <a name="u2f891"></a>
 
 ## 𢌱 `U+2F891`　（再照合前）
@@ -481,16 +401,6 @@ Unicodeの原字図は凵から草の芽を示す画が下へ通る形です。�
 旧資料の採用字形　與
 
 『異體字字典』によると、𢌱は與の古文の楷書形です。一点明朝正字が回の古字「囘」に「回」の形を割り当てる例に基づき、與の字形を共用します。 [異體字字典の研訂](https://dict.variants.moe.edu.tw/dictView.jsp?ID=36903)・[一点明朝正字の「囘」の選定](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv#L3328)
-
-<a name="u2f893"></a>
-
-## 舁 `U+2F893`　（再照合前）
-
-正準対応先　舁 `U+8201`
-
-旧資料の採用字形　舁
-
-檢校表は舁を舁の変体に挙げます。正準対応先の舁の伝承形を共用します。 [檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=88)
 
 <a name="u2f897"></a>
 
@@ -877,16 +787,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　申
 
 『漢語大字典』所引の『玉篇』は𤰶を申の古文とします。 [漢語大字典2712頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2712)
-
-<a name="u2f936"></a>
-
-## 甾 `U+2F936`　（再照合前）
-
-正準対応先　甾 `U+753E`
-
-旧資料の採用字形　甾
-
-Unicodeの原字図は田の上に三つの曲がる画を置き、横画でつなぐ形です。構成が共通する甾の字形を共用します。 [Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=10)
 
 <a name="u2f937"></a>
 
