@@ -1222,7 +1222,7 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 旧資料の採用字形　𧲨
 
-『漢語大字典』4164頁は大きな豕の義で豜と同字。檢校表96頁は豜を幵の例に挙げます。Unicodeの原字図と採用字形は豸を保ち、採用字形の旁は左の払いと縦画それぞれに横画を付ける幵の伝承形に対応します。 [漢語大字典4164頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4164)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
+『漢語大字典』4164頁は大きな豕の義で豜と同字。檢校表96頁は豜を幵の例に挙げます。Unicodeの原字図と採用字形は豸を保ち、採用字形の旁は左下へ伸びる画と右の縦画のそれぞれに横画を付ける幵の伝承形に対応します。 [漢語大字典4164頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4164)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
 
 <a name="u2f9d9"></a>
 

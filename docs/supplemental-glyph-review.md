@@ -186,7 +186,7 @@
 
 旧資料の採用字形　白＋宛
 
-『三国志』の外字注の構成を採る。白の頂は払い、宛の宀は直点とし、その下に夕と㔾を置く。 [檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[推薦形體表26頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=27)・[青空文庫](https://www.aozora.gr.jp/cards/001562/card52417.html)
+『三国志』の外字注の構成を採る。白の初画は左下へ伸ばし、宛の宀は直点とし、その下に夕と㔾を置く。 [檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[推薦形體表26頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=27)・[青空文庫](https://www.aozora.gr.jp/cards/001562/card52417.html)
 
 <a name="u25aeb"></a>
 
@@ -290,7 +290,7 @@
 
 旧資料の採用字形　革偏＋答
 
-革と答の構成を採る。答の亼は屋根の直下の横画を独立させ、左払いを一画として読める形とする。 [檢校表88頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=89)・[檢校表112頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=113)・[推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000118/card49770.html)
+革と答の構成を採る。答の亼は屋根の直下の横画を独立させ、左下へ伸びる線を一画として読める形とする。 [檢校表88頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=89)・[檢校表112頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=113)・[推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000118/card49770.html)
 
 <a name="u29d5d"></a>
 
@@ -402,7 +402,7 @@
 
 旧資料の採用字形　酉偏＋蕉
 
-酉と蕉の構成を採る。蕉の草冠を四画とし、隹の第三画を左払い、下を四点とする。 [檢校表54頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=55)・[檢校表80頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81)・[檢校表103頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=104)・[青空文庫](https://www.aozora.gr.jp/cards/000237/card50037.html)
+酉と蕉の構成を採る。蕉の草冠を四画とし、隹の第三画は左下へ伸ばし、下部は四点とする。 [檢校表54頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=55)・[檢校表80頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81)・[檢校表103頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=104)・[青空文庫](https://www.aozora.gr.jp/cards/000237/card50037.html)
 
 <a name="u2b7bb"></a>
 
@@ -476,7 +476,7 @@
 
 旧資料の採用字形　水偏＋亟＋灬
 
-正準対応先の𣾎の構成を採る。亟の中央の人は払いと竪画の二画とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表44頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=45)
+正準対応先の𣾎の構成を採る。亟の中央の人は左下へ伸びる画と竪画の二画とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表44頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=45)
 
 <a name="u2f954"></a>
 
@@ -496,7 +496,7 @@
 
 旧資料の採用字形　耒偏＋成＋母
 
-正準対応先の𦔣の構成を採る。耒の初画は払い、母の内側は二点とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表69頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=70)・[檢校表86頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=87)
+正準対応先の𦔣の構成を採る。耒の初画は左下へ伸ばし、母の内側は二点とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表69頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=70)・[檢校表86頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=87)
 
 <a name="u2f988"></a>
 
