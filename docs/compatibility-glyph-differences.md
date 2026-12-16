@@ -14,16 +14,6 @@
 
 『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典2316頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2316)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=131)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/UF900.pdf#page=9)
 
-<a name="ufa81"></a>
-
-## 嬨 `U+FA81`　（再照合前）
-
-正準対応先　嬨 `U+5B28`
-
-旧資料の採用字形　嬨
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1159頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1159)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=141)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/UF900.pdf#page=12)
-
 <a name="ufac4"></a>
 
 ## 醙 `U+FAC4`　（再照合前）
@@ -358,16 +348,6 @@
 
 『漢語大字典』に独立見出しがあります。『玉篇』所引の倉の義があり、Unicodeの原字図と採用字形は广の下に曳系の形を置く同じ構成です。 [漢語大字典946頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=946)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
 
-<a name="u2f88b"></a>
-
-## 庰 `U+2F88B`　（再照合前）
-
-正準対応先　庰 `U+5EB0`
-
-旧資料の採用字形　庰
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典948頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=948)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=147)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
 <a name="u2f88f"></a>
 
 ## 𪎒 `U+2F88F`　（再照合前）
@@ -471,16 +451,6 @@
 旧資料の採用字形　扝
 
 『廣韻』を引く『異體字字典』は扝に「揚げる」「引く」の独立した音義を載せ、扜との通用は別音で掲げる。『漢語大字典』1933頁の扝も前二義を区別します。原字図の亐に相当する声符を檢校表の亏形とした採用字形で、両字の区別を保ちます。 [漢語大字典1933頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1933)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=86030)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=88)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=7)
-
-<a name="u2f8bd"></a>
-
-## 揤 `U+2F8BD`　（再照合前）
-
-正準対応先　揤 `U+63E4`
-
-旧資料の採用字形　揤
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1997頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1997)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=157)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=7)
 
 <a name="u2f8c6"></a>
 
@@ -1102,16 +1072,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『異體字字典』は𦋙を罨の異体とします。『說文解字』に基づく網と奄の構成を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=67201&la=0)
 
-<a name="u2f976"></a>
-
-## 罺 `U+2F976`　（再照合前）
-
-正準対応先　罺 `U+7F7A`
-
-旧資料の採用字形　罺
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典3122頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3122)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=213)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
-
 <a name="u2f977"></a>
 
 ## 𦌾 `U+2F977`　（再照合前）
@@ -1484,26 +1444,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 教育部に独立見出しがあり、古字書では県名をいう。右の邑偏と、左の己系の構造がUnicodeの原字図と採用字形に共通。 [Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
 
-<a name="u2f9e3"></a>
-
-## 郱 `U+2F9E3`　（再照合前）
-
-正準対応先　郱 `U+90F1`
-
-旧資料の採用字形　郱
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4018頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4018)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=251)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
-
-<a name="u2f9e4"></a>
-
-## 鄑 `U+2F9E4`　（再照合前）
-
-正準対応先　鄑 `U+9111`
-
-旧資料の採用字形　鄑
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4038頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4038)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=251)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
-
 <a name="u2f9e5"></a>
 
 ## 𨜮 `U+2F9E5`　（再照合前）
@@ -1513,16 +1453,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　作字
 
 『異體字字典』は同じ形を卿と鄉の双方の異体に挙げます。𨜮の構成を保ち、最上画を檢校表の横画にするため、卿の左端全体を移した形です。 [卿の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=4968)・[鄉の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=46476)・[檢校表100頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=101)
-
-<a name="u2f9e6"></a>
-
-## 鄛 `U+2F9E6`　（再照合前）
-
-正準対応先　鄛 `U+911B`
-
-旧資料の採用字形　鄛
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4046頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4046)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=251)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
 
 <a name="u2f9ed"></a>
 
@@ -1688,16 +1618,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』4739頁は米粉や麦粉で作る餅の義を載せ、粄と通用する資料もあります。両形の独立した見出しと、原字図と採用字形の食・半を確認した。 [漢語大字典4739頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4739)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
-<a name="u2fa06"></a>
-
-## 駂 `U+2FA06`　（再照合前）
-
-正準対応先　駂 `U+99C2`
-
-旧資料の採用字形　駂
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4836頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4836)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=267)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
 <a name="u2fa08"></a>
 
 ## 䯎 `U+2FA08`　（再照合前）
@@ -1727,16 +1647,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　鳽
 
 『漢語大字典』4919頁は『說文解字』と『爾雅』を引いて鳥の義。『康熙字典』は幵に従う形を示します。雃との通用にも触れるが、鳥を意味要素とする独立見出しの構成を残します。採用字形は推薦形體表と一致する。 [漢語大字典4919頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4919)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=鳽)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=274)
-
-<a name="u2fa0f"></a>
-
-## 鵧 `U+2FA0F`　（再照合前）
-
-正準対応先　鵧 `U+9D67`
-
-旧資料の採用字形　鵧
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4936頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4936)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=275)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
 <a name="u2fa10"></a>
 
