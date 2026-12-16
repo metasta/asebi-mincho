@@ -318,14 +318,6 @@
 
 異体の䬽に対して、『集韻』では小さな祭り、『博雅』では祭りの意味を記す。青空文庫の本文は「字書に祱（ぜい）」と字そのものを挙げる。祭りを表す示偏と兌を持つ形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=祱>)・[漢語大字典2568頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2568>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)
 
-<a name="u7c6a"></a>
-
-## 籪 `U+7C6A`　（再照合前）
-
-旧資料の採用字形　籪
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。竹製の漁具の義が青空文庫の「やな」と一致し、推薦形體表の輪郭と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=籪>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000082/card2235.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=208>)・[漢語大字典3236頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3236>)
-
 <a name="u7d98"></a>
 
 ## 綘 `U+7D98`　（再照合前）
@@ -333,22 +325,6 @@
 旧資料の採用字形　綘
 
 『漢語大字典』には縫合の義で縫の異体、『正字通』の絳の項には赤色の義で絳の俗形として記載があります。糸と夆を備えた形で両方の用法を保ちます。 [漢語大字典3632頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3632>)・[異體字字典・影印](<https://dict.variants.moe.edu.tw/book_piece/037/1646355.png>)
-
-<a name="u7dc9"></a>
-
-## 緉 `U+7DC9`　（再照合前）
-
-旧資料の採用字形　緉
-
-『說文』『康熙字典』に一対の履物などの独立した意味がある。『蒼白き巣窟』の「綺緉」を根拠に麗へ統合すると、独立した見出しの糸偏を失う。推薦形體表と一致する形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=緉>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001579/card55329.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=211>)・[漢語大字典3637頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3637>)
-
-<a name="u7fb5"></a>
-
-## 羵 `U+7FB5`　（再照合前）
-
-旧資料の採用字形　羵
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文の土の怪「羵羊」は『康熙字典』が引用する『國語』の羵羊と同じで、輪郭も推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=羵>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2538.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=214>)・[漢語大字典3345頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3345>)
 
 <a name="u7fd1"></a>
 
@@ -374,14 +350,6 @@
 
 『集韻』は師庚切で魯の地名、儒佳切で花が垂れる義とします。『漢語大字典』にはそれぞれ笙・蕤と同字という記載があります。艸と生の形で二つの音義を保ちます。 [漢語大字典3403頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3403>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=100083&la=0>)
 
-<a name="u849a"></a>
-
-## 蒚 `U+849A`　（再照合前）
-
-旧資料の採用字形　蒚
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文の山蒜の記述は『爾雅』釋草の山蒜の義と一致し、輪郭は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蒚>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card46820.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=224>)・[漢語大字典3478頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3478>)
-
 <a name="u8573"></a>
 
 ## 蕳 `U+8573`　（再照合前）
@@ -406,16 +374,6 @@
 
 二書が蘞と関連付ける。漢語大字典3553頁所引の『正字通』は一般の字書が蘞を用い、欠に従う形を俗字とする。青空文庫の本文の「ゑぐし」には植物の渋み・苦みに関わる蘞の用法が当たり、攵を備えた既存の正字を採用します。 [漢語大字典3553頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3553>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000106/card52354.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000106/card52370.html>)
 
-<a name="u86e2"></a>
-
-## 蛢 `U+86E2`　（再照合前）
-
-同じ正準対応先を持つ字　[蛢 `U+2F9BA`](compatibility-glyph-differences.md#u2f9ba)
-
-旧資料の採用字形　蛢
-
-漢語大字典3045頁の『說文』引用は虫と并系の声符から成り、翅で鳴く虫とする。青空文庫の本文も虫を表す形があり、推薦形體表の採用形と一致。 [漢語大字典3045頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3045>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58169.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蛢>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=231>)
-
 <a name="u86ea"></a>
 
 ## 蛪 `U+86EA`　（再照合前）
@@ -423,14 +381,6 @@
 旧資料の採用字形　蛪
 
 漢語大字典3040頁には霓・蜺との関係のほか独立した見出しがある。青空文庫の本文では「二蛪（つめ）」と蟹のはさみを指す。虫を含む構成でこの用法を保てる採用形は推薦形體表とも一致する。 [漢語大字典3040頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3040>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card527.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=231>)
-
-<a name="u87fc"></a>
-
-## 蟼 `U+87FC`　（再照合前）
-
-旧資料の採用字形　蟼
-
-漢語大字典3086頁は小さな蛙の一種を記す。青空文庫の本文の「蟼蠈」は民を苦しめるものを生き物にたとえた漢文。敬と虫を持ち、推薦形體表に一致する形を採用します。 [漢語大字典3086頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3086>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54861.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=234>)
 
 <a name="u8808"></a>
 
@@ -440,14 +390,6 @@
 
 教育部対照表の親字。青空文庫の本文は害虫の名。賊との異体関係も記録されるが、虫を下に持つ虫名の造形を推薦形體表が掲出し、輪郭も一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蠈>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54861.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=234>)・[漢語大字典3092頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3092>)
 
-<a name="u8c70"></a>
-
-## 豰 `U+8C70`　（再照合前）
-
-旧資料の採用字形　豰
-
-漢語大字典2323頁は説文の子豚の義と、別音の獣の義を記す。青空文庫の本文の「豕の子」は前者と一致する。豕を持つ採用形が推薦形體表と一致する。 [漢語大字典2323頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2323>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2542.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=豰>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=243>)
-
 <a name="u8e5a"></a>
 
 ## 蹚 `U+8E5A`　（再照合前）
@@ -455,14 +397,6 @@
 旧資料の採用字形　蹚
 
 漢語大字典3980頁には歩くさまのほか、踏む・道を探る義がある。『康熙字典』でも別の音で距する義を挙げる。青空文庫の本文は「蹚着」の表記。足と堂を持つ推薦形體表の輪郭を採用します。 [漢語大字典3980頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3980>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蹚>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000165/card49572.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=246>)
-
-<a name="u934e"></a>
-
-## 鍎 `U+934E`　（再照合前）
-
-旧資料の採用字形　鍎
-
-『漢語大字典』は槍の義を載せます。青空文庫と足尾銅山記念館の資料に見える鉱山名「備前鍎山」の表記に、金と盾の形を保ちます。 [漢語大字典4559頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4559>)・[足尾銅山記念館](<https://www.ashiomine.or.jp/copper-mine/>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001476/card50924.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001476/card51155.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=鍎>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=257>)
 
 <a name="u9a46"></a>
 
@@ -495,14 +429,6 @@
 旧資料の採用字形　鷳
 
 漢語大字典4969頁は鷴と同字とし、異體字字典は鷳の異体とする。どちらもシロキジを表す。青空文庫の本文の「白鷼亭」は鳥の名を用いた屋号。元の字形の間は門の中が日で、『說文』が声符とする閒は月を入れる。閒と鳥を持つ既存の鷳を採用します。 [漢語大字典4969頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4969>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=112835&la=0>)・[漢語多功能字庫](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%B7%B4>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000305/card50391.html>)
-
-<a name="u9e05"></a>
-
-## 鸅 `U+9E05`　（再照合前）
-
-旧資料の採用字形　鸅
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文は鳥の列挙。『康熙字典』で鳥名とされ、輪郭は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=鸅>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000035/card1577.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=277>)・[漢語大字典4974頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4974>)
 
 <a name="u9ea3"></a>
 
@@ -815,14 +741,6 @@
 旧資料の採用字形　𧤽
 
 『漢語大字典』と『異體字字典』に独立の見出しがあります。『說文』所引の糸を巻き取る道具の義が、青空文庫の本文の白糸の「わく」に対応します。字書には角が対になる義もあり、角と閒の構成を維持する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𧤽>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000118/card613.html>)・[漢語大字典4189頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4189>)
-
-<a name="u27ff9"></a>
-
-## 𧿹 `U+27FF9`　（再照合前）
-
-旧資料の採用字形　𧿹
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。複数の青空文庫の本文で足の親指を表す。足と母の字が推薦形體表と同じ輪郭。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𧿹>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48405.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001383/card56698.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=305>)・[漢語大字典3943頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3943>)
 
 <a name="u28025"></a>
 

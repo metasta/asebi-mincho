@@ -1422,18 +1422,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『康熙字典』所引の『正字通』は䕫の草冠を訛りとします。一点明朝正字の夔の選定形を採用します。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䕫)
 
-<a name="u2f9ba"></a>
-
-## 蛢 `U+2F9BA`　（再照合前）
-
-正準対応先　蛢 `U+86E2`
-
-同じ正準対応先を持つ字　[蛢 `U+86E2`](unreviewed-kanji.md#u86e2)
-
-旧資料の採用字形　蛢
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典3045頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3045)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=231)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
-
 <a name="u2f9bd"></a>
 
 ## 蝫 `U+2F9BD`　（再照合前）
