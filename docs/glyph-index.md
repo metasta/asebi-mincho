@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（63件）
+## 再照合済み（64件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -46,6 +46,7 @@
 | [梌 `U+688C`](glyph-records/02.md#u688c) | — |
 | [毐 `U+6BD0`](glyph-records/02.md#u6bd0) | — |
 | [洉 `U+6D09`](glyph-records/02.md#u6d09) | — |
+| [洖 `U+6D16`](glyph-records/05.md#u6d16) | [洖 `U+2F8FF`](glyph-records/05.md#u2f8ff) |
 | [滆 `U+6EC6`](glyph-records/02.md#u6ec6) | — |
 | [熞 `U+719E`](glyph-records/02.md#u719e) | — |
 | [狊 `U+72CA`](glyph-records/02.md#u72ca) | — |
@@ -72,7 +73,7 @@
 | [鸅 `U+9E05`](glyph-records/03.md#u9e05) | — |
 | [𧿹 `U+27FF9`](glyph-records/03.md#u27ff9) | — |
 
-## 再照合前（349件）
+## 再照合前（348件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -169,7 +170,6 @@
 | [樎 `U+6A0E`](unreviewed-kanji.md#u6a0e) | — |
 | [橰 `U+6A70`](unreviewed-kanji.md#u6a70) | — |
 | [氕 `U+6C15`](unreviewed-kanji.md#u6c15) | — |
-| [洖 `U+6D16`](compatibility-glyph-differences.md#u2f8ff) | [洖 `U+2F8FF`](compatibility-glyph-differences.md#u2f8ff) |
 | [湼 `U+6E7C`](unreviewed-kanji.md#u6e7c) | — |
 | [溆 `U+6E86`](unreviewed-kanji.md#u6e86) | — |
 | [灷 `U+7077`](compatibility-glyph-differences.md#u2f919) | [灷 `U+2F919`](compatibility-glyph-differences.md#u2f919) |

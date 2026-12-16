@@ -574,16 +574,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『集韻』は脇から出る泉の義で𣲼を厬の異体とします。『說文解字』の厂と声符の晷を含む厬を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=55008)
 
-<a name="u2f8ff"></a>
-
-## 洖 `U+2F8FF`　（再照合前）
-
-正準対応先　洖 `U+6D16`
-
-旧資料の採用字形　洖
-
-『漢語大字典』『異體字字典』の対照表では、正準対応先は独立見出しです。推薦形體表と字形が一致します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1740頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1740)・[推薦形體表](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=176)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=9)
-
 <a name="u2f906"></a>
 
 ## 𣴞 `U+2F906`　（再照合前）
