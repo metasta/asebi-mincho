@@ -208,16 +208,6 @@
 
 『漢語大字典』は宀＋亐の𡧈を宇と同字とします。宇には声符の于があります。 [漢語大字典978頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=978)
 
-<a name="u2f871"></a>
-
-## 𡬘 `U+2F871`　（再照合前）
-
-正準対応先　𡬘 `U+21B18`
-
-旧資料の採用字形　𡬘
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。両方とも翏と寬に相当する部品から成ります。最後の点の有無は寬の字形差で、採用字形は寬の形。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1029頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1029)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
 <a name="u2f879"></a>
 
 ## 峀 `U+2F879`　（再照合前）
@@ -258,16 +248,6 @@
 
 『漢語大字典』は山頂の義で嵮を巔と同字とします。一点明朝正字では巓と巔の字形が同じです。 [漢語大字典817頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=817)
 
-<a name="u2f887"></a>
-
-## 幩 `U+2F887`　（再照合前）
-
-正準対応先　幩 `U+5E69`
-
-旧資料の採用字形　幩
-
-『漢語大字典』865頁が『說文解字』を引き、巾を意符、賁を声符とする馬具の字とします。採用字形の巾と賁はそれに対応します。原字図の欄には賁の上部が異なる地域形があります。 [漢語大字典865頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=865)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=幩)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
 <a name="u2f889"></a>
 
 ## 𢆃 `U+2F889`　（再照合前）
@@ -287,16 +267,6 @@
 旧資料の採用字形　㡼
 
 『漢語大字典』に独立見出しがあります。『玉篇』所引の倉の義があり、Unicodeの原字図と採用字形は广の下に曳系の形を置く同じ構成です。 [漢語大字典946頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=946)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
-<a name="u2f88f"></a>
-
-## 𪎒 `U+2F88F`　（再照合前）
-
-正準対応先　𪎒 `U+2A392`
-
-旧資料の採用字形　𪎒
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。麻の下に凡を置く同じ構成です。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典5040頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5040)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
 
 <a name="u2f891"></a>
 
@@ -392,16 +362,6 @@
 
 『廣韻』を引く『異體字字典』は扝に「揚げる」「引く」の独立した音義を載せ、扜との通用は別音で掲げる。『漢語大字典』1933頁の扝も前二義を区別します。原字図の亐に相当する声符を檢校表の亏形とした採用字形で、両字の区別を保ちます。 [漢語大字典1933頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1933)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=86030)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=88)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=7)
 
-<a name="u2f8c6"></a>
-
-## 摷 `U+2F8C6`　（再照合前）
-
-正準対応先　摷 `U+6477`
-
-旧資料の採用字形　摷
-
-『漢語大字典』2067頁は『說文解字』を引き、手を意符、巢を声符とする字とします。抄との異体関係もあるが手で拘束する音義は独立しています。Unicodeの原字図と採用字形の構成が対応する。 [漢語大字典2067頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2067)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=摷)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=7)
-
 <a name="u2f8c7"></a>
 
 ## 㩬 `U+2F8C7`　（再照合前）
@@ -474,16 +434,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』2292頁は𣢧を𤜹と同字とし、子犬を呼ぶ声を載せます。互換字の字源 T6-4A3F は別符号位置の䶾となり、台湾提出資料が挙げる『漢語方言大詞典』には同形の方言用例があります。一点明朝正字1.1では䶾と𣢧の実字形・字幅が同一なので、𣢧の字形を採用します。 [漢語大字典2292頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2292)
 
-<a name="u2f8f2"></a>
-
-## 㱎 `U+2F8F2`　（再照合前）
-
-正準対応先　㱎 `U+3C4E`
-
-旧資料の採用字形　㱎
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。左に眔と魚、右に欠。原字図の上部と採用字形は眔をもつ構成に対応します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典2309頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2309)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=8)
-
 <a name="u2f8f8"></a>
 
 ## 𡴋 `U+2F8F8`　（再照合前）
@@ -543,16 +493,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　厬
 
 『集韻』は泉の義で𣽞を厬の異体とし、『正字通』は俗字とします。『說文解字』の厂と声符の晷を含む厬を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=55013)
-
-<a name="u2f916"></a>
-
-## 㶖 `U+2F916`　（再照合前）
-
-正準対応先　㶖 `U+3D96`
-
-旧資料の採用字形　㶖
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。氵と儵から成ります。原字図でも亻・攸の右側と黑の構造があります。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1921頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1921)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=9)
 
 <a name="u2f919"></a>
 
@@ -812,16 +752,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』2905頁には、旁の頭に十を置く原字図に近い見出しがあり、音を田、義を塞とします。康熙字典の𥪧も同じ音・義で俗形を併記。『異體字字典』とIVDの大漢和番号に対応する登録字形も同じ親字に結び付ける。採用字形の立・眞を採用します。 [漢語大字典2905頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2905)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𥪧)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
 
-<a name="u2f960"></a>
-
-## 䈂 `U+2F960`　（再照合前）
-
-正準対応先　䈂 `U+4202`
-
-旧資料の採用字形　䈂
-
-『異體字字典』には笄の異体としても載るが、『漢語大字典』3168頁は『廣韻』を引き、独立した音で竹の種類を表すとします。髪留めの笄とは別の義を持ちます。原字図どおり竹と幷系を備える䈂の字形を採用します。 [漢語大字典3168頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3168)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
-
 <a name="u2f961"></a>
 
 ## 𥮫 `U+2F961`　（再照合前）
@@ -901,16 +831,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　總
 
 『漢語大字典』は縂を總の異体とします。糸と悤を含む總を採用します。 [漢語大字典3658頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3658)
-
-<a name="u2f971"></a>
-
-## 䌴 `U+2F971`　（再照合前）
-
-正準対応先　䌴 `U+4334`
-
-旧資料の採用字形　䌴
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。糸と羸系の部品。原字図で旁の下部に女を置く形と、採用字形の旁は同じ親字として扱える範囲。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典3702頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3702)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
 
 <a name="u2f972"></a>
 
@@ -1344,16 +1264,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』4627頁は『廣韻』を引き、矢入れの胡䩮を掲げ、胡簶とも書くとします。古い文献の胡䩮に対応し、Unicodeの原字図と採用字形は矢入れの革を意味要素とします。 [漢語大字典4627頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4627)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
-<a name="u2f9f9"></a>
-
-## 䩶 `U+2F9F9`　（再照合前）
-
-正準対応先　䩶 `U+4A76`
-
-旧資料の採用字形　䩶
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。革と蚩系の部品を持つ同じ構成です。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典4631頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4631)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
 <a name="u2f9fb"></a>
 
 ## 𩐊 `U+2F9FB`　（再照合前）
@@ -1477,13 +1387,3 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　𪊑
 
 『漢語大字典』5043頁は『爾雅』などを引き、力のある鹿の意味で麉に同じとします。檢校表96頁が麉に指定する声符は幵。Unicodeの原字図と採用字形は鹿の下に幵を置き、二つの意味・音の要素を持ちます。 [漢語大字典5043頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5043)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2fa16"></a>
-
-## 䵖 `U+2FA16`　（再照合前）
-
-正準対応先　䵖 `U+4D56`
-
-旧資料の採用字形　䵖
-
-『漢語大字典』『異體字字典』の対照表では独立見出しです。黍の上に臤系の部品。右に又を置く原字図と採用字形が対応。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典5076頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5076)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
