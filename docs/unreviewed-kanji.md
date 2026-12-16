@@ -214,14 +214,6 @@
 
 『廣韻』『集韻』は㒚に通じる「人に依る」義を載せます。青空文庫には「惻懚（そくいん）」の表記も見え、忄と㥯を備えた形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=懚>)・[漢語大字典2532頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2532>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000096/card2093.html>)
 
-<a name="u6274"></a>
-
-## 扴 `U+6274`　（再照合前）
-
-旧資料の採用字形　扴
-
-『說文』『康熙字典』では擦る・削る意味の独立した字。『養生の心得』は一般的な「醫者」と、てへんと介を付記した「扴者」「醫扴者」を区別している。用途の異なる引用を残し、推薦形體表と一致する扌・介の輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=扴>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000296/files/47353_42899.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=154>)・[漢語大字典1945頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1945>)
-
 <a name="u6287"></a>
 
 ## 抇 `U+6287`　（再照合前）
@@ -237,14 +229,6 @@
 旧資料の採用字形　挒
 
 『康熙字典』は捩の通用関係と、引き離す独立した見出しの両方を載せる。青空文庫の本文は古い地名「挒（カガ）」の字自体を論じる。扌と列に従う採用形で独立見出しと引用を保つ。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=挒>)・[漢語大字典1976頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1976>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001566/card58544.html>)
-
-<a name="u688c"></a>
-
-## 梌 `U+688C`　（再照合前）
-
-旧資料の採用字形　梌
-
-『康熙字典』に楸や刺のある木の義を持つ独立見出し。青空文庫では茶の字の由来を述べる箇所で梌を明示的に区別している。木と余をもつ採用形は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/kangxi-zidian/75/7/zh>)・[漢語多功能字庫](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%A2%8C>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000238/card1276.html>)・[中國哲學書電子化計劃・字書 2](<https://ctext.org/dictionary.pl?if=gb&char=梌>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=166>)・[漢語大字典1304頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1304>)
 
 <a name="u69c4"></a>
 
@@ -270,14 +254,6 @@
 
 『田舎教師』と『父の婚禮』で汲水具の「はねつるべ」を指す。教育部の研訂は白を上に持つ皋を声符とする槔を正字とし、橰を俗字とする。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=60633&q=1>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000214/card1668.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000248/card51229.html>)・[漢語大字典1387頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1387>)
 
-<a name="u6bd0"></a>
-
-## 毐 `U+6BD0`　（再照合前）
-
-旧資料の採用字形　毐
-
-『康熙字典』所引の『說文』に「無行」の義と「嫪毐」の表記がある。『連環記』でも「嫪毐之輩」として使用。採用形は推薦形體表の士・毋の形と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=毐>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000051/card3556.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=173>)・[漢語大字典2549頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2549>)
-
 <a name="u6c15"></a>
 
 ## 氕 `U+6C15`　（再照合前）
@@ -285,14 +261,6 @@
 旧資料の採用字形　氕
 
 漢語大字典2155頁・異體字字典の独立した気体名。1925年刊の『夢』では「元氕」「氕持」など、同じ植字が複数回現れる。氣への一律置換で気体名を失うため、丿を備える形を採用します。推薦形體表との違いは丿の起筆の形で、構成は一致する。 [漢語大字典2155頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2155>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=B01999>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000048/files/43464_47395.html>)・[大宅壮一文庫・雑誌目録](<https://library.kobun.or.jp/magazine.php?name=%E5%86%99%E7%9C%9F%E5%A0%B1%E7%9F%A5&type=list>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=174>)
-
-<a name="u6d09"></a>
-
-## 洉 `U+6D09`　（再照合前）
-
-旧資料の採用字形　洉
-
-『康熙字典』所引の『集韻』では水にぬれる意味がある。青空文庫の本文の「洉が強い」は別の可能性もあるが、独立見出しの氵と后を持つ採用形は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=洉>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000023/card55367.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=176>)・[漢語大字典1726頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1726>)
 
 <a name="u6e7c"></a>
 
@@ -310,22 +278,6 @@
 
 『下谷叢話』の漢詩では水辺。教育部本文は溆を異体に挙げ、水を意符、敘を声符とする漵を水辺の義に説明する。一点明朝正字が漵に選定する潊の輪郭を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62265>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62266>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)・[漢語大字典1802頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1802>)・[漢語大字典1848頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1848>)
 
-<a name="u6ec6"></a>
-
-## 滆 `U+6EC6`　（再照合前）
-
-旧資料の採用字形　滆
-
-『康熙字典』所引『水經注』の湖名が独立した用法。『春琴抄』の「雪の滆けそめる」は別の本文用例で、溶ける字に統合すると湖名が表せなくなる。推薦形體表と同じ氵・鬲の輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=滆>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001383/card56866.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=179>)・[漢語大字典1817頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1817>)
-
-<a name="u719e"></a>
-
-## 熞 `U+719E`　（再照合前）
-
-旧資料の採用字形　熞
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『集韻』に由来する火の語義を持つ。青空文庫の本文では人名「允熞」に使用され、火と堅の採用形が推薦形體表に一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=熞>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000051/card1452.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=186>)・[漢語大字典2388頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2388>)
-
 <a name="u71e9"></a>
 
 ## 燩 `U+71E9`　（再照合前）
@@ -341,14 +293,6 @@
 旧資料の採用字形　犿
 
 漢語大字典1433頁では獾と同じ動物名と、『莊子』の「連犿」の二義を別音で掲出。青空文庫の本文は人名「何犿」で用いる。犬偏と卞を持つ採用形は推薦形體表と一致する。 [漢語大字典1433頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1433>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000488/card52714.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=犿>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=188>)
-
-<a name="u72ca"></a>
-
-## 狊 `U+72CA`　（再照合前）
-
-旧資料の採用字形　狊
-
-『孔子』で雉が翼を広げる動作を表し、『康熙字典』所引の『爾雅』釋獸の疏の用例と一致する。目と犬を上下に持つ採用形は推薦形體表と一致します。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001395/card49890.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=狊>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=188>)・[漢語大字典1435頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1435>)
 
 <a name="u7458"></a>
 
@@ -366,14 +310,6 @@
 
 『集韻』は䀱に同じとする。䀱の声符の夆に対し、採用形は同音の丰を持ち、目を意味要素とする構成を保つ。青空文庫の本文に「妖しき盽」の使用例があり、字書もこの形を挙げるため、目と丰の輪郭を採用します。 [漢語大字典2644頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2644>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?id=338100&if=en>)・[中央研究院・漢字構形資料庫](<https://chardb.iis.sinica.edu.tw/meancompare/4031/76FD>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000081/card4461.html>)
 
-<a name="u774c"></a>
-
-## 睌 `U+774C`　（再照合前）
-
-旧資料の採用字形　睌
-
-漢語大字典2667頁は『說文』を引いて見る義、目と免の構成を記す。日本語本文でも目の義を持つ字として対照に上げる。推薦形體表と一致する形を採用します。 [漢語大字典2667頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2667>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000061/card510.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=睌>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=198>)
-
 <a name="u78f5"></a>
 
 ## 磵 `U+78F5`　（再照合前）
@@ -389,14 +325,6 @@
 旧資料の採用字形　祱
 
 異体の䬽に対して、『集韻』では小さな祭り、『博雅』では祭りの意味を記す。青空文庫の本文は「字書に祱（ぜい）」と字そのものを挙げる。祭りを表す示偏と兌を持つ形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=祱>)・[漢語大字典2568頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2568>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)
-
-<a name="u7bb9"></a>
-
-## 箹 `U+7BB9`　（再照合前）
-
-旧資料の採用字形　箹
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文の竹の節という意味は『康熙字典』所引の『竹譜』と一致。輪郭は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=箹>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card51368.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=207>)・[漢語大字典3196頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3196>)
 
 <a name="u7c6a"></a>
 
