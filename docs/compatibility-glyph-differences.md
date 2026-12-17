@@ -146,7 +146,7 @@
 
 旧資料の採用字形　𠨬
 
-採用字形と原字図は厂状の囲いと匕を備える。『異體字字典』は𠨬を独立見出しとし、卮・厄・庀の異体としても載せます。『漢語大字典』が厄に結ぶ形に加え、『龍龕手鑑』『康熙字典』にも酒器の用法があるため、いずれかの字形に割り当てず採用字形で区別を保ちます。 [漢語大字典78頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=78)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00449-003)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𠨬)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
+採用字形と原字図は厂状の囲いと匕を備える。『異體字字典』は𠨬を独立見出しとし、卮・厄・庀の異体としても載せます。『漢語大字典』が厄に結ぶ形に加え、『龍龕手鑑』『康熙字典』にも酒器の用法があるため、卮・厄・庀のどの字形にも統一せず、採用字形で区別を保ちます。 [漢語大字典78頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=78)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00449-003)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𠨬)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
 
 <a name="u2f838"></a>
 
@@ -690,7 +690,7 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 旧資料の採用字形　䌁
 
-『漢語大字典』3650頁は衣服のひもの義で䙅と同じとし、別に『玉篇』の縄の義を掲げる。『康熙字典』も両義を記録する。Unicodeの原字図と採用字形はいずれも糸と要を持ち、衣偏と区別して独立した用法を保ちます。 [漢語大字典3650頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3650)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䌁)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
+『漢語大字典』3650頁は衣服のひもの義で䙅と同じとし、別に『玉篇』の縄の義を掲げる。『康熙字典』も両義を記録する。Unicodeの原字図と採用字形はともに糸と要を持ち、衣偏と区別して独立した用法を保ちます。 [漢語大字典3650頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3650)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䌁)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
 
 <a name="u2f96f"></a>
 
@@ -1072,7 +1072,7 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 旧資料の採用字形　䧦
 
-『漢語大字典』4475頁は春秋時代の地名の独立見出しを立て、『廣韻』の䧦と『集韻』の邑を含む別形を併記する。Unicodeの原字図と採用字形はいずれも阜を左に置く字書の見出しに対応し、爲を保った字形を採用します。 [漢語大字典4475頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4475)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
+『漢語大字典』4475頁は春秋時代の地名の独立見出しを立て、『廣韻』の䧦と『集韻』の邑を含む別形を併記する。Unicodeの原字図と採用字形はともに阜を左に置く字書の見出しに対応し、爲を保った字形を採用します。 [漢語大字典4475頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4475)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
 
 <a name="u2f9f6"></a>
 
