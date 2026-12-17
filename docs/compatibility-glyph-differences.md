@@ -118,16 +118,6 @@
 
 台湾原字の山＋由は岫の異体です。山＋田の形は別字の邦の古字に当たります。部品の配置差を本文用の形に統一する基準を適用し、推薦形體表の山偏＋由を採用します。 [字源分離の資料](https://www.unicode.org/wg2/docs/n5259-IRGN2676Disunify5CC0.pdf)・[推薦形體表28頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=29)
 
-<a name="u2f889"></a>
-
-## 𢆃 `U+2F889`　（再照合前）
-
-正準対応先　𢆃 `U+22183`
-
-旧資料の採用字形　𢅼
-
-『正字通』は𢆃を𢅼の俗字とします。『說文解字』が示す巾と声符の夒から成る𢅼を採用します。 [漢語大字典871頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=871)・[說文解字・巾部](https://ctext.org/shuo-wen-jie-zi/jin-bu1/zh)
-
 <a name="u2f897"></a>
 
 ## 𣊸 `U+2F897`　（再照合前）
@@ -244,16 +234,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』所引の『正字通』は𥄳の本字を眔とします。 [漢語大字典3111頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3111)
 
-<a name="u2f94d"></a>
-
-## 𥐝 `U+2F94D`　（再照合前）
-
-正準対応先　𥐝 `U+2541D`
-
-旧資料の採用字形　𥕐
-
-『廣韻』の都歷切は、𥐝を「𥕐磓」の𥕐と同字とします。 [廣韻・都歷切](https://ytenx.org/kyonh/sieux/3676/)・[漢語大字典2587頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2587)
-
 <a name="u2f958"></a>
 
 ## 䄯 `U+2F958`　（再照合前）
@@ -317,16 +297,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　䌁
 
 『漢語大字典』3650頁は衣服のひもの義で䙅と同じとし、別に『玉篇』の縄の義を掲げる。『康熙字典』も両義を記録する。Unicodeの原字図と採用字形はともに糸と要を持ち、衣偏と区別して独立した用法を保ちます。 [漢語大字典3650頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3650)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䌁)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
-
-<a name="u2f972"></a>
-
-## 𦈨 `U+2F972`　（再照合前）
-
-正準対応先　𦈨 `U+26228`
-
-旧資料の採用字形　鈃
-
-『漢語大字典』は酒器の義で𦈨を鈃と同字とします。金と幵を含む鈃を採用します。 [漢語大字典3132頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3132)
 
 <a name="u2f974"></a>
 
@@ -448,16 +418,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『康熙字典』は薬草の巨䕝と蕂に同じ黒ごまの二義を区別します。採用字形と原字図はともに艸と稱で、薬草の見出しの構成を保てる。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䕝)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=13)
 
-<a name="u2f9b0"></a>
-
-## 𦾱 `U+2F9B0`　（再照合前）
-
-正準対応先　𦾱 `U+26FB1`
-
-旧資料の採用字形　摷
-
-『正字通』は取る義の𦾱に対し、手部の摷を本来の形とします。『說文解字』の手と声符の巢を含む摷を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=101105)・[說文解字注・摷](https://kanji-database.sourceforge.net/dict/swjz/v23.html)
-
 <a name="u2f9bd"></a>
 
 ## 蝫 `U+2F9BD`　（再照合前）
@@ -490,16 +450,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』は䗹を毛虫を表す蛓と同字とします。日本語では石川啄木と徳冨蘆花が擬音「じじ」の表記に䗹を用い、『精選版 日本国語大辞典』にも蘆花の例があります。日本語の用法を区別できるよう、虫と慈を含む䗹の字形を共用します。 [漢語大字典3095頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095)・[精選版 日本国語大辞典「じじ」](https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736)・[石川啄木『天鵞絨』](https://www.aozora.gr.jp/cards/000153/files/4103_9484.html)
 
-<a name="u2f9ca"></a>
-
-## 㒻 `U+2F9CA`　（再照合前）
-
-正準対応先　㒻 `U+34BB`
-
-旧資料の採用字形　冒
-
-『漢語大字典』は㒻を冒と同字とします。檢校表に基づき、冃と目を含む冒を採用します。 [漢語大字典1621頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1621)
-
 <a name="u2f9cc"></a>
 
 ## 𧥦 `U+2F9CC`　（再照合前）
@@ -529,16 +479,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　𧲨
 
 『漢語大字典』4164頁は大きな豕の義で豜と同字。檢校表96頁は豜を幵の例に挙げます。Unicodeの原字図と採用字形は豸を保ち、採用字形の旁は左下へ伸びる画と右の縦画のそれぞれに横画を付ける幵の伝承形に対応します。 [漢語大字典4164頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4164)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
-
-<a name="u2f9d9"></a>
-
-## 𠠄 `U+2F9D9`　（再照合前）
-
-正準対応先　𠠄 `U+20804`
-
-旧資料の採用字形　㨄
-
-『集韻』の直紹切は、刺す義で𠠄を㨄と同字とします。『周禮』注所引の『詩』にも手偏＋周の表記があります。 [康熙字典・𠠄](https://ctext.org/kangxi-zidian/18/14/zh)・[周禮正義・醢人](https://wk.100ke.info/zh-hant/周禮正義/74)
 
 <a name="u2f9e2"></a>
 
@@ -589,16 +529,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　䩮
 
 『漢語大字典』4627頁は『廣韻』を引き、矢入れの胡䩮を掲げ、胡簶とも書くとします。古い文献の胡䩮に対応し、Unicodeの原字図と採用字形は矢入れの革を意味要素とします。 [漢語大字典4627頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4627)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2f9fc"></a>
-
-## 䪲 `U+2F9FC`　（再照合前）
-
-正準対応先　䪲 `U+4AB2`
-
-旧資料の採用字形　髡
-
-『漢語大字典』は剃髪の義で䪲を髡と同字とします。『說文解字』が示す髟と声符の兀を含む髡を採用します。 [漢語大字典4644頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4644)
 
 <a name="u2f9fe"></a>
 

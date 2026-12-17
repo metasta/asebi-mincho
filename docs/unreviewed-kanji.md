@@ -38,14 +38,6 @@
 
 『漢語大字典』では毛虫の蛓と同字です。石川啄木と德冨蘆花の作品では物音を表す「じじ」の用字で、『精選版 日本国語大辞典』にも蘆花の用例が載ります。日本語の擬音の表記を保つ形です。 [漢語大字典3095頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095>)・[日本国語大辞典](<https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000153/files/4103_9484.html>)・[青空文庫の本文 2](<https://www.aozora.gr.jp/cards/000279/files/1704_6917.html>)
 
-<a name="u465c"></a>
-
-## 䙜 `U+465C`　（再照合前）
-
-旧資料の採用字形　𥛝
-
-漢語大字典3313頁はころも偏を訛りとし、『玉篇』を根拠に示偏の𥛝を挙げる。『新刻山海經圖』の明刻本も虎の尾を持つ神を𥛝で表す。素材にある𥛝は檢校表74頁の示偏、80頁の丰、85頁の二点しんにょうに適合する。 [漢語大字典3313頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3313>)・[漢語大詞典と本文](<https://www.shidianguji.com/zh/search/%F0%A5%9B%9D>)・[檢校表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=75>)・[檢校表 2](<https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81>)・[檢校表 3](<https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=86>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card526.html>)
-
 <a name="u4787"></a>
 
 ## 䞇 `U+4787`　（再照合前）
@@ -237,14 +229,6 @@
 旧資料の採用字形　𥕐
 
 漢語大字典2627頁で落ちる、投げる、石製の搗き具などの意味を持つ親字。2587頁は石と勺を持つ𥐝をその異体とする。青空文庫の本文に出雲国風土記の異文として石を含む形が現れ、伝本の用例も字書の石に関わる義も採用形で保持できる。 [漢語大字典2627頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2627>)・[漢語大字典2587頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2587>)・[大阪公立大学機関リポジトリ](<https://ocu-omu.repo.nii.ac.jp/record/2017995/files/111E0000014-18-7.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001055/card46162.html>)
-
-<a name="u25954"></a>
-
-## 𥥔 `U+25954`　（再照合前）
-
-旧資料の採用字形　宕
-
-『大漢和辞典』25478はタウ・過ぎるとします。『龍龕手鑑』と『異體字字典』はこの義で宕の俗形・異体とします。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=96005&q=1>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=56693>)
 
 <a name="u259bd"></a>
 

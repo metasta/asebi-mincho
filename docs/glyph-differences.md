@@ -67,7 +67,7 @@
 
 <a name="reviewed"></a>
 
-## 再照合済みの記録（235件）
+## 再照合済みの記録（244件）
 
 対象字を選ぶと、調査と判断の記録を読めます。各項の「字書の照合箇所」または「資料の照合箇所」に、調べた範囲と結果を記しました。
 
@@ -548,9 +548,30 @@
 | [驆 `U+9A46`](glyph-records/23.md#u9a46) | <img src="glyph-records/forms/9a46-seiji.svg" alt="一点明朝正字の驆" width="42" height="42"> | <img src="glyph-records/forms/9a46.svg" alt="馬酔木明朝 2.007 の驆" width="42" height="42"> | 変更なし |
 | [𤶛 `U+24D9B`](glyph-records/23.md#u24d9b) | <img src="glyph-records/forms/24d9b-seiji.svg" alt="一点明朝正字の𤶛" width="42" height="42"> | <img src="glyph-records/forms/24d9b.svg" alt="馬酔木明朝 2.007 の𤶛" width="42" height="42"> | 変更なし |
 
+[続けて読む　24](glyph-records/24.md)
+
+| 対象字<br>符号位置 | 一点明朝正字<br>v1.1 | 馬酔木明朝<br>2.007 | 次期採用形 |
+| --- | :---: | :---: | :---: |
+| [㒻 `U+34BB`](glyph-records/24.md#u34bb) | <img src="glyph-records/forms/34bb-seiji.svg" alt="一点明朝正字の㒻" width="42" height="42"> | <img src="glyph-records/forms/34bb.svg" alt="馬酔木明朝 2.007 の㒻" width="42" height="42"> | 変更なし |
+| [㒻 `U+2F9CA`](glyph-records/24.md#u2f9ca) | 未収録 | <img src="glyph-records/forms/2f9ca.svg" alt="馬酔木明朝 2.007 の㒻" width="42" height="42"> | 変更なし |
+| [䪲 `U+4AB2`](glyph-records/24.md#u4ab2) | <img src="glyph-records/forms/4ab2-seiji.svg" alt="一点明朝正字の䪲" width="42" height="42"> | <img src="glyph-records/forms/4ab2.svg" alt="馬酔木明朝 2.007 の䪲" width="42" height="42"> | 変更なし |
+| [䪲 `U+2F9FC`](glyph-records/24.md#u2f9fc) | 未収録 | <img src="glyph-records/forms/2f9fc.svg" alt="馬酔木明朝 2.007 の䪲" width="42" height="42"> | 変更なし |
+| [𠠄 `U+20804`](glyph-records/24.md#u20804) | <img src="glyph-records/forms/20804-seiji.svg" alt="一点明朝正字の𠠄" width="42" height="42"> | <img src="glyph-records/forms/20804.svg" alt="馬酔木明朝 2.007 の𠠄" width="42" height="42"> | 変更なし |
+| [𠠄 `U+2F9D9`](glyph-records/24.md#u2f9d9) | 未収録 | <img src="glyph-records/forms/2f9d9.svg" alt="馬酔木明朝 2.007 の𠠄" width="42" height="42"> | 変更なし |
+| [𥐝 `U+2541D`](glyph-records/24.md#u2541d) | <img src="glyph-records/forms/2541d-seiji.svg" alt="一点明朝正字の𥐝" width="42" height="42"> | <img src="glyph-records/forms/2541d.svg" alt="馬酔木明朝 2.007 の𥐝" width="42" height="42"> | 変更なし |
+| [𥐝 `U+2F94D`](glyph-records/24.md#u2f94d) | 未収録 | <img src="glyph-records/forms/2f94d.svg" alt="馬酔木明朝 2.007 の𥐝" width="42" height="42"> | 変更なし |
+| [𦈨 `U+26228`](glyph-records/24.md#u26228) | <img src="glyph-records/forms/26228-seiji.svg" alt="一点明朝正字の𦈨" width="42" height="42"> | <img src="glyph-records/forms/26228.svg" alt="馬酔木明朝 2.007 の𦈨" width="42" height="42"> | 変更なし |
+| [𦈨 `U+2F972`](glyph-records/24.md#u2f972) | 未収録 | <img src="glyph-records/forms/2f972.svg" alt="馬酔木明朝 2.007 の𦈨" width="42" height="42"> | 変更なし |
+| [𦾱 `U+26FB1`](glyph-records/24.md#u26fb1) | <img src="glyph-records/forms/26fb1-seiji.svg" alt="一点明朝正字の𦾱" width="42" height="42"> | <img src="glyph-records/forms/26fb1.svg" alt="馬酔木明朝 2.007 の𦾱" width="42" height="42"> | 変更なし |
+| [𦾱 `U+2F9B0`](glyph-records/24.md#u2f9b0) | 未収録 | <img src="glyph-records/forms/2f9b0.svg" alt="馬酔木明朝 2.007 の𦾱" width="42" height="42"> | 変更なし |
+| [𢆃 `U+22183`](glyph-records/24.md#u22183) | <img src="glyph-records/forms/22183-seiji.svg" alt="一点明朝正字の𢆃" width="42" height="42"> | <img src="glyph-records/forms/22183.svg" alt="馬酔木明朝 2.007 の𢆃" width="42" height="42"> | 変更なし |
+| [𢆃 `U+2F889`](glyph-records/24.md#u2f889) | 未収録 | <img src="glyph-records/forms/2f889.svg" alt="馬酔木明朝 2.007 の𢆃" width="42" height="42"> | 変更なし |
+| [䙜 `U+465C`](glyph-records/24.md#u465c) | <img src="glyph-records/forms/465c-seiji.svg" alt="一点明朝正字の䙜" width="42" height="42"> | <img src="glyph-records/forms/465c.svg" alt="馬酔木明朝 2.007 の䙜" width="42" height="42"> | 変更なし |
+| [𥥔 `U+25954`](glyph-records/24.md#u25954) | <img src="glyph-records/forms/25954-seiji.svg" alt="一点明朝正字の𥥔" width="42" height="42"> | <img src="glyph-records/forms/25954.svg" alt="馬酔木明朝 2.007 の𥥔" width="42" height="42"> | 変更なし |
+
 <a name="previous"></a>
 
-## 再照合前の記録（177件）
+## 再照合前の記録（168件）
 
 次の三つの資料には、再照合前の記述を残しました。字書の記載や判断の根拠は、再照合の結果に応じて訂正します。
 
