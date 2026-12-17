@@ -67,7 +67,7 @@
 
 <a name="reviewed"></a>
 
-## 再照合済みの記録（215件）
+## 再照合済みの記録（225件）
 
 対象字を選ぶと、調査と判断の記録を読めます。各項の「字書の照合箇所」または「資料の照合箇所」に、調べた範囲と結果を記しました。
 
@@ -505,9 +505,31 @@
 | [𨶑 `U+28D91`](glyph-records/21.md#u28d91) | <img src="glyph-records/forms/28d91-seiji.svg" alt="一点明朝正字の𨶑" width="42" height="42"> | <img src="glyph-records/forms/28d91.svg" alt="馬酔木明朝 2.007 の𨶑" width="42" height="42"> | 変更なし |
 | [𩚚 `U+2969A`](glyph-records/21.md#u2969a) | <img src="glyph-records/forms/2969a-seiji.svg" alt="一点明朝正字の𩚚" width="42" height="42"> | <img src="glyph-records/forms/2969a.svg" alt="馬酔木明朝 2.007 の𩚚" width="42" height="42"> | 変更なし |
 
+[続けて読む　22](glyph-records/22.md)
+
+| 対象字<br>符号位置 | 一点明朝正字<br>v1.1 | 馬酔木明朝<br>2.007 | 次期採用形 |
+| --- | :---: | :---: | :---: |
+| [㺬 `U+3EAC`](glyph-records/22.md#u3eac) | <img src="glyph-records/forms/3eac-seiji.svg" alt="一点明朝正字の㺬" width="42" height="42"> | <img src="glyph-records/forms/3eac.svg" alt="馬酔木明朝 2.007 の㺬" width="42" height="42"> | 変更なし |
+| [㺬 `U+2F92A`](glyph-records/22.md#u2f92a) | 未収録 | <img src="glyph-records/forms/2f92a.svg" alt="馬酔木明朝 2.007 の㺬" width="42" height="42"> | 変更なし |
+| [䊠 `U+42A0`](glyph-records/22.md#u42a0) | <img src="glyph-records/forms/42a0-seiji.svg" alt="一点明朝正字の䊠" width="42" height="42"> | <img src="glyph-records/forms/42a0.svg" alt="馬酔木明朝 2.007 の䊠" width="42" height="42"> | 変更なし |
+| [䊠 `U+2F967`](glyph-records/22.md#u2f967) | 未収録 | <img src="glyph-records/forms/2f967.svg" alt="馬酔木明朝 2.007 の䊠" width="42" height="42"> | 変更なし |
+| [𡷦 `U+21DE6`](glyph-records/22.md#u21de6) | <img src="glyph-records/forms/21de6-seiji.svg" alt="一点明朝正字の𡷦" width="42" height="42"> | <img src="glyph-records/forms/21de6.svg" alt="馬酔木明朝 2.007 の𡷦" width="42" height="42"> | 変更なし |
+| [𡷦 `U+2F87D`](glyph-records/22.md#u2f87d) | 未収録 | <img src="glyph-records/forms/2f87d.svg" alt="馬酔木明朝 2.007 の𡷦" width="42" height="42"> | 変更なし |
+| [𦳕 `U+26CD5`](glyph-records/22.md#u26cd5) | <img src="glyph-records/forms/26cd5-seiji.svg" alt="一点明朝正字の𦳕" width="42" height="42"> | <img src="glyph-records/forms/26cd5.svg" alt="馬酔木明朝 2.007 の𦳕" width="42" height="42"> | 変更なし |
+| [𦳕 `U+2F9A6`](glyph-records/22.md#u2f9a6) | 未収録 | <img src="glyph-records/forms/2f9a6.svg" alt="馬酔木明朝 2.007 の𦳕" width="42" height="42"> | 変更なし |
+| [𨵷 `U+28D77`](glyph-records/22.md#u28d77) | <img src="glyph-records/forms/28d77-seiji.svg" alt="一点明朝正字の𨵷" width="42" height="42"> | <img src="glyph-records/forms/28d77.svg" alt="馬酔木明朝 2.007 の𨵷" width="42" height="42"> | 変更なし |
+| [𨵷 `U+2F9F1`](glyph-records/22.md#u2f9f1) | 未収録 | <img src="glyph-records/forms/2f9f1.svg" alt="馬酔木明朝 2.007 の𨵷" width="42" height="42"> | 変更なし |
+| [𥥼 `U+2597C`](glyph-records/22.md#u2597c) | <img src="glyph-records/forms/2597c-seiji.svg" alt="一点明朝正字の𥥼" width="42" height="42"> | <img src="glyph-records/forms/2597c.svg" alt="馬酔木明朝 2.007 の𥥼" width="42" height="42"> | 変更なし |
+| [𥥼 `U+2F95C`](glyph-records/22.md#u2f95c) | 未収録 | <img src="glyph-records/forms/2f95c.svg" alt="馬酔木明朝 2.007 の𥥼" width="42" height="42"> | 変更なし |
+| [𨗒 `U+285D2`](glyph-records/22.md#u285d2) | <img src="glyph-records/forms/285d2-seiji.svg" alt="一点明朝正字の𨗒" width="42" height="42"> | <img src="glyph-records/forms/285d2.svg" alt="馬酔木明朝 2.007 の𨗒" width="42" height="42"> | 変更なし |
+| [𨗒 `U+2F9E0`](glyph-records/22.md#u2f9e0) | 未収録 | <img src="glyph-records/forms/2f9e0.svg" alt="馬酔木明朝 2.007 の𨗒" width="42" height="42"> | 変更なし |
+| [𡘞 `U+2161E`](glyph-records/22.md#u2161e) | <img src="glyph-records/forms/2161e-seiji.svg" alt="一点明朝正字の𡘞" width="42" height="42"> | <img src="glyph-records/forms/2161e.svg" alt="馬酔木明朝 2.007 の𡘞" width="42" height="42"> | 変更なし |
+| [𤔩 `U+24529`](glyph-records/22.md#u24529) | <img src="glyph-records/forms/24529-seiji.svg" alt="一点明朝正字の𤔩" width="42" height="42"> | <img src="glyph-records/forms/24529.svg" alt="馬酔木明朝 2.007 の𤔩" width="42" height="42"> | 変更なし |
+| [𩚅 `U+29685`](glyph-records/22.md#u29685) | <img src="glyph-records/forms/29685-seiji.svg" alt="一点明朝正字の𩚅" width="42" height="42"> | <img src="glyph-records/forms/29685.svg" alt="馬酔木明朝 2.007 の𩚅" width="42" height="42"> | 変更なし |
+
 <a name="previous"></a>
 
-## 再照合前の記録（197件）
+## 再照合前の記録（187件）
 
 次の三つの資料には、再照合前の記述を残しました。字書の記載や判断の根拠は、再照合の結果に応じて訂正します。
 

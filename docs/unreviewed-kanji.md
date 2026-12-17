@@ -198,14 +198,6 @@
 
 『異體字字典』は、壊れる義の圮と、橋の義の圯の双方に𡉏を挙げます。土と已を備えた形で両方の用法を保ちます。 [異體字字典](<https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%F0%A1%89%8F>)・[漢語大字典451頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=451>)
 
-<a name="u2161e"></a>
-
-## 𡘞 `U+2161E`　（再照合前）
-
-旧資料の採用字形　畚
-
-漢語大字典対照表では畚と同字。青空文庫の本文で土を盛って担ぐ「もっこ」を指し、畚の籠の義と一致する。下部が由の形を、田の部分を持つ畚の既存輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=畚>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000929/card47001.html>)・[漢語大字典421頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=421>)
-
 <a name="u21681"></a>
 
 ## 𡚁 `U+21681`　（再照合前）
@@ -245,14 +237,6 @@
 旧資料の採用字形　𢴇
 
 『其中日記』は「𢴇拗」の傍らに「マヽ」と注記し、手偏のある字を底本どおり掲げている。意図された語は執拗と読めるが、注の対象を明示できる手偏・執の形を保持する。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/000146/card49258.html>)
-
-<a name="u24529"></a>
-
-## 𤔩 `U+24529`　（再照合前）
-
-旧資料の採用字形　攫
-
-『漢語大字典』と『異體字字典』はともに攫との異体関係を載せ、『篇海』も同攫。青空文庫の本文の「引𤔩（ひきつか）めば」はつかみ取る義で攫と一致する。既存の攫を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𤔩>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000981/card3646.html>)・[漢語大字典2184頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2184>)
 
 <a name="u247b5"></a>
 
@@ -357,14 +341,6 @@
 旧資料の採用字形　𩗖
 
 『集韻』は北風を表す𩗬の異体とし、観智院本『類聚名義抄』は「俗浪字」と注記します。同書は浪に「ヒタヽク」の訓を載せ、『松屋筆記』もこの訓を説明する箇所で風と良の𩗖を挙げます。両方の用法を保つ形です。 [中國哲學書電子化計劃・字書](<https://ctext.org/kangxi-zidian/182/8/zh>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/2586900/1/30>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/2586895/1/14>)・[国立国会図書館・影印 3](<https://dl.ndl.go.jp/pid/993267/1/64>)
-
-<a name="u29685"></a>
-
-## 𩚅 `U+29685`　（再照合前）
-
-旧資料の採用字形　飼
-
-『漢語大字典』は給餌の義で飼と同字とします。『龍龕手鑑』はこの義で𩚅を俗字、飼を正字とします。 [漢語大字典4730頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4730>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=50896>)
 
 <a name="u29b21"></a>
 
