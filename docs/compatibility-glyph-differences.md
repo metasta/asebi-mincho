@@ -16,16 +16,6 @@
 
 『漢語大字典』は頋に「靜」の義を載せます。顧の俗字に当たる朝鮮字源は𮨇へ分離されています。頋の字形を共用します。 [漢語大字典4647頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4647)・[IRGの分離資料](https://www.unicode.org/irg/docs/n2786-Disunify.pdf)
 
-<a name="ufacf"></a>
-
-## 𢡊 `U+FACF`　（再照合前）
-
-正準対応先　𢡊 `U+2284A`
-
-旧資料の採用字形　愆
-
-『漢語大字典』は𢡊を愆と同字とします。 [漢語大字典2518頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2518)
-
 <a name="ufad0"></a>
 
 ## 𢡄 `U+FAD0`　（再照合前）
@@ -178,16 +168,6 @@
 
 『漢語大字典』は正準対応先の𡓤を墤、『異體字字典』は互換側の台湾原字を隤に結び付けます。『大漢和辞典』5585は𡓤をクワイとし、墤の本字とします。字書で参照先が一つに定まらないため、土偏の𡓤を共用します。 [漢語大字典535頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=535)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=74656&powerMode=2)
 
-<a name="u2f86c"></a>
-
-## 𡧈 `U+2F86C`　（再照合前）
-
-正準対応先　𡧈 `U+219C8`
-
-旧資料の採用字形　宇
-
-『漢語大字典』は宀＋亐の𡧈を宇と同字とします。宇には声符の于があります。 [漢語大字典978頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=978)
-
 <a name="u2f879"></a>
 
 ## 峀 `U+2F879`　（再照合前）
@@ -322,16 +302,6 @@
 
 『大漢和辞典』29321の䏙は肉汁の滓の義です。月が沈んだ後の光を表す台湾字源（同14344）は䶻へ分離されています。肉月の内側の二画が右の縦画につながる䏙を共用します。 [漢語大字典2201頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2201)・[IRGの字源資料](https://www.unicode.org/irg/docs/n2239-RadicalComments.pdf#page=13)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
 
-<a name="u2f8dd"></a>
-
-## 𣏃 `U+2F8DD`　（再照合前）
-
-正準対応先　𣏃 `U+233C3`
-
-旧資料の採用字形　支
-
-『漢語大字典』は𣏃を支と同字とします。支は手を表す又を含みます。 [漢語大字典1244頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1244)
-
 <a name="u2f8e3"></a>
 
 ## 𣑭 `U+2F8E3`　（再照合前）
@@ -434,26 +404,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』は𤎫を光の古字とします。『說文解字』が示す、人の上に火を置く構成を採用します。 [漢語大字典2397頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2397)
 
-<a name="u2f923"></a>
-
-## 𤘈 `U+2F923`　（再照合前）
-
-正準対応先　𤘈 `U+24608`
-
-旧資料の採用字形　牙
-
-『漢語大字典』は牙の下に臼を置く𤘈を牙と同字とします。 [漢語大字典1499頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1499)
-
-<a name="u2f927"></a>
-
-## 𤠔 `U+2F927`　（再照合前）
-
-正準対応先　𤠔 `U+24814`
-
-旧資料の採用字形　猿
-
-『康熙字典』所引の『字彙』は𤠔を猿の俗字とします。犬偏と袁を含む猿を採用します。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𤠔)
-
 <a name="u2f92a"></a>
 
 ## 㺬 `U+2F92A`　（再照合前）
@@ -487,16 +437,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　㺸
 
 『漢語大字典』『異體字字典』の対照表では独立見出しです。上の𠆩と下の玉が採用字形と対応します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1184頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1184)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=10)
-
-<a name="u2f933"></a>
-
-## 㼛 `U+2F933`　（再照合前）
-
-正準対応先　㼛 `U+3F1B`
-
-旧資料の採用字形　鈃
-
-『漢語大字典』は酒器の義で㼛を鈃と同字とします。金と幵を含む鈃を採用します。 [漢語大字典1523頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1523)
 
 <a name="u2f935"></a>
 
@@ -557,16 +497,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　眔
 
 『漢語大字典』所引の『正字通』は𥄳の本字を眔とします。 [漢語大字典3111頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3111)
-
-<a name="u2f94c"></a>
-
-## 䂖 `U+2F94C`　（再照合前）
-
-正準対応先　䂖 `U+4096`
-
-旧資料の採用字形　石
-
-『漢語大字典』は点のある䂖を石の異体とします。 [漢語大字典2586頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2586)
 
 <a name="u2f94d"></a>
 
@@ -662,26 +592,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』は贈る穀物の義で䊠を餼と同字とします。 [漢語大字典3363頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3363)
 
-<a name="u2f969"></a>
-
-## 糣 `U+2F969`　（再照合前）
-
-正準対応先　糣 `U+7CE3`
-
-旧資料の採用字形　糝
-
-『漢語大字典』は米を原料とする食品の義で、糣を糝と同字とします。 [漢語大字典3369頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3369)
-
-<a name="u2f96b"></a>
-
-## 𥾆 `U+2F96B`　（再照合前）
-
-正準対応先　𥾆 `U+25F86`
-
-旧資料の採用字形　糾
-
-『漢語大字典』は右の部品を省いた𥾆を糾の異体とします。糸と丩を含む糾を採用します。 [漢語大字典3583頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3583)
-
 <a name="u2f96d"></a>
 
 ## 䌁 `U+2F96D`　（再照合前）
@@ -691,16 +601,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　䌁
 
 『漢語大字典』3650頁は衣服のひもの義で䙅と同じとし、別に『玉篇』の縄の義を掲げる。『康熙字典』も両義を記録する。Unicodeの原字図と採用字形はともに糸と要を持ち、衣偏と区別して独立した用法を保ちます。 [漢語大字典3650頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3650)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䌁)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
-
-<a name="u2f96f"></a>
-
-## 縂 `U+2F96F`　（再照合前）
-
-正準対応先　縂 `U+7E02`
-
-旧資料の採用字形　總
-
-『漢語大字典』は縂を總の異体とします。糸と悤を含む總を採用します。 [漢語大字典3658頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3658)
 
 <a name="u2f972"></a>
 
