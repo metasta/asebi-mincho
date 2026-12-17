@@ -78,14 +78,6 @@
 
 青空文庫の本文は「やさし」と読ませ、女偏に花を付けた形だと字の構成を明記する。日本語独自の用法として、この構成を持つ形を採用します。 [Unicode符号表](<https://www.unicode.org/charts/PDF/U4E00.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48392.html>)
 
-<a name="u6e7c"></a>
-
-## 湼 `U+6E7C`　（再照合前）
-
-旧資料の採用字形　涅
-
-『漢語大字典』と『異體字字典』の対照資料では涅の異体です。青空文庫の「涅湼（ニルバナ）」も同じ用法です。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=湼>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001666/card54421.html>)・[漢語大字典1800頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1800>)
-
 <a name="u7458"></a>
 
 ## 瑘 `U+7458`　（再照合前）
@@ -358,14 +350,6 @@
 
 『漢語大字典』では閉と同字です。『和名類聚抄』の「玉莖」条では、閉じる義と別に男性器を指す表記として門と牛の形を記します。 [漢語大字典4364頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4364>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001266/files/46820_29303.html>)
 
-<a name="u28d91"></a>
-
-## 𨶑 `U+28D91`　（再照合前）
-
-旧資料の採用字形　闃
-
-教育部・漢語大字典対照表で闃の異体。青空文庫の本文の「𨶑乎（ひつそり）」は闃の静寂の義に対応します。一点明朝正字が選ぶ門・狊の形を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=74421>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000153/card45460.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000153/card45464.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001670/card56127.html>)・[漢語大字典4391頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4391>)
-
 <a name="u295d6"></a>
 
 ## 𩗖 `U+295D6`　（再照合前）
@@ -381,14 +365,6 @@
 旧資料の採用字形　飼
 
 『漢語大字典』は給餌の義で飼と同字とします。『龍龕手鑑』はこの義で𩚅を俗字、飼を正字とします。 [漢語大字典4730頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4730>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=50896>)
-
-<a name="u2969a"></a>
-
-## 𩚚 `U+2969A`　（再照合前）
-
-旧資料の採用字形　𩚬
-
-『康熙字典』所引の『玉篇』と『異體字字典』は飢餓の義で𩚬と同字とします。『說文解字』の食と声符の戹を備えた𩚬を採用します。 [漢語大字典4732頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4732>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=109693>)
 
 <a name="u29b21"></a>
 

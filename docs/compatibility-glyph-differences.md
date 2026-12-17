@@ -38,16 +38,6 @@
 
 『異體字字典』所引の『說文解字』によると、高い建物を表す龐は广を含み、龍が声符です。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=13537)
 
-<a name="u2f800"></a>
-
-## 丽 `U+2F800`　（再照合前）
-
-正準対応先　丽 `U+4E3D`
-
-旧資料の採用字形　麗
-
-『異體字字典』は丽を麗の異体とし、麗の古文に由来する形とします。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A04756-002)
-
 <a name="u2f803"></a>
 
 ## 𠄢 `U+2F803`　（再照合前）
@@ -107,16 +97,6 @@
 旧資料の採用字形　𠨬
 
 採用字形と原字図は厂状の囲いと匕を備える。『異體字字典』は𠨬を独立見出しとし、卮・厄・庀の異体としても載せます。『漢語大字典』が厄に結ぶ形に加え、『龍龕手鑑』『康熙字典』にも酒器の用法があるため、卮・厄・庀のどの字形にも統一せず、採用字形で区別を保ちます。 [漢語大字典78頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=78)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00449-003)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𠨬)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
-
-<a name="u2f838"></a>
-
-## 𠭣 `U+2F838`　（再照合前）
-
-正準対応先　𠭣 `U+20B63`
-
-旧資料の採用字形　豚
-
-『異體字字典』は𠭣を豚の異体とします。『說文解字』に併載の肉と豕の構成を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=42614)
 
 <a name="u2f83c"></a>
 
@@ -178,30 +158,6 @@
 
 『正字通』は𢆃を𢅼の俗字とします。『說文解字』が示す巾と声符の夒から成る𢅼を採用します。 [漢語大字典871頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=871)・[說文解字・巾部](https://ctext.org/shuo-wen-jie-zi/jin-bu1/zh)
 
-<a name="u2f891"></a>
-
-## 𢌱 `U+2F891`　（再照合前）
-
-正準対応先　𢌱 `U+22331`
-
-同じ正準対応先を持つ字　[𢌱 `U+2F892`](compatibility-glyph-differences.md#u2f892)
-
-旧資料の採用字形　與
-
-『異體字字典』によると、𢌱は與の古文の楷書形です。一点明朝正字が回の古字「囘」に「回」の形を割り当てる例に基づき、與の字形を共用します。 [異體字字典の研訂](https://dict.variants.moe.edu.tw/dictView.jsp?ID=36903)・[一点明朝正字の「囘」の選定](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv#L3328)
-
-<a name="u2f892"></a>
-
-## 𢌱 `U+2F892`　（再照合前）
-
-正準対応先　𢌱 `U+22331`
-
-同じ正準対応先を持つ字　[𢌱 `U+2F891`](compatibility-glyph-differences.md#u2f891)
-
-旧資料の採用字形　與
-
-『異體字字典』によると、𢌱は與の古文の楷書形です。一点明朝正字が回の古字「囘」に「回」の形を割り当てる例に基づき、與の字形を共用します。 [異體字字典の研訂](https://dict.variants.moe.edu.tw/dictView.jsp?ID=36903)・[一点明朝正字の「囘」の選定](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv#L3328)
-
 <a name="u2f897"></a>
 
 ## 𣊸 `U+2F897`　（再照合前）
@@ -252,16 +208,6 @@
 
 『大漢和辞典』29321の䏙は肉汁の滓の義です。月が沈んだ後の光を表す台湾字源（同14344）は䶻へ分離されています。肉月の内側の二画が右の縦画につながる䏙を共用します。 [漢語大字典2201頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2201)・[IRGの字源資料](https://www.unicode.org/irg/docs/n2239-RadicalComments.pdf#page=13)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
 
-<a name="u2f8e3"></a>
-
-## 𣑭 `U+2F8E3`　（再照合前）
-
-正準対応先　𣑭 `U+2346D`
-
-旧資料の採用字形　柵
-
-『異體字字典』は𣑭を柵の異体とします。檢校表の柵では、木偏の右に横画が一本の冊を置きます。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=20885&la=0)
-
 <a name="u2f8e7"></a>
 
 ## 㮝 `U+2F8E7`　（再照合前）
@@ -283,16 +229,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　𣢧
 
 『漢語大字典』2292頁は𣢧を𤜹と同字とし、子犬を呼ぶ声を載せます。互換字の字源 T6-4A3F は別符号位置の䶾となり、台湾提出資料が挙げる『漢語方言大詞典』には同形の方言用例があります。一点明朝正字1.1では䶾と𣢧の実字形・字幅が同一なので、𣢧の字形を採用します。 [漢語大字典2292頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2292)
-
-<a name="u2f8f9"></a>
-
-## 𣫺 `U+2F8F9`　（再照合前）
-
-正準対応先　𣫺 `U+23AFA`
-
-旧資料の採用字形　育
-
-『漢語大字典』所引の『玉篇』は𣫺を育と同字とします。『說文解字』が示す𠫓と肉の構成を採用します。 [漢語大字典2551頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2551)
 
 <a name="u2f90a"></a>
 
@@ -482,16 +418,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』は酒器の義で𦈨を鈃と同字とします。金と幵を含む鈃を採用します。 [漢語大字典3132頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3132)
 
-<a name="u2f973"></a>
-
-## 𦉇 `U+2F973`　（再照合前）
-
-正準対応先　𦉇 `U+26247`
-
-旧資料の採用字形　缾
-
-『漢語大字典』所引の『字彙補』は𦉇を缾と同字とします。 [漢語大字典3134頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3134)
-
 <a name="u2f974"></a>
 
 ## 䍙 `U+2F974`　（再照合前）
@@ -631,16 +557,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　摷
 
 『正字通』は取る義の𦾱に対し、手部の摷を本来の形とします。『說文解字』の手と声符の巢を含む摷を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=101105)・[說文解字注・摷](https://kanji-database.sourceforge.net/dict/swjz/v23.html)
-
-<a name="u2f9b2"></a>
-
-## 䕫 `U+2F9B2`　（再照合前）
-
-正準対応先　䕫 `U+456B`
-
-旧資料の採用字形　夔
-
-『康熙字典』所引の『正字通』は䕫の草冠を訛りとします。一点明朝正字の夔の選定形を採用します。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䕫)
 
 <a name="u2f9bd"></a>
 
