@@ -326,14 +326,6 @@
 
 漢語大字典713頁は仏教の六字真言を音写する字と、海里の旧訳を載せる。青空文庫の本文も六字真言の用法。口と迷に従う形でその音写を保てる。 [漢語大字典713頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=713>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000119/card617.html>)
 
-<a name="u20f70"></a>
-
-## 𠽰 `U+20F70`　（再照合前）
-
-旧資料の採用字形　𠽰
-
-漢語大字典740頁の独立見出しは「低」と同音で小声で話す義。『詩と詩集』の狆の動作を表す字は、二度とも口偏・寔と注記されている。口・寔を備える形を採用します。 [漢語大字典740頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=740>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001667/card55014.html>)
-
 <a name="u21017"></a>
 
 ## 𡀗 `U+21017`　（再照合前）
@@ -422,22 +414,6 @@
 
 青空文庫の本文には糸・より糸を表す独立した音義の説明がある。『說文』も織糸・杼に関する字として幺に従う形を載せる。採用形の糸に関わる構成と整合。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𢇇>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card51368.html>)・[漢語大字典1171頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1171>)
 
-<a name="u2267e"></a>
-
-## 𢙾 `U+2267E`　（再照合前）
-
-旧資料の採用字形　𢙾
-
-『集韻』を引く漢語大字典2465頁は怨む義の独立見出し。和文の「𢙾慨」も感情を表す用法。心偏と更を持つ採用形で独立した見出しを保持する。 [漢語大字典2465頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2465>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001562/card55274.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𢙾>)
-
-<a name="u22931"></a>
-
-## 𢤱 `U+22931`　（再照合前）
-
-旧資料の採用字形　𢤱
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文の「𢤱悷」は『廣韻』『集韻』を引く『康熙字典』の、手に負えないさまの語と一致する。心と龍を備えた形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𢤱>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2537.html>)・[漢語大字典2537頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2537>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
@@ -477,14 +453,6 @@
 旧資料の採用字形　𤞵
 
 『漢語大字典』は狗と同字とし、『異體字字典』は豹の待考附録字に挙げます。字書間で対応先が一つに定まらず、『新撰類聚往来』の「𤞵猪（カモシヽ）」にも見える犭と完の形を保ちます。 [漢語大字典1448頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1448>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=42769>)・[新撰類聚往来・影印](<https://adeac.jp/viewitem/miyoshi-lib/viewer/viewer/0425/index.html?p=28>)
-
-<a name="u2482b"></a>
-
-## 𤠫 `U+2482B`　（再照合前）
-
-旧資料の採用字形　𤠫
-
-漢語大字典1461頁は民族名の表記を載せる。青空文庫の本文の「𤠫」に続く字もその民族名の読みを示す。採用形を引用元の表記として保つ。 [漢語大字典1461頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1461>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000125/card665.html>)
 
 <a name="u24d9b"></a>
 
@@ -558,14 +526,6 @@
 
 『日本その日その日』で粘土の「ひも」を表し、岸田劉生の日記は「繃𦄂」と書く。中国の装丁書で巻子本を結ぶ絹のひもの用例もある。糸偏と帶を備える形で日本語の「ひも」としての用例を保つ。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001764/card55990.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000311/card46257.html>)・[ウィスコンシン大学図書館・影印](<https://asset.library.wisc.edu/1711.dl/BYCZV6H7NCPW78E/R/file-86ed6.pdf>)
 
-<a name="u268c7"></a>
-
-## 𦣇 `U+268C7`　（再照合前）
-
-旧資料の採用字形　𦣇
-
-漢語大字典2282頁は臀部の肉を指す独立見出し。『下谷叢話』の「𦣇脱」には別の用法の可能性があるが、肉を表す字義を保てる月系部件と羅の形を採用します。 [漢語大字典2282頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2282>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)
-
 <a name="u26f20"></a>
 
 ## 𦼠 `U+26F20`　（再照合前）
@@ -581,14 +541,6 @@
 旧資料の採用字形　𧋬
 
 『中華字海』は螄と同字とし、『異體字字典』は螄の待考附録字とします。石井研堂『大利根の大物釣』では巻貝の螄と別に、釣り糸を指す「𧋬（す）」「鈎𧋬（はりす）」に虫と系の形を用います。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=70159>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/860397/1/161>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/860397/1/162>)
-
-<a name="u27547"></a>
-
-## 𧕇 `U+27547`　（再照合前）
-
-旧資料の採用字形　𧕇
-
-漢語大字典3104頁には蛇の義があり、『玉篇』『廣韻』を引く。青空文庫の本文も蛢と並べた漢詩の表記。虫と鮮を持つ採用形で独立した字の構成を保つ。 [漢語大字典3104頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3104>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58169.html>)
 
 <a name="u2793d"></a>
 
@@ -613,14 +565,6 @@
 旧資料の採用字形　𨈭
 
 『康熙字典』では聃の俗字。『隋書』百済伝や俀国伝の地名では「𨈭牟羅」「𨈭羅」と書く。青空文庫の本文も出典の用字を示す注なので、身体の「身」と冉を持つ形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𨈭>)・[韓国史データベース](<https://db.history.go.kr/diachronic/level.do?levelId=jo_013_0010_0020_0010>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001408/card50161.html>)・[漢語大字典4061頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4061>)
-
-<a name="u2834f"></a>
-
-## 𨍏 `U+2834F`　（再照合前）
-
-旧資料の採用字形　𨍏
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『集韻』の転がるという義は、日本語の「𨍏轢」の、転がして押しつける用例に対応します。車を意符とし、旁を落とする現形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𨍏>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000119/card2521.html>)・[漢語大字典3782頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3782>)
 
 <a name="u2871f"></a>
 
@@ -686,22 +630,6 @@
 
 漢語大字典4723頁は魑と同字で、『龍龕手鑑』が魑の俗字とする形を引く。青空での「ちみまうりやう」もその用法。一点明朝正字の魑の輪郭を採用します。 [漢語大字典4723頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4723>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card43466.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𩳦>)
 
-<a name="u29d69"></a>
-
-## 𩵩 `U+29D69`　（再照合前）
-
-旧資料の採用字形　𩵩
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。段注『說文』は魚を意符、夫を声符とする魚名。青空文庫でも魚名に用い、採用形の魚と夫に対応する。 [中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=211114&if=en>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000363/card42286.html>)・[漢語大字典4986頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4986>)
-
-<a name="u29e00"></a>
-
-## 𩸀 `U+29E00`　（再照合前）
-
-旧資料の採用字形　𩸀
-
-漢語大字典5011頁は大型の魚と河豚に似た魚の二義を記す。青空文庫の本文の「しょうさい」は河豚を表す。魚と朋を持つ採用形で両方の義に対応する。 [漢語大字典5011頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5011>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001562/card55100.html>)
-
 <a name="u2a269"></a>
 
 ## 𪉩 `U+2A269`　（再照合前）
@@ -709,14 +637,6 @@
 旧資料の採用字形　鹽
 
 教育部は鹽の画を省いた俗体と研訂し、『康熙字典』も同鹽。『ゆく雲』の「𪉩花」も塩の語義。鹽は一点明朝正字で塩にも割り当てられている。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=52855>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?char=%F0%AA%89%A9&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000064/card55674.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000370/card3514.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001242/card46443.html>)・[中國哲學書電子化計劃・字書 2](<https://ctext.org/dictionary.pl?if=gb&char=𪉩>)・[漢語大字典2755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2755>)
-
-<a name="u2a308"></a>
-
-## 𪌈 `U+2A308`　（再照合前）
-
-旧資料の採用字形　𪌈
-
-漢語大字典4902頁で『廣韻』『廣雅』を引く穀物の粉の義が、『ユタの歴史的研究』の供物「𪌈餅」と対応する。麥と比の親字の形を保ちます。 [漢語大字典4902頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4902>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000232/card54137.html>)
 
 <a name="u2a3c6"></a>
 
