@@ -238,16 +238,6 @@
 
 『正字通』は𢆃を𢅼の俗字とします。『說文解字』が示す巾と声符の夒から成る𢅼を採用します。 [漢語大字典871頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=871)・[說文解字・巾部](https://ctext.org/shuo-wen-jie-zi/jin-bu1/zh)
 
-<a name="u2f88a"></a>
-
-## 㡼 `U+2F88A`　（再照合前）
-
-正準対応先　㡼 `U+387C`
-
-旧資料の採用字形　㡼
-
-『漢語大字典』に独立見出しがあります。『玉篇』所引の倉の義があり、Unicodeの原字図と採用字形は广の下に曳系の形を置く同じ構成です。 [漢語大字典946頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=946)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=5)
-
 <a name="u2f891"></a>
 
 ## 𢌱 `U+2F891`　（再照合前）
@@ -291,16 +281,6 @@
 旧資料の採用字形　彝
 
 『漢語大字典』は𦇚を彝の古文とし、『異體字字典』も𦇚と𦇚を同じ見出しの異体に挙げます。 [漢語大字典1033頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1033)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=14002&powerMode=2&q=1)
-
-<a name="u2f89f"></a>
-
-## 忹 `U+2F89F`　（再照合前）
-
-正準対応先　忹 `U+5FF9`
-
-旧資料の採用字形　忹
-
-『漢語大字典』2435頁は狂の古文と、別音で邪曲・不正の義を分けます。Unicodeの原字図と採用字形はいずれも心偏と王。独立した音義を保てる忹の字形を採用します。 [漢語大字典2435頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2435)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=6)
 
 <a name="u2f8a2"></a>
 
@@ -528,26 +508,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『漢語大字典』所引の『玉篇』は𤰶を申の古文とします。 [漢語大字典2712頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2712)
 
-<a name="u2f937"></a>
-
-## 𤲒 `U+2F937`　（再照合前）
-
-正準対応先　𤲒 `U+24C92`
-
-旧資料の採用字形　𤲒
-
-『漢語大字典』2722頁は葦で編んだ器具の名を載せます。『異體字字典』には𢆟と共に掲出。採用字形は原字図と同じ田と并系の構成を保ち、旁は伝承形の幷に整えられている。 [漢語大字典2722頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2722)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=10)
-
-<a name="u2f939"></a>
-
-## 𢆟 `U+2F939`　（再照合前）
-
-正準対応先　𢆟 `U+2219F`
-
-旧資料の採用字形　𢆟
-
-『漢語大字典』128頁は𢆟を竹や葦で作る器として独立見出しに載せます。『異體字字典』は原字図と𢆟を同じ見出し𤲒の異体に挙げます。Unicodeの原字図と採用字形は由に似た左部と幷に当たる右部の構成が対応する。 [漢語大字典128頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=128)・[異體字字典](https://dict.variants.moe.edu.tw/appendix.jsp?ID=3&page=163)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=10)
-
 <a name="u2f93b"></a>
 
 ## 𤾡 `U+2F93B`　（再照合前）
@@ -567,16 +527,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　蘤
 
 『漢語大字典』『異體字字典』は𤾸を花の義の蘤に結び付けます。 [漢語大字典2839頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2839)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=114605&powerMode=2)
-
-<a name="u2f93e"></a>
-
-## 㿼 `U+2F93E`　（再照合前）
-
-正準対応先　㿼 `U+3FFC`
-
-旧資料の採用字形　㿼
-
-『漢語大字典』2739頁は碗と盞の義を持つ独立した見出し。『康熙字典』は原字が幵に従うと記す。採用字形では上の二つの横画が左右に分かれ、檢校表の幵に対応している。 [漢語大字典2739頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2739)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=㿼)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)
 
 <a name="u2f942"></a>
 
@@ -691,16 +641,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　𥮫
 
 原字図の米の横画は囲いの左右に出る。『康熙字典』はこの横画が長い形を𥮫と同字と明記する。『漢語大字典』3182頁も続く二つの見出しで竹簡に関わる古い形を扱う。竹と米を保つ𥮫の字形を採用します。 [漢語大字典3182頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3182)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𥮫)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
-
-<a name="u2f964"></a>
-
-## 䈧 `U+2F964`　（再照合前）
-
-正準対応先　䈧 `U+4227`
-
-旧資料の採用字形　䈧
-
-『漢語大字典』3219頁に筋が鳴る義があり、採用字形とUnicodeの原字図は竹と爲系の構成です。竹の下の伝承形を使える。 [漢語大字典3219頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3219)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
 
 <a name="u2f965"></a>
 
@@ -952,16 +892,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『正字通』は取る義の𦾱に対し、手部の摷を本来の形とします。『說文解字』の手と声符の巢を含む摷を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=101105)・[說文解字注・摷](https://kanji-database.sourceforge.net/dict/swjz/v23.html)
 
-<a name="u2f9b1"></a>
-
-## 𧃒 `U+2F9B1`　（再照合前）
-
-正準対応先　𧃒 `U+270D2`
-
-旧資料の採用字形　𧃒
-
-『漢語大字典』3554頁と『康熙字典』は『爾雅』釋草を引き、草名として音と義を載せます。Unicodeの原字図と採用字形は艸と縷に相当する構成で、縷の右旁の伝承形を採用します。 [漢語大字典3554頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3554)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𧃒)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
-
 <a name="u2f9b2"></a>
 
 ## 䕫 `U+2F9B2`　（再照合前）
@@ -1003,16 +933,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　䗹
 
 『漢語大字典』は䗹を毛虫を表す蛓と同字とします。日本語では石川啄木と徳冨蘆花が擬音「じじ」の表記に䗹を用い、『精選版 日本国語大辞典』にも蘆花の例があります。日本語の用法を区別できるよう、虫と慈を含む䗹の字形を共用します。 [漢語大字典3095頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095)・[精選版 日本国語大辞典「じじ」](https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736)・[石川啄木『天鵞絨』](https://www.aozora.gr.jp/cards/000153/files/4103_9484.html)
-
-<a name="u2f9c5"></a>
-
-## 𧙧 `U+2F9C5`　（再照合前）
-
-正準対応先　𧙧 `U+27667`
-
-旧資料の採用字形　𧙧
-
-『漢語大字典』3280頁は衣服の義で独立した見出しを立て、『玉篇』『廣韻』を引く。Unicodeの原字図は上の横画が通る开の形。採用字形は檢校表の幵に沿い、左右の横画を分けている。 [漢語大字典3280頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3280)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
 
 <a name="u2f9ca"></a>
 
@@ -1194,16 +1114,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』は剃髪の義で䪲を髡と同字とします。『說文解字』が示す髟と声符の兀を含む髡を採用します。 [漢語大字典4644頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4644)
 
-<a name="u2f9fd"></a>
-
-## 𩒖 `U+2F9FD`　（再照合前）
-
-正準対応先　𩒖 `U+29496`
-
-旧資料の採用字形　𩒖
-
-『漢語大字典』4646頁は頨𩒖として掲出。『集韻』の専用語の用例があり、頁を含む原字図と採用字形に対応があります。 [漢語大字典4646頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4646)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
 <a name="u2f9fe"></a>
 
 ## 頋 `U+2F9FE`　（再照合前）
@@ -1267,16 +1177,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　䳸
 
 『漢語大字典』に独立見出し。Unicodeの原字図と採用字形は麻の下に鳥を置く構成です。 [漢語大字典4966頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4966)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2fa12"></a>
-
-## 𪄅 `U+2FA12`　（再照合前）
-
-正準対応先　𪄅 `U+2A105`
-
-旧資料の採用字形　𪄅
-
-『漢語大字典』に独立見出し。Unicodeの原字図と採用字形は鳥の上に殺を置く構成です。同じ親字に対して伝承形の殺の部品を採用します。 [漢語大字典4959頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4959)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
 <a name="u2fa14"></a>
 
