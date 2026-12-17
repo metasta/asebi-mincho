@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u3d91"></a>
-
-## 㶑 `U+3D91`　（再照合前）
-
-旧資料の採用字形　瀲
-
-『漢語大字典』対照表は瀲と同字とし、『異體字字典』も瀲の異体とする。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=-62615&la=0)
-
 <a name="u4bfb"></a>
 
 ## 䯻 `U+4BFB`　（再照合前）
@@ -19,22 +11,6 @@
 旧資料の採用字形　髻
 
 『漢語大詞典』は髻と同字とする。青空文庫では「もとどり」の義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/000207/card47129.html)
-
-<a name="u5813"></a>
-
-## 堓 `U+5813`　（再照合前）
-
-旧資料の採用字形　岸
-
-『漢語大字典』対照表は岸と同字とし、『異體字字典』の対照表も岸の異体とする。 [字書の対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)
-
-<a name="u7bd0"></a>
-
-## 篐 `U+7BD0`　（再照合前）
-
-旧資料の採用字形　箍
-
-『漢語大字典』対照表は箍と同字とする。『真景累ヶ淵』の「たが」の用例も合致する。 [青空文庫の用例](https://www.aozora.gr.jp/cards/000989/card350.html)
 
 <a name="u9222"></a>
 
@@ -52,14 +28,6 @@
 
 符号表の冫＋夋を採る。冫は点と右上への挑ね、夋は允と三画の夂で構成する。 [檢校表65頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=66)・[檢校表110頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=111)・[青空文庫](https://www.aozora.gr.jp/cards/000165/card1210.html)
 
-<a name="u20610"></a>
-
-## 𠘐 `U+20610`　（再照合前）
-
-旧資料の採用字形　凜
-
-『漢語大字典』対照表は凜と同字とする。『北越雪譜』の用例は「凜然」の義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/001930/card58400.html)
-
 <a name="u20f05"></a>
 
 ## 𠼅 `U+20F05`　（再照合前）
@@ -68,14 +36,6 @@
 
 『泥沼呪文』の外字注は、哭の犬を奄に換えた形とする。奄の下部は中央の曲画が上へ突き出る形とする。 [檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[推薦形體表23頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=24)・[青空文庫](https://www.aozora.gr.jp/cards/000371/files/53960_57595.html)
 
-<a name="u20f2b"></a>
-
-## 𠼫 `U+20F2B`　（再照合前）
-
-旧資料の採用字形　銜
-
-『漢語大字典』対照表は銜と同字とし、『異體字字典』の対照表も銜の異体とする。『ファウスト』では口にくわえる義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/001025/card50909.html)
-
 <a name="u21071"></a>
 
 ## 𡁱 `U+21071`　（再照合前）
@@ -83,14 +43,6 @@
 旧資料の採用字形　口＋熙
 
 『努力論』の外字注は口＋煕とする。右は一点明朝正字の熙と同じく、上に𦣝と巳、下に四点を置く。 [檢校表68頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=69)・[推薦形體表60頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=61)・[青空文庫](https://www.aozora.gr.jp/cards/000051/files/4331_42264.html)
-
-<a name="u21c37"></a>
-
-## 𡰷 `U+21C37`　（再照合前）
-
-旧資料の採用字形　戽
-
-『異體字字典』の対照表は戽の異体とする。『悟浄出世』では水をくむ義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/000119/card2521.html)
 
 <a name="u21d67"></a>
 
@@ -131,14 +83,6 @@
 旧資料の採用字形　火偏＋王
 
 『新奇談クラブ』の外字注は火＋王とする。右の王は初画を横画とし、中横を最も短くする。 [檢校表85頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=86)・[檢校表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=103)・[青空文庫](https://www.aozora.gr.jp/cards/001670/files/56129_71922.html)
-
-<a name="u24360"></a>
-
-## 𤍠 `U+24360`　（再照合前）
-
-旧資料の採用字形　熱
-
-『異體字字典』の対照表は熱の異体とする。『巴里より』に同じ船名の「𤍠田丸」「熱田丸」の両表記がある。 [青空文庫の本文](https://www.aozora.gr.jp/cards/000320/files/2168_42800.html)
 
 <a name="u24385"></a>
 
@@ -236,14 +180,6 @@
 
 草冠と刖の構成を採る。草冠は四画とし、刖の月の内側の二横は右の竪画から離す。 [檢校表80頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81)・[檢校表103頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=104)・[檢校表105頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=106)・[青空文庫](https://www.aozora.gr.jp/cards/001670/card55088.html)
 
-<a name="u27783"></a>
-
-## 𧞃 `U+27783`　（再照合前）
-
-旧資料の採用字形　襞
-
-『異體字字典』の対照表は襞の異体とする。青空文庫の用例は「ひだ」の義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/000358/card2063.html)
-
 <a name="u28506"></a>
 
 ## 𨔆 `U+28506`　（再照合前）
@@ -267,14 +203,6 @@
 旧資料の採用字形　金偏＋宰
 
 『「あばた」も「えくぼ」、「えくぼ」も「あばた」』の外字注の構成を採る。宀の頂は直点、辛の初画は横画とする。 [檢校表55頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=56)・[檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[青空文庫](https://www.aozora.gr.jp/cards/001344/card49788.html)
-
-<a name="u28d59"></a>
-
-## 𨵙 `U+28D59`　（再照合前）
-
-旧資料の採用字形　闃
-
-『漢語大字典』対照表は闃と同字とし、『異體字字典』の対照表も闃の異体とする。『湖畔』では周囲が静まり返る義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/001224/card46090.html)
 
 <a name="u29170"></a>
 
@@ -331,14 +259,6 @@
 旧資料の採用字形　女偏＋邦
 
 女と邦の構成を採る。女偏の末画は水平とし、邦の左の丰は横画で始める。 [檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[推薦形體表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=103)・[青空文庫](https://www.aozora.gr.jp/cards/000037/card1418.html)
-
-<a name="u2abae"></a>
-
-## 𪮮 `U+2ABAE`　（再照合前）
-
-旧資料の採用字形　撠
-
-『國譯史記列傳』の原文の「搏𪮮」に対し、訳と訳注には「搏撠」とある。推薦形體表の撠の字形を共用する。 [推薦形體表158頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=159)・[青空文庫](https://www.aozora.gr.jp/cards/001524/files/51920_75904.html)
 
 <a name="u2ada6"></a>
 
