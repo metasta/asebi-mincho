@@ -468,16 +468,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『廣韻』の都歷切は、𥐝を「𥕐磓」の𥕐と同字とします。 [廣韻・都歷切](https://ytenx.org/kyonh/sieux/3676/)・[漢語大字典2587頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2587)
 
-<a name="u2f952"></a>
-
-## 𥘦 `U+2F952`　（再照合前）
-
-正準対応先　𥘦 `U+25626`
-
-旧資料の採用字形　赦
-
-『漢語大字典』は示と攵を含む𥘦を赦の異体とします。赤と攵を含む赦を採用します。 [漢語大字典1556頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1556)
-
 <a name="u2f958"></a>
 
 ## 䄯 `U+2F958`　（再照合前）
