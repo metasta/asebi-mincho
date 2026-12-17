@@ -4,18 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="ufacb"></a>
-
-## 頋 `U+FACB`　（再照合前）
-
-正準対応先　頋 `U+980B`
-
-同じ正準対応先を持つ字　[頋 `U+2F9FE`](compatibility-glyph-differences.md#u2f9fe)・[頋 `U+2F9FF`](compatibility-glyph-differences.md#u2f9ff)
-
-旧資料の採用字形　頋
-
-『漢語大字典』は頋に「靜」の義を載せます。顧の俗字に当たる朝鮮字源は𮨇へ分離されています。頋の字形を共用します。 [漢語大字典4647頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4647)・[IRGの分離資料](https://www.unicode.org/irg/docs/n2786-Disunify.pdf)
-
 <a name="ufad9"></a>
 
 ## 龎 `U+FAD9`　（再照合前）
@@ -25,16 +13,6 @@
 旧資料の採用字形　龐
 
 『異體字字典』所引の『說文解字』によると、高い建物を表す龐は广を含み、龍が声符です。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=13537)
-
-<a name="u2f803"></a>
-
-## 𠄢 `U+2F803`　（再照合前）
-
-正準対応先　𠄢 `U+20122`
-
-旧資料の採用字形　𠄢
-
-『漢語大字典』23頁は、𠄢を亘と同字とし、『正字通』の篆形を引く。原字図の中の囘は採用字形にあります。『說文解字』の二と回転を表す形の組合せに合います。一点明朝正字の亘の表示は亙と同じ字形なので、ここでは亘の語源を保つ𠄢の字形を採用します。 [漢語大字典23頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=23)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=2)
 
 <a name="u2f812"></a>
 
@@ -66,16 +44,6 @@
 
 採用字形と原字図は厂状の囲いと匕を備える。『異體字字典』は𠨬を独立見出しとし、卮・厄・庀の異体としても載せます。『漢語大字典』が厄に結ぶ形に加え、『龍龕手鑑』『康熙字典』にも酒器の用法があるため、卮・厄・庀のどの字形にも統一せず、採用字形で区別を保ちます。 [漢語大字典78頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=78)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00449-003)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𠨬)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
 
-<a name="u2f83c"></a>
-
-## 咞 `U+2F83C`　（再照合前）
-
-正準対応先　咞 `U+549E`
-
-旧資料の採用字形　咞
-
-『漢語大字典』633頁は「哯」と同じ吐く義と、「蜆」と同じ貝の義を分けます。原字図と採用字形の口偏の同形で両義に対応できる。 [漢語大字典633頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=633)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=3)
-
 <a name="u2f859"></a>
 
 ## 𡓤 `U+2F859`　（再照合前）
@@ -85,16 +53,6 @@
 旧資料の採用字形　𡓤
 
 『漢語大字典』は正準対応先の𡓤を墤、『異體字字典』は互換側の台湾原字を隤に結び付けます。『大漢和辞典』5585は𡓤をクワイとし、墤の本字とします。字書で参照先が一つに定まらないため、土偏の𡓤を共用します。 [漢語大字典535頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=535)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=74656&powerMode=2)
-
-<a name="u2f879"></a>
-
-## 峀 `U+2F879`　（再照合前）
-
-正準対応先　峀 `U+5CC0`
-
-旧資料の採用字形　岫
-
-台湾原字の山＋由は岫の異体です。山＋田の形は別字の邦の古字に当たります。部品の配置差を本文用の形に統一する基準を適用し、推薦形體表の山偏＋由を採用します。 [字源分離の資料](https://www.unicode.org/wg2/docs/n5259-IRGN2676Disunify5CC0.pdf)・[推薦形體表28頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=29)
 
 <a name="u2f897"></a>
 
@@ -115,16 +73,6 @@
 旧資料の採用字形　𣢧
 
 『漢語大字典』2292頁は𣢧を𤜹と同字とし、子犬を呼ぶ声を載せます。互換字の字源 T6-4A3F は別符号位置の䶾となり、台湾提出資料が挙げる『漢語方言大詞典』には同形の方言用例があります。一点明朝正字1.1では䶾と𣢧の実字形・字幅が同一なので、𣢧の字形を採用します。 [漢語大字典2292頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2292)
-
-<a name="u2f90a"></a>
-
-## 㴳 `U+2F90A`　（再照合前）
-
-正準対応先　㴳 `U+3D33`
-
-旧資料の採用字形　㴳
-
-『漢語大字典』1814頁は泥の義で㙙と同じとし、別に㴳鴻の「無知」の義を載せます。『康熙字典』は『說文解字』を引いて、水・土・尨の構成で工は訛りとします。採用字形とUnicodeの原字図には土があり、二つの用法を保てる。 [漢語大字典1814頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1814)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=㴳)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=9)
 
 <a name="u2f93b"></a>
 
@@ -196,26 +144,6 @@
 
 『漢語大字典』所引の『正字通』は𦓚を端の篆書の形とします。 [漢語大字典3005頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3005)
 
-<a name="u2f97e"></a>
-
-## 𦖨 `U+2F97E`　（再照合前）
-
-正準対応先　𦖨 `U+265A8`
-
-旧資料の採用字形　𦖨
-
-『類篇』は右が剌の𦖨を郎達切、右が刺の𦖝を七賜切とします。刺を含む台湾字源は𦖝へ分離されています。耳と剌を含む𦖨を共用します。 [類篇・耳部](https://ctext.org/wiki.pl?chapter=134005&if=gb&remap=gb)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
-
-<a name="u2f984"></a>
-
-## 䐋 `U+2F984`　（再照合前）
-
-正準対応先　䐋 `U+440B`
-
-旧資料の採用字形　䐋
-
-Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月偏の字源はU+4DBCに分離されています。病を表す字に対応する、内側の二画が右の縦画につながる肉月の䐋を共用します。 [IRGの字源資料](https://www.unicode.org/irg/docs/n2239-RadicalComments.pdf#page=20)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
-
 <a name="u2f997"></a>
 
 ## 𦬼 `U+2F997`　（再照合前）
@@ -258,26 +186,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』は䗹を毛虫を表す蛓と同字とします。日本語では石川啄木と徳冨蘆花が擬音「じじ」の表記に䗹を用い、『精選版 日本国語大辞典』にも蘆花の例があります。日本語の用法を区別できるよう、虫と慈を含む䗹の字形を共用します。 [漢語大字典3095頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095)・[精選版 日本国語大辞典「じじ」](https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736)・[石川啄木『天鵞絨』](https://www.aozora.gr.jp/cards/000153/files/4103_9484.html)
 
-<a name="u2f9cc"></a>
-
-## 𧥦 `U+2F9CC`　（再照合前）
-
-正準対応先　𧥦 `U+27966`
-
-旧資料の採用字形　訏
-
-𧥦には、𧨄（返事を拒む声）の異体としての記載もあります。『異體字字典』は𧥦を訏の異体とし、𧥦の日本字源（MJ048809）も訏の元字（『大漢和辞典』35232）に当たるため、両符号で訏の字形を共用します。 [異體字字典「𧥦」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=103148&q=1) [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=71167&q=1)・[MJ文字情報一覧表](https://moji.or.jp/mojikiban/mjlist/)・[IRG資料・大漢和辞典の紙面](https://www.unicode.org/irg/docs/n1395-MisUnifiedIdeographs.pdf#page=8)
-
-<a name="u2f9cd"></a>
-
-## 䚾 `U+2F9CD`　（再照合前）
-
-正準対応先　䚾 `U+46BE`
-
-旧資料の採用字形　䚾
-
-『漢語大字典』4205頁は念の義を載せ、䛘と同じとする一説も引く。Unicodeの原字図と採用字形は言と壬を持ちます。独立見出しを保つため、伝承形の壬を備えた䚾の字形を採用します。 [漢語大字典4205頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4205)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=14)
-
 <a name="u2f9d3"></a>
 
 ## 𧲨 `U+2F9D3`　（再照合前）
@@ -307,37 +215,3 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　霶
 
 『漢語大字典』所引の『龍龕手鑑』は、大雨の義で𩅅を霶の俗字とします。 [漢語大字典4338頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4338)
-
-<a name="u2f9fe"></a>
-
-## 頋 `U+2F9FE`　（再照合前）
-
-正準対応先　頋 `U+980B`
-
-同じ正準対応先を持つ字　[頋 `U+FACB`](compatibility-glyph-differences.md#ufacb)・[頋 `U+2F9FF`](compatibility-glyph-differences.md#u2f9ff)
-
-旧資料の採用字形　頋
-
-『漢語大字典』は頋に「靜」の義を載せます。頋の台湾字源は頋の台湾字源と字形・音が一致します。頋の字形を共用します。 [漢語大字典4647頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4647)・[IRGの分離資料](https://www.unicode.org/irg/docs/n2786-Disunify.pdf)
-
-<a name="u2f9ff"></a>
-
-## 頋 `U+2F9FF`　（再照合前）
-
-正準対応先　頋 `U+980B`
-
-同じ正準対応先を持つ字　[頋 `U+FACB`](compatibility-glyph-differences.md#ufacb)・[頋 `U+2F9FE`](compatibility-glyph-differences.md#u2f9fe)
-
-旧資料の採用字形　頋
-
-『漢語大字典』は頋に「靜」の義を載せます。顧の俗字に当たる台湾字源は𮨇へ分離されています。頋の字形を共用します。 [漢語大字典4647頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4647)・[IRGの分離資料](https://www.unicode.org/irg/docs/n2786-Disunify.pdf)
-
-<a name="u2fa14"></a>
-
-## 𪊑 `U+2FA14`　（再照合前）
-
-正準対応先　𪊑 `U+2A291`
-
-旧資料の採用字形　𪊑
-
-『漢語大字典』5043頁は『爾雅』などを引き、力のある鹿の意味で麉に同じとします。檢校表96頁が麉に指定する声符は幵。Unicodeの原字図と採用字形は鹿の下に幵を置き、二つの意味・音の要素を持ちます。 [漢語大字典5043頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5043)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
