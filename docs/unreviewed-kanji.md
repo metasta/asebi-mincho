@@ -12,22 +12,6 @@
 
 『康熙字典』が、緫から揔を経て牛偏に訛った形として説明する。教育部も總の異体に載せる。『福翁自伝』の「㹅掛（そうがか）り」は總の用法に対応します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=㹅>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=-33811>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000296/card1864.html>)・[漢語大字典2129頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2129>)
 
-<a name="u3fbe"></a>
-
-## 㾾 `U+3FBE`　（再照合前）
-
-旧資料の採用字形　㾾
-
-『康熙字典』は『廣韻』『集韻』を引き、喉の病など複数の音義を立てる。㿌との異体関係がある一方、青空文庫の本文は『続開巻一笑』の病に関わる表記をそのまま引く。疒に兼を備える独立見出しを保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=㾾>)・[漢語大字典2879頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2879>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2542.html>)
-
-<a name="u3fe0"></a>
-
-## 㿠 `U+3FE0`　（再照合前）
-
-旧資料の採用字形　㿠
-
-古い医書では顔色が青白いさまに「㿠白」と用いる。青空文庫では「㿠々（こうこう）たる発光体」と白く見える場面に用いる。両方の用法に対して白と光から成る現形を保ちます。 [漢語大詞典と本文](<https://www.shidianguji.com/character/%E3%BF%A0>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000255/card1403.html>)・[漢語大字典2834頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2834>)
-
 <a name="u41ff"></a>
 
 ## 䇿 `U+41FF`　（再照合前）
@@ -78,14 +62,6 @@
 
 『漢語大詞典』は䞇を贄と同字とし、宋刊本『資治通鑑』には同一人物の「陸䞇」「陸贄」が見えます。 [漢語大詞典と本文](<https://www.shidianguji.com/character/%E4%9E%87>)
 
-<a name="u4932"></a>
-
-## 䤲 `U+4932`　（再照合前）
-
-旧資料の採用字形　䤲
-
-漢語大字典対照表の親字。青空文庫の本文は「鍮䤲門」として具体的な建物の名称に用いる。金と赤で作る形は表記上の根拠があり、別資料にある元素名の義とは別に日本語の用法を記録する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䤲>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001562/card58019.html>)・[漢語大字典4526頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4526>)
-
 <a name="u49a7"></a>
 
 ## 䦧 `U+49A7`　（再照合前）
@@ -125,22 +101,6 @@
 旧資料の採用字形　婲
 
 青空文庫の本文は「やさし」と読ませ、女偏に花を付けた形だと字の構成を明記する。日本語独自の用法として、この構成を持つ形を採用します。 [Unicode符号表](<https://www.unicode.org/charts/PDF/U4E00.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48392.html>)
-
-<a name="u61da"></a>
-
-## 懚 `U+61DA`　（再照合前）
-
-旧資料の採用字形　懚
-
-『廣韻』『集韻』は㒚に通じる「人に依る」義を載せます。青空文庫には「惻懚（そくいん）」の表記も見え、忄と㥯を備えた形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=懚>)・[漢語大字典2532頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2532>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000096/card2093.html>)
-
-<a name="u6312"></a>
-
-## 挒 `U+6312`　（再照合前）
-
-旧資料の採用字形　挒
-
-『康熙字典』は捩の通用関係と、引き離す独立した見出しの両方を載せる。青空文庫の本文は古い地名「挒（カガ）」の字自体を論じる。扌と列に従う採用形で独立見出しと引用を保つ。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=挒>)・[漢語大字典1976頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1976>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001566/card58544.html>)
 
 <a name="u6a70"></a>
 
@@ -190,14 +150,6 @@
 
 『康熙字典』が『玉篇』を引いて谷川の義を載せ、澗と通じるとする。森鷗外の文章では人名「森田梅磵」で見えます。石と間を持つ形を人名に保つ。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=磵>)・[漢語大字典2629頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2629>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)
 
-<a name="u7971"></a>
-
-## 祱 `U+7971`　（再照合前）
-
-旧資料の採用字形　祱
-
-異体の䬽に対して、『集韻』では小さな祭り、『博雅』では祭りの意味を記す。青空文庫の本文は「字書に祱（ぜい）」と字そのものを挙げる。祭りを表す示偏と兌を持つ形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=祱>)・[漢語大字典2568頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2568>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)
-
 <a name="u7d98"></a>
 
 ## 綘 `U+7D98`　（再照合前）
@@ -213,14 +165,6 @@
 旧資料の採用字形　翑
 
 『爾雅注疏』釋畜の両後足が白い馬を示す独立した語義が、青空文庫の本文の「翑（く）」と一致。羽と句を持つ採用形は推薦形體表と一致する。 [中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=920744&if=en>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2537.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=214>)・[漢語大字典3566頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3566>)
-
-<a name="u81a7"></a>
-
-## 膧 `U+81A7`　（再照合前）
-
-旧資料の採用字形　膧
-
-『大漢和辞典』29859の膧は肉部で、肥えたさまと膧腔の義を載せます。月の光を表す「朣朧」の朣（同14400）は月部です。檢校表の区別に基づき、横二画が右の縦画につながる肉月の形を採用します。 [檢校表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=52>)
 
 <a name="u82fc"></a>
 
@@ -277,14 +221,6 @@
 旧資料の採用字形　鷳
 
 漢語大字典4969頁は鷴と同字とし、異體字字典は鷳の異体とする。どちらもシロキジを表す。青空文庫の本文の「白鷼亭」は鳥の名を用いた屋号。元の字形の間は門の中が日で、『說文』が声符とする閒は月を入れる。閒と鳥を持つ既存の鷳を採用します。 [漢語大字典4969頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4969>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=112835&la=0>)・[漢語多功能字庫](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%B7%B4>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000305/card50391.html>)
-
-<a name="u209e9"></a>
-
-## 𠧩 `U+209E9`　（再照合前）
-
-旧資料の採用字形　𠧩
-
-漢語大字典109頁が『說文』を引き、易の卦の上半分を指し卜を意符、每を声符とする字と記す。青空文庫の本文は易の用語「貞𠧩（ていかい）」。異体の悔へ振り替えると占いの部件を失うため、卜を持つ輪郭を採用します。 [漢語大字典109頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=109>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000051/card1452.html>)
 
 <a name="u20e97"></a>
 
@@ -422,14 +358,6 @@
 
 漢語大字典2945頁は器物にひびが入る義と、披に通じる義を分け、前者は皮に従う形もあると記す。青空文庫の本文の鐘の「𤿎裂」は前者。披と区別でき、比と皮を備えた現形を保ちます。 [漢語大字典2945頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2945>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card1916.html>)
 
-<a name="u25500"></a>
-
-## 𥔀 `U+25500`　（再照合前）
-
-旧資料の採用字形　𥔀
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『玉篇』の石の響きの義が、青空文庫の本文の大きなものが谷に落ち響く場面に当たる。石と訇に従う構成を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𥔀>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001373/card55993.html>)・[漢語大字典2617頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2617>)
-
 <a name="u25550"></a>
 
 ## 𥕐 `U+25550`　（再照合前）
@@ -477,14 +405,6 @@
 旧資料の採用字形　𧋬
 
 『中華字海』は螄と同字とし、『異體字字典』は螄の待考附録字とします。石井研堂『大利根の大物釣』では巻貝の螄と別に、釣り糸を指す「𧋬（す）」「鈎𧋬（はりす）」に虫と系の形を用います。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=70159>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/860397/1/161>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/860397/1/162>)
-
-<a name="u2793d"></a>
-
-## 𧤽 `U+2793D`　（再照合前）
-
-旧資料の採用字形　𧤽
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『說文』所引の糸を巻き取る道具の義が、青空文庫の本文の白糸の「わく」に対応します。字書には角が対になる義もあり、角と閒の構成を維持する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𧤽>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000118/card613.html>)・[漢語大字典4189頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4189>)
 
 <a name="u2822d"></a>
 
