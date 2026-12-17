@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u3e45"></a>
-
-## 㹅 `U+3E45`　（再照合前）
-
-旧資料の採用字形　總
-
-『康熙字典』が、緫から揔を経て牛偏に訛った形として説明する。教育部も總の異体に載せる。『福翁自伝』の「㹅掛（そうがか）り」は總の用法に対応します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=㹅>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=-33811>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000296/card1864.html>)・[漢語大字典2129頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2129>)
-
 <a name="u41ff"></a>
 
 ## 䇿 `U+41FF`　（再照合前）
@@ -62,22 +54,6 @@
 
 『漢語大詞典』は䞇を贄と同字とし、宋刊本『資治通鑑』には同一人物の「陸䞇」「陸贄」が見えます。 [漢語大詞典と本文](<https://www.shidianguji.com/character/%E4%9E%87>)
 
-<a name="u49a7"></a>
-
-## 䦧 `U+49A7`　（再照合前）
-
-旧資料の採用字形　鬩
-
-『漢語大字典』と『異體字字典』は鬩の異体とし、『說文解字』の鬩は鬥と兒に従います。白秋の「䦧寂」には闃寂と読む解釈があり、鬩と異なる独立した用法を確定する資料は得られませんでした。 [漢語大字典4381頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4381>)・[原典の影印](<https://upload.wikimedia.org/wikipedia/commons/6/66/NDL1145816_%E7%99%BD%E7%A7%8B%E8%A9%A9%E9%9B%86_1_part2.pdf#page=84>)・[日本国語大辞典](<https://kotobank.jp/word/%E9%97%83%E5%AF%82-489681>)
-
-<a name="u4a07"></a>
-
-## 䨇 `U+4A07`　（再照合前）
-
-旧資料の採用字形　雙
-
-教育部は隻を二つ並べた俗体と研訂し、漢語大字典対照表も「同」。『伊沢蘭軒』の「十䨇」は十雙（じふさう）。二隹を又で持つ既存の雙を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=49110&la=1>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)・[漢語大字典4422頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4422>)
-
 <a name="u585c"></a>
 
 ## 塜 `U+585C`　（再照合前）
@@ -102,14 +78,6 @@
 
 青空文庫の本文は「やさし」と読ませ、女偏に花を付けた形だと字の構成を明記する。日本語独自の用法として、この構成を持つ形を採用します。 [Unicode符号表](<https://www.unicode.org/charts/PDF/U4E00.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48392.html>)
 
-<a name="u6a70"></a>
-
-## 橰 `U+6A70`　（再照合前）
-
-旧資料の採用字形　槔
-
-『田舎教師』と『父の婚禮』で汲水具の「はねつるべ」を指す。教育部の研訂は白を上に持つ皋を声符とする槔を正字とし、橰を俗字とする。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=60633&q=1>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000214/card1668.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000248/card51229.html>)・[漢語大字典1387頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1387>)
-
 <a name="u6e7c"></a>
 
 ## 湼 `U+6E7C`　（再照合前）
@@ -117,14 +85,6 @@
 旧資料の採用字形　涅
 
 『漢語大字典』と『異體字字典』の対照資料では涅の異体です。青空文庫の「涅湼（ニルバナ）」も同じ用法です。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=湼>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001666/card54421.html>)・[漢語大字典1800頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1800>)
-
-<a name="u6e86"></a>
-
-## 溆 `U+6E86`　（再照合前）
-
-旧資料の採用字形　漵
-
-『下谷叢話』の漢詩では水辺。教育部本文は溆を異体に挙げ、水を意符、敘を声符とする漵を水辺の義に説明する。一点明朝正字が漵に選定する潊の輪郭を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62265>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62266>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)・[漢語大字典1802頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1802>)・[漢語大字典1848頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1848>)
 
 <a name="u7458"></a>
 
@@ -181,14 +141,6 @@
 旧資料の採用字形　蕳
 
 『伊沢蘭軒』では森鷗外が、別号「蕳斎」の表記として葌・䔵と区別し、異同を論じる。字形を指す引用に三形が必要で、艸と間を備える採用形は推薦形體表とも一致する。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=310>)
-
-<a name="u861d"></a>
-
-## 蘝 `U+861D`　（再照合前）
-
-旧資料の採用字形　蘞
-
-二書が蘞と関連付ける。漢語大字典3553頁所引の『正字通』は一般の字書が蘞を用い、欠に従う形を俗字とする。青空文庫の本文の「ゑぐし」には植物の渋み・苦みに関わる蘞の用法が当たり、攵を備えた既存の正字を採用します。 [漢語大字典3553頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3553>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000106/card52354.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000106/card52370.html>)
 
 <a name="u8808"></a>
 
@@ -294,14 +246,6 @@
 
 康熙字典は『字彙』に基づき耆と同音で仏典に見えるとし、『正字通』の訛字説も併記する。『古代国語の音韻に就いて』と『国語音韻の変遷』では、奈良朝の「ぎ」を表す用字として耆や祇とともに比較する。山・耆の形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡺸>)・[漢語大字典816頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=816>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000061/card510.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000061/card377.html>)
 
-<a name="u21ecb"></a>
-
-## 𡻋 `U+21ECB`　（再照合前）
-
-旧資料の採用字形　窟
-
-『漢語大字典』と『異體字字典』はともに窟の異体。同じ漢詩の「月𡻋」は月のすみかを表す「月窟」。屈を声符とする窟の既存輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡻋>)・[漢語大字典813頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=813>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card49809.html>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
@@ -318,14 +262,6 @@
 
 『漢語大字典』と『異體字字典』はともに攫との異体関係を載せ、『篇海』も同攫。青空文庫の本文の「引𤔩（ひきつか）めば」はつかみ取る義で攫と一致する。既存の攫を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𤔩>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000981/card3646.html>)・[漢語大字典2184頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2184>)
 
-<a name="u245c9"></a>
-
-## 𤗉 `U+245C9`　（再照合前）
-
-旧資料の採用字形　窗
-
-『漢語大字典』と『異體字字典』はともに窗の異体。『康熙字典』でも牎の俗字。青空文庫の本文の「𤗉間」は窓辺を表すため、一点明朝正字の窗の既存輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𤗉>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)・[漢語大字典2162頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2162>)
-
 <a name="u247b5"></a>
 
 ## 𤞵 `U+247B5`　（再照合前）
@@ -341,14 +277,6 @@
 旧資料の採用字形　悒
 
 漢語大字典2863頁は『字彙』の「憂う病」の義を引き、『正字通』が本来は悒に作ると記す。青空文庫の本文の漢詩も憂いを述べる文脈で、同じ音義を保つ既存の悒の輪郭を採用します。 [漢語大字典2863頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2863>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58169.html>)
-
-<a name="u24ea8"></a>
-
-## 𤺨 `U+24EA8`　（再照合前）
-
-旧資料の採用字形　瘡
-
-教育部の研訂は、瘡の声符の倉を同音の創に換えた異体とする。青空文庫の本文は戦闘で負う「きず」の語義。疒と倉を持つ瘡の輪郭を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=-29001&la=0>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001869/card59470.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𤺨>)・[漢語大字典2887頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2887>)
 
 <a name="u24fce"></a>
 
@@ -477,14 +405,6 @@
 旧資料の採用字形　魑
 
 漢語大字典4723頁は魑と同字で、『龍龕手鑑』が魑の俗字とする形を引く。青空での「ちみまうりやう」もその用法。一点明朝正字の魑の輪郭を採用します。 [漢語大字典4723頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4723>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card43466.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𩳦>)
-
-<a name="u2a269"></a>
-
-## 𪉩 `U+2A269`　（再照合前）
-
-旧資料の採用字形　鹽
-
-教育部は鹽の画を省いた俗体と研訂し、『康熙字典』も同鹽。『ゆく雲』の「𪉩花」も塩の語義。鹽は一点明朝正字で塩にも割り当てられている。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=52855>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?char=%F0%AA%89%A9&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000064/card55674.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000370/card3514.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001242/card46443.html>)・[中國哲學書電子化計劃・字書 2](<https://ctext.org/dictionary.pl?if=gb&char=𪉩>)・[漢語大字典2755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2755>)
 
 <a name="u2a571"></a>
 
