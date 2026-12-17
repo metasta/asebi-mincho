@@ -44,14 +44,6 @@
 
 漢語大字典3693頁は䌳と同じ粗絹の義に加え、別の音で剣衣の義を載せる。青空文庫の本文は「䌤〔繍〕眼兒（メジロ）」と本文と校訂を併記する。独立した語義と本文・校訂の区別を保つため、糸と爾の現形を保ちます。 [漢語大字典3693頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3693>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001408/card50161.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䌤>)
 
-<a name="u445c"></a>
-
-## 䑜 `U+445C`　（再照合前）
-
-旧資料の採用字形　䑜
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『玉篇』『集韻』にはなめる義があり、青空文庫の本文も「なめて」の用例。舌部件は味覚の舌で、檢校表の舌と𠯑の区別に対応します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䑜>)・[檢校表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=98>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[漢語大字典3142頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3142>)
-
 <a name="u4535"></a>
 
 ## 䔵 `U+4535`　（再照合前）
@@ -158,14 +150,6 @@
 
 『田舎教師』と『父の婚禮』で汲水具の「はねつるべ」を指す。教育部の研訂は白を上に持つ皋を声符とする槔を正字とし、橰を俗字とする。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=60633&q=1>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000214/card1668.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000248/card51229.html>)・[漢語大字典1387頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1387>)
 
-<a name="u6c15"></a>
-
-## 氕 `U+6C15`　（再照合前）
-
-旧資料の採用字形　氕
-
-漢語大字典2155頁・異體字字典の独立した気体名。1925年刊の『夢』では「元氕」「氕持」など、同じ植字が複数回現れる。氣への一律置換で気体名を失うため、丿を備える形を採用します。推薦形體表との違いは丿の起筆の形で、構成は一致する。 [漢語大字典2155頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2155>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=B01999>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000048/files/43464_47395.html>)・[大宅壮一文庫・雑誌目録](<https://library.kobun.or.jp/magazine.php?name=%E5%86%99%E7%9C%9F%E5%A0%B1%E7%9F%A5&type=list>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=174>)
-
 <a name="u6e7c"></a>
 
 ## 湼 `U+6E7C`　（再照合前）
@@ -254,14 +238,6 @@
 
 『伊沢蘭軒』では森鷗外が、別号「蕳斎」の表記として葌・䔵と区別し、異同を論じる。字形を指す引用に三形が必要で、艸と間を備える採用形は推薦形體表とも一致する。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=310>)
 
-<a name="u85e7"></a>
-
-## 藧 `U+85E7`　（再照合前）
-
-旧資料の採用字形　藧
-
-漢語大字典3543頁と異體字字典は『集韻』を引いて藨の義を記す。日本語本文は『草木図説』の見出しに藧を引き、別の字の誤記と説明している。引用される見出しの区別を保つため、艸と緩の形を採用します。 [漢語大字典3543頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3543>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=101202>)・[茨城県立図書館・影印](<https://digitalcollection.lib.ibaraki.ac.jp/kan-kokusho/001000102894/>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card46820.html>)
-
 <a name="u861d"></a>
 
 ## 蘝 `U+861D`　（再照合前）
@@ -285,14 +261,6 @@
 旧資料の採用字形　蹕
 
 教育部は驆を独立見出しにも載せ、用例とともに蹕と同義とする。青空文庫の本文の「駐驆」と「警驆」もその義である。足・畢の蹕を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=B05843>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=72412&la=0>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000320/card43481.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000933/card4388.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/000933/card4398.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=驆>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=269>)・[漢語大字典4866頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4866>)
-
-<a name="u9b81"></a>
-
-## 鮁 `U+9B81`　（再照合前）
-
-旧資料の採用字形　鮁
-
-漢語大字典4991頁は魚が尾を振って泳ぐさまを載せる。青空文庫の本文で大魚が「鮁狂（はねくる）」する場面に関係する。魚と犮を持つ採用形は推薦形體表と一致する。 [漢語大字典4991頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4991>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=296>)
 
 <a name="u9bd3"></a>
 
@@ -341,14 +309,6 @@
 旧資料の採用字形　𡃤
 
 異體字字典・漢語大字典では𡂖と同系。日本語資料では『喇嘛の行衛』のダライラマと佐藤垢石『鯰』のダライ湖に口・賴の形が用いられる。賴を声符とする採用形を、日本語の固有名の音写として残す。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=C18412>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000255/card47437.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001248/card46753.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡃤>)・[漢語大字典755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=755>)
-
-<a name="u21133"></a>
-
-## 𡄳 `U+21133`　（再照合前）
-
-旧資料の採用字形　𡄳
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『集韻』は薩と同音とし、青空文庫の本文では「𡄳哈嗹島」でサハリンを音写する。口に従う音写の形を維持する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡄳>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001408/card50161.html>)・[漢語大字典755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=755>)
 
 <a name="u2124f"></a>
 
@@ -406,14 +366,6 @@
 
 『漢語大字典』と『異體字字典』はともに窟の異体。同じ漢詩の「月𡻋」は月のすみかを表す「月窟」。屈を声符とする窟の既存輪郭を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡻋>)・[漢語大字典813頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=813>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card49809.html>)
 
-<a name="u221c7"></a>
-
-## 𢇇 `U+221C7`　（再照合前）
-
-旧資料の採用字形　𢇇
-
-青空文庫の本文には糸・より糸を表す独立した音義の説明がある。『說文』も織糸・杼に関する字として幺に従う形を載せる。採用形の糸に関わる構成と整合。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𢇇>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card51368.html>)・[漢語大字典1171頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1171>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
@@ -421,14 +373,6 @@
 旧資料の採用字形　𢴇
 
 『其中日記』は「𢴇拗」の傍らに「マヽ」と注記し、手偏のある字を底本どおり掲げている。意図された語は執拗と読めるが、注の対象を明示できる手偏・執の形を保持する。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/000146/card49258.html>)
-
-<a name="u235be"></a>
-
-## 𣖾 `U+235BE`　（再照合前）
-
-旧資料の採用字形　𣖾
-
-漢語大字典1351頁は鹽膚木と説明する。青空文庫の本文の「ぬるでのき」と一致し、木に従う形を採用します。 [漢語大字典1351頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1351>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001930/card58401.html>)
 
 <a name="u24529"></a>
 
@@ -477,14 +421,6 @@
 旧資料の採用字形　𤿎
 
 漢語大字典2945頁は器物にひびが入る義と、披に通じる義を分け、前者は皮に従う形もあると記す。青空文庫の本文の鐘の「𤿎裂」は前者。披と区別でき、比と皮を備えた現形を保ちます。 [漢語大字典2945頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2945>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card1916.html>)
-
-<a name="u2544e"></a>
-
-## 𥑎 `U+2544E`　（再照合前）
-
-旧資料の採用字形　𥑎
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文は『古事記』の地名「石𥑎」の引用で、石を含む形は名前の用例にも確認できる。熊と表記する資料は対照用に扱う。 [J-STAGE掲載論文](<https://www.jstage.jst.go.jp/article/nihonbungaku/61/2/61_1/_pdf/-char/ja>)・[漢語大字典2593頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2593>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001349/card51729.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001518/card51731.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001518/card51732.html>)
 
 <a name="u25500"></a>
 
@@ -549,14 +485,6 @@
 旧資料の採用字形　𧤽
 
 『漢語大字典』と『異體字字典』に独立の見出しがあります。『說文』所引の糸を巻き取る道具の義が、青空文庫の本文の白糸の「わく」に対応します。字書には角が対になる義もあり、角と閒の構成を維持する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𧤽>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000118/card613.html>)・[漢語大字典4189頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4189>)
-
-<a name="u28025"></a>
-
-## 𨀥 `U+28025`　（再照合前）
-
-旧資料の採用字形　趑
-
-漢語大字典3950頁は「𨀥跙」を「趑趄」と同じ、進みかねる義とする。『康熙字典』の趑の項も両表記を挙げる。『吉田松陰』の「ししょ」はこの語に当たり、走・次の既存の趑を採用します。 [漢語大字典3950頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3950>)・[中國哲學書電子化計劃・字書](<https://ctext.org/kangxi-zidian/156/5/zh>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001369/card51204.html>)
 
 <a name="u2822d"></a>
 
@@ -637,14 +565,6 @@
 旧資料の採用字形　鹽
 
 教育部は鹽の画を省いた俗体と研訂し、『康熙字典』も同鹽。『ゆく雲』の「𪉩花」も塩の語義。鹽は一点明朝正字で塩にも割り当てられている。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=52855>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?char=%F0%AA%89%A9&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000064/card55674.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000370/card3514.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001242/card46443.html>)・[中國哲學書電子化計劃・字書 2](<https://ctext.org/dictionary.pl?if=gb&char=𪉩>)・[漢語大字典2755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2755>)
-
-<a name="u2a3c6"></a>
-
-## 𪏆 `U+2A3C6`　（再照合前）
-
-旧資料の採用字形　𪏆
-
-『漢語大字典』は色の義と人名用法を載せます。青空文庫にも墨家の弟子「腹𪏆」の名に見えます。 [漢語大字典4899頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4899>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000051/card48312.html>)
 
 <a name="u2a571"></a>
 
