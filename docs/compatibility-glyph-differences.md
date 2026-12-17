@@ -138,16 +138,6 @@
 
 『康熙字典』は豕類を指す䝆の本形として𣊸を挙げ、『類篇』では𢑢とも書くとします。Unicodeの原字図と採用字形はともに曶と㣇に相当する構成を持ちます。両形を別字とする必要はなく、豕類を示す古い構成を保つ𣊸の字形を採用します。 [字書の該当項](https://ctext.org/kangxi-zidian/152/4/zh)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=6)
 
-<a name="u2f8a2"></a>
-
-## 㤜 `U+2F8A2`　（再照合前）
-
-正準対応先　㤜 `U+391C`
-
-旧資料の採用字形　怴
-
-『康熙字典』は㤜と怴を別項とします。『漢語大字典』は㤜を怴の訛字とし、同書所引の阮元校勘記は『公羊傳』の㤜を怴と校訂して、声符を戉と明記します。この校訂に基づき、忄＋戉を採用します。 [康熙字典・怴](https://zh.wikisource.org/wiki/康熙字典/心部/五畫)・[漢語大字典2457頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2457)・[阮元校勘記](https://www.donglishuzhai.net/chapter/10702.html)
-
 <a name="u2f8ce"></a>
 
 ## 㬙 `U+2F8CE`　（再照合前）

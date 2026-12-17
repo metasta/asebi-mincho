@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（234件）
+## 再照合済み（235件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -28,6 +28,7 @@
 | [㢧 `U+38A7`](glyph-records/01.md#u38a7) | — |
 | [㣣 `U+38E3`](glyph-records/09.md#u38e3) | [㣣 `U+2F89B`](glyph-records/09.md#u2f89b) |
 | [㤉 `U+3909`](glyph-records/01.md#u3909) | — |
+| [㤜 `U+391C`](glyph-records/23.md#u391c) | [㤜 `U+2F8A2`](glyph-records/23.md#u2f8a2) |
 | [㦣 `U+39A3`](glyph-records/01.md#u39a3) | — |
 | [㧓 `U+39D3`](glyph-records/11.md#u39d3) | — |
 | [㧡 `U+39E1`](glyph-records/01.md#u39e1) | — |
@@ -243,12 +244,11 @@
 | [𪎒 `U+2A392`](glyph-records/08.md#u2a392) | [𪎒 `U+2F88F`](glyph-records/08.md#u2f88f) |
 | [𪏆 `U+2A3C6`](glyph-records/14.md#u2a3c6) | — |
 
-## 再照合前（178件）
+## 再照合前（177件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
 | [㒻 `U+34BB`](compatibility-glyph-differences.md#u2f9ca) | [㒻 `U+2F9CA`](compatibility-glyph-differences.md#u2f9ca) |
-| [㤜 `U+391C`](compatibility-glyph-differences.md#u2f8a2) | [㤜 `U+2F8A2`](compatibility-glyph-differences.md#u2f8a2) |
 | [㬙 `U+3B19`](compatibility-glyph-differences.md#u2f8ce) | [㬙 `U+2F8CE`](compatibility-glyph-differences.md#u2f8ce) |
 | [㮝 `U+3B9D`](compatibility-glyph-differences.md#ufad2) | [㮝 `U+FAD2`](compatibility-glyph-differences.md#ufad2)・[㮝 `U+2F8E7`](compatibility-glyph-differences.md#u2f8e7) |
 | [㴳 `U+3D33`](compatibility-glyph-differences.md#u2f90a) | [㴳 `U+2F90A`](compatibility-glyph-differences.md#u2f90a) |
