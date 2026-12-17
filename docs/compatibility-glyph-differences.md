@@ -68,16 +68,6 @@
 
 『漢語大字典』『異體字字典』は𠔜を坤と同字とします。『說文解字』の坤は土と申を含みます。 [漢語大字典127頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=127)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=7770)
 
-<a name="u2f819"></a>
-
-## 仌 `U+2F819`　（再照合前）
-
-正準対応先　仌 `U+4ECC`
-
-旧資料の採用字形　冰
-
-『漢語大字典』『康熙字典』は仌を冰と同字とします。 [漢語大字典136頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=136)
-
 <a name="u2f81c"></a>
 
 ## 𩇟 `U+2F81C`　（再照合前）
@@ -128,16 +118,6 @@
 
 台湾原字の山＋由は岫の異体です。山＋田の形は別字の邦の古字に当たります。部品の配置差を本文用の形に統一する基準を適用し、推薦形體表の山偏＋由を採用します。 [字源分離の資料](https://www.unicode.org/wg2/docs/n5259-IRGN2676Disunify5CC0.pdf)・[推薦形體表28頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=29)
 
-<a name="u2f87b"></a>
-
-## 𡷤 `U+2F87B`　（再照合前）
-
-正準対応先　𡷤 `U+21DE4`
-
-旧資料の採用字形　峿
-
-『漢語大字典』は山を形容する峿と𡷤を同字とし、『異體字字典』も異体とします。 [漢語大字典799頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=799)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=57018)
-
 <a name="u2f889"></a>
 
 ## 𢆃 `U+2F889`　（再照合前）
@@ -157,16 +137,6 @@
 旧資料の採用字形　𣊸
 
 『康熙字典』は豕類を指す䝆の本形として𣊸を挙げ、『類篇』では𢑢とも書くとします。Unicodeの原字図と採用字形はともに曶と㣇に相当する構成を持ちます。両形を別字とする必要はなく、豕類を示す古い構成を保つ𣊸の字形を採用します。 [字書の該当項](https://ctext.org/kangxi-zidian/152/4/zh)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=6)
-
-<a name="u2f898"></a>
-
-## 𦇚 `U+2F898`　（再照合前）
-
-正準対応先　𦇚 `U+261DA`
-
-旧資料の採用字形　彝
-
-『漢語大字典』は𦇚を彝の古文とし、『異體字字典』も𦇚と𦇚を同じ見出しの異体に挙げます。 [漢語大字典1033頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1033)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=14002&powerMode=2&q=1)
 
 <a name="u2f8a2"></a>
 
@@ -253,16 +223,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　㺸
 
 『漢語大字典』『異體字字典』の対照表では独立見出しです。上の𠆩と下の玉が採用字形と対応します。 [一点明朝正字の異体字対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[漢語大字典1184頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1184)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=10)
-
-<a name="u2f935"></a>
-
-## 𤰶 `U+2F935`　（再照合前）
-
-正準対応先　𤰶 `U+24C36`
-
-旧資料の採用字形　申
-
-『漢語大字典』所引の『玉篇』は𤰶を申の古文とします。 [漢語大字典2712頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2712)
 
 <a name="u2f93b"></a>
 
@@ -683,16 +643,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　䬳
 
 『漢語大字典』4739頁は米粉や麦粉で作る餅の義を載せ、粄と通用する資料もあります。両形の独立した見出しと、原字図と採用字形の食・半を確認した。 [漢語大字典4739頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4739)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2fa08"></a>
-
-## 䯎 `U+2FA08`　（再照合前）
-
-正準対応先　䯎 `U+4BCE`
-
-旧資料の採用字形　骭
-
-『漢語大字典』は、すねの義で䯎を骭と同字とします。教育部『異體字字典』も䯎を骭の異体に挙げます。両符号で骨＋干を共用します。 [漢語大字典4698頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4698)・[異體字字典](https://dict.variants.moe.edu.tw/appendix.jsp?ID=3&page=691)
 
 <a name="u2fa09"></a>
 

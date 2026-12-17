@@ -62,14 +62,6 @@
 
 『漢語大字典』と『康熙字典』所引の『集韻』は塳と同字とし、塚と区別します。『近藤重藏の富士山』の駅名「大塜驛」にも見える、土と冡の形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=塜>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000237/card50033.html>)・[漢語大字典511頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=511>)
 
-<a name="u588e"></a>
-
-## 墎 `U+588E`　（再照合前）
-
-旧資料の採用字形　郭
-
-『漢語大字典』では城郭の義で郭と同字です。青空文庫の本文も城郭を築く文脈です。 [漢語大字典508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=508>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54856.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=墎>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=136>)
-
 <a name="u5a72"></a>
 
 ## 婲 `U+5A72`　（再照合前）
@@ -142,14 +134,6 @@
 
 教育部対照表の親字。青空文庫の本文は害虫の名。賊との異体関係も記録されるが、虫を下に持つ虫名の造形を推薦形體表が掲出し、輪郭も一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蠈>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54861.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=234>)・[漢語大字典3092頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3092>)
 
-<a name="u9a46"></a>
-
-## 驆 `U+9A46`　（再照合前）
-
-旧資料の採用字形　蹕
-
-教育部は驆を独立見出しにも載せ、用例とともに蹕と同義とする。青空文庫の本文の「駐驆」と「警驆」もその義である。足・畢の蹕を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=B05843>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=72412&la=0>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000320/card43481.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000933/card4388.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/000933/card4398.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=驆>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=269>)・[漢語大字典4866頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4866>)
-
 <a name="u9bd3"></a>
 
 ## 鯓 `U+9BD3`　（再照合前）
@@ -157,14 +141,6 @@
 旧資料の採用字形　鯓
 
 教育部対照表の親字。青空文庫の本文は台湾の地名「南鯤鯓」。固有名の表記に合い、輪郭が推薦形體表と一致する。 [台湾全字庫](<https://www.cns11643.gov.tw/>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001520/card56744.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=272>)
-
-<a name="u9dfc"></a>
-
-## 鷼 `U+9DFC`　（再照合前）
-
-旧資料の採用字形　鷳
-
-漢語大字典4969頁は鷴と同字とし、異體字字典は鷳の異体とする。どちらもシロキジを表す。青空文庫の本文の「白鷼亭」は鳥の名を用いた屋号。元の字形の間は門の中が日で、『說文』が声符とする閒は月を入れる。閒と鳥を持つ既存の鷳を採用します。 [漢語大字典4969頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4969>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=112835&la=0>)・[漢語多功能字庫](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%B7%B4>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000305/card50391.html>)
 
 <a name="u20e97"></a>
 
@@ -245,14 +221,6 @@
 旧資料の採用字形　𤞵
 
 『漢語大字典』は狗と同字とし、『異體字字典』は豹の待考附録字に挙げます。字書間で対応先が一つに定まらず、『新撰類聚往来』の「𤞵猪（カモシヽ）」にも見える犭と完の形を保ちます。 [漢語大字典1448頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1448>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=42769>)・[新撰類聚往来・影印](<https://adeac.jp/viewitem/miyoshi-lib/viewer/viewer/0425/index.html?p=28>)
-
-<a name="u24d9b"></a>
-
-## 𤶛 `U+24D9B`　（再照合前）
-
-旧資料の採用字形　悒
-
-漢語大字典2863頁は『字彙』の「憂う病」の義を引き、『正字通』が本来は悒に作ると記す。青空文庫の本文の漢詩も憂いを述べる文脈で、同じ音義を保つ既存の悒の輪郭を採用します。 [漢語大字典2863頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2863>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58169.html>)
 
 <a name="u24fce"></a>
 
