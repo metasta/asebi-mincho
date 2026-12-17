@@ -106,16 +106,6 @@
 
 『康熙字典』は豕類を指す䝆の本形として𣊸を挙げ、『類篇』では𢑢とも書くとします。Unicodeの原字図と採用字形はともに曶と㣇に相当する構成を持ちます。両形を別字とする必要はなく、豕類を示す古い構成を保つ𣊸の字形を採用します。 [字書の該当項](https://ctext.org/kangxi-zidian/152/4/zh)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=6)
 
-<a name="u2f8ce"></a>
-
-## 㬙 `U+2F8CE`　（再照合前）
-
-正準対応先　㬙 `U+3B19`
-
-旧資料の採用字形　㬙
-
-『異體字字典』では暐の異体。『漢語大字典』1648頁では『玉篇』の日光の義で独立見出しを立てる。Unicodeの原字図の日と爲に対し、採用字形は伝承形の爲を用いた構成です。 [漢語大字典1648頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1648)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=59952&la=0)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=7)
-
 <a name="u2f8f0"></a>
 
 ## 𣢧 `U+2F8F0`　（再照合前）
@@ -166,16 +156,6 @@
 
 『漢語大字典』所引の『正字通』は𥄳の本字を眔とします。 [漢語大字典3111頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3111)
 
-<a name="u2f958"></a>
-
-## 䄯 `U+2F958`　（再照合前）
-
-正準対応先　䄯 `U+412F`
-
-旧資料の採用字形　䄯
-
-『漢語大字典』2775頁に禾を束ねた単位と小束の義があります。Unicodeの原字図と採用字形は禾と幵を持ち、檢校表96頁の䄯の指定にも沿う。 [漢語大字典2775頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2775)・[檢校表](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=97)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
-
 <a name="u2f961"></a>
 
 ## 𥮫 `U+2F961`　（再照合前）
@@ -195,26 +175,6 @@
 旧資料の採用字形　𥲀
 
 『異體字字典』では𥲀と𥲀を見出しとし、『漢語大字典』3213頁が引く『玉篇』『正字通』は大型の笙の義を示します。巢とも通用するが、原字図と採用字形の竹冠は楽器の義で働く意味要素であり、これを持つ𥲀の字形を採用します。 [漢語大字典3213頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3213)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=11)
-
-<a name="u2f96d"></a>
-
-## 䌁 `U+2F96D`　（再照合前）
-
-正準対応先　䌁 `U+4301`
-
-旧資料の採用字形　䌁
-
-『漢語大字典』3650頁は衣服のひもの義で䙅と同じとし、別に『玉篇』の縄の義を掲げる。『康熙字典』も両義を記録する。Unicodeの原字図と採用字形はともに糸と要を持ち、衣偏と区別して独立した用法を保ちます。 [漢語大字典3650頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3650)・[字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䌁)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
-
-<a name="u2f974"></a>
-
-## 䍙 `U+2F974`　（再照合前）
-
-正準対応先　䍙 `U+4359`
-
-旧資料の採用字形　䍙
-
-『漢語大字典』3113頁は『說文解字』を引く捕鳥の網と、鳥の名など複数の義を記録する。他の音で𦋡と通じる扱いがあっても、原字図と採用字形の网と每に対応する独立見出しを維持する。 [漢語大字典3113頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3113)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=12)
 
 <a name="u2f975"></a>
 
@@ -245,16 +205,6 @@
 旧資料の採用字形　𦖨
 
 『類篇』は右が剌の𦖨を郎達切、右が刺の𦖝を七賜切とします。刺を含む台湾字源は𦖝へ分離されています。耳と剌を含む𦖨を共用します。 [類篇・耳部](https://ctext.org/wiki.pl?chapter=134005&if=gb&remap=gb)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
-
-<a name="u2f981"></a>
-
-## 䏕 `U+2F981`　（再照合前）
-
-正準対応先　䏕 `U+43D5`
-
-旧資料の採用字形　䏕
-
-『漢語大字典』2197頁は飪と同じ義に加えて肉汁の義を載せます。肉に関わる独立した用法があり、採用字形は肉系の部品と壬を備える。 [漢語大字典2197頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2197)
 
 <a name="u2f984"></a>
 
@@ -295,16 +245,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　莔
 
 『異體字字典』は𧏊を貝母を表す莔の異体とします。『說文解字』が示す艸と明の省形を含む莔を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=68490)
-
-<a name="u2f9ae"></a>
-
-## 䕝 `U+2F9AE`　（再照合前）
-
-正準対応先　䕝 `U+455D`
-
-旧資料の採用字形　䕝
-
-『康熙字典』は薬草の巨䕝と蕂に同じ黒ごまの二義を区別します。採用字形と原字図はともに艸と稱で、薬草の見出しの構成を保てる。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=䕝)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=13)
 
 <a name="u2f9c2"></a>
 
@@ -358,16 +298,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『異體字字典』は同じ形を卿と鄉の双方の異体に挙げます。𨜮の構成を保ち、最上画を檢校表の横画にするため、卿の左端全体を移した形です。 [卿の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=4968)・[鄉の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=46476)・[檢校表100頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=101)
 
-<a name="u2f9f2"></a>
-
-## 䧦 `U+2F9F2`　（再照合前）
-
-正準対応先　䧦 `U+49E6`
-
-旧資料の採用字形　䧦
-
-『漢語大字典』4475頁は春秋時代の地名の独立見出しを立て、『廣韻』の䧦と『集韻』の邑を含む別形を併記する。Unicodeの原字図と採用字形はともに阜を左に置く字書の見出しに対応し、爲を保った字形を採用します。 [漢語大字典4475頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4475)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=15)
-
 <a name="u2f9f6"></a>
 
 ## 𩅅 `U+2F9F6`　（再照合前）
@@ -377,16 +307,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　霶
 
 『漢語大字典』所引の『龍龕手鑑』は、大雨の義で𩅅を霶の俗字とします。 [漢語大字典4338頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4338)
-
-<a name="u2f9f8"></a>
-
-## 䩮 `U+2F9F8`　（再照合前）
-
-正準対応先　䩮 `U+4A6E`
-
-旧資料の採用字形　䩮
-
-『漢語大字典』4627頁は『廣韻』を引き、矢入れの胡䩮を掲げ、胡簶とも書くとします。古い文献の胡䩮に対応し、Unicodeの原字図と採用字形は矢入れの革を意味要素とします。 [漢語大字典4627頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4627)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
 <a name="u2f9fe"></a>
 
@@ -411,26 +331,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　頋
 
 『漢語大字典』は頋に「靜」の義を載せます。顧の俗字に当たる台湾字源は𮨇へ分離されています。頋の字形を共用します。 [漢語大字典4647頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4647)・[IRGの分離資料](https://www.unicode.org/irg/docs/n2786-Disunify.pdf)
-
-<a name="u2fa03"></a>
-
-## 䬳 `U+2FA03`　（再照合前）
-
-正準対応先　䬳 `U+4B33`
-
-旧資料の採用字形　䬳
-
-『漢語大字典』4739頁は米粉や麦粉で作る餅の義を載せ、粄と通用する資料もあります。両形の独立した見出しと、原字図と採用字形の食・半を確認した。 [漢語大字典4739頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4739)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2fa09"></a>
-
-## 𩬰 `U+2FA09`　（再照合前）
-
-正準対応先　𩬰 `U+29B30`
-
-旧資料の採用字形　𩬰
-
-『漢語大字典』4814頁は『玉篇』を引き、細い髪の義を載せます。採用字形とUnicodeの原字図には髟と巩の構成があります。旁の凡に相当する形を残した字形を採用します。 [漢語大字典4814頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4814)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
 
 <a name="u2fa14"></a>
 
