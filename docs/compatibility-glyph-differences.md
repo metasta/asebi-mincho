@@ -38,16 +38,6 @@
 
 『漢語大字典』1343頁は『說文解字』を引き、角で作る道具、木を意符、郤を声符とする字と説明する。原字図と採用字形に木・郤があります。 [漢語大字典1343頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1343)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/UF900.pdf#page=15)
 
-<a name="ufad5"></a>
-
-## 𥉉 `U+FAD5`　（再照合前）
-
-正準対応先　𥉉 `U+25249`
-
-旧資料の採用字形　𥉈
-
-『康熙字典』所引の『正字通』は、條を含む𥉉を𥉈の訛字とします。 [字書の該当項](https://ctext.org/dictionary.pl?char=%F0%A5%89%89&if=en)
-
 <a name="ufad9"></a>
 
 ## 龎 `U+FAD9`　（再照合前）
@@ -384,26 +374,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 『集韻』は泉の義で𣽞を厬の異体とし、『正字通』は俗字とします。『說文解字』の厂と声符の晷を含む厬を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=55013)
 
-<a name="u2f91d"></a>
-
-## 𤉣 `U+2F91D`　（再照合前）
-
-正準対応先　𤉣 `U+24263`
-
-旧資料の採用字形　災
-
-『集韻』は𤉣を災と同字とします。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𤉣)
-
-<a name="u2f91f"></a>
-
-## 𤎫 `U+2F91F`　（再照合前）
-
-正準対応先　𤎫 `U+243AB`
-
-旧資料の採用字形　光
-
-『漢語大字典』は𤎫を光の古字とします。『說文解字』が示す、人の上に火を置く構成を採用します。 [漢語大字典2397頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2397)
-
 <a name="u2f92a"></a>
 
 ## 㺬 `U+2F92A`　（再照合前）
@@ -467,16 +437,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 旧資料の採用字形　蘤
 
 『漢語大字典』『異體字字典』は𤾸を花の義の蘤に結び付けます。 [漢語大字典2839頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2839)・[異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=114605&powerMode=2)
-
-<a name="u2f942"></a>
-
-## 𥃲 `U+2F942`　（再照合前）
-
-正準対応先　𥃲 `U+250F2`
-
-旧資料の採用字形　具
-
-『漢語大字典』は𥃲を具の異体とします。下部が両手を表す具を採用します。 [漢語大字典2642頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2642)
 
 <a name="u2f943"></a>
 
@@ -692,16 +652,6 @@ Unicodeの原字図と採用字形は木・郤。『漢語大字典』1343頁が
 
 Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月偏の字源はU+4DBCに分離されています。病を表す字に対応する、内側の二画が右の縦画につながる肉月の䐋を共用します。 [IRGの字源資料](https://www.unicode.org/irg/docs/n2239-RadicalComments.pdf#page=20)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
 
-<a name="u2f987"></a>
-
-## 𦞧 `U+2F987`　（再照合前）
-
-正準対応先　𦞧 `U+267A7`
-
-旧資料の採用字形　瘤
-
-『康熙字典』所引の『字彙』は𦞧を瘤と同字とします。疒と留を含む瘤を採用します。 [字書の該当項](https://ctext.org/dictionary.pl?if=gb&char=𦞧)
-
 <a name="u2f989"></a>
 
 ## 𣎓 `U+2F989`　（再照合前）
@@ -761,16 +711,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　莔
 
 『異體字字典』は𧏊を貝母を表す莔の異体とします。『說文解字』が示す艸と明の省形を含む莔を採用します。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=68490)
-
-<a name="u2f9ad"></a>
-
-## 𦼬 `U+2F9AD`　（再照合前）
-
-正準対応先　𦼬 `U+26F2C`
-
-旧資料の採用字形　菹
-
-『漢語大字典』は野菜の漬物の義で𦼬を菹と同字とします。 [漢語大字典3527頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3527)
 
 <a name="u2f9ae"></a>
 
@@ -844,16 +784,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』は㒻を冒と同字とします。檢校表に基づき、冃と目を含む冒を採用します。 [漢語大字典1621頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1621)
 
-<a name="u2f9cb"></a>
-
-## 𧢮 `U+2F9CB`　（再照合前）
-
-正準対応先　𧢮 `U+278AE`
-
-旧資料の採用字形　䚕
-
-『漢語大字典』は見る・求める義で𧢮を䚕と同字とします。『說文解字』が示す見と声符の麗を含む䚕を採用します。 [漢語大字典3922頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3922)
-
 <a name="u2f9cc"></a>
 
 ## 𧥦 `U+2F9CC`　（再照合前）
@@ -904,16 +834,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 
 『漢語大字典』は雷の義で𨗒を霆と同字とします。『說文解字』が示す雨と声符の廷を含む霆を採用します。 [漢語大字典4330頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4330)
 
-<a name="u2f9e1"></a>
-
-## 𨗭 `U+2F9E1`　（再照合前）
-
-正準対応先　𨗭 `U+285ED`
-
-旧資料の採用字形　遺
-
-『漢語大字典』は𨗭を遺の異体とします。旁に貴を含む遺を採用します。 [漢語大字典4141頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4141)
-
 <a name="u2f9e2"></a>
 
 ## 邔 `U+2F9E2`　（再照合前）
@@ -933,16 +853,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　作字
 
 『異體字字典』は同じ形を卿と鄉の双方の異体に挙げます。𨜮の構成を保ち、最上画を檢校表の横画にするため、卿の左端全体を移した形です。 [卿の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=4968)・[鄉の異体欄](https://dict.variants.moe.edu.tw/dictView.jsp?ID=46476)・[檢校表100頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=101)
-
-<a name="u2f9ed"></a>
-
-## 𨯺 `U+2F9ED`　（再照合前）
-
-正準対応先　𨯺 `U+28BFA`
-
-旧資料の採用字形　鏢
-
-『漢語大字典』は𨯺を鏢の訛字とします。金と票を含む鏢を採用します。 [漢語大字典4605頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4605)
 
 <a name="u2f9ef"></a>
 
@@ -993,16 +903,6 @@ Unicodeの原字図の台湾字源T5-3B50は病を表します。赤を表す月
 旧資料の採用字形　䩮
 
 『漢語大字典』4627頁は『廣韻』を引き、矢入れの胡䩮を掲げ、胡簶とも書くとします。古い文献の胡䩮に対応し、Unicodeの原字図と採用字形は矢入れの革を意味要素とします。 [漢語大字典4627頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4627)・[Unicodeの原字図](https://www.unicode.org/Public/18.0.0/charts/PDF/U2F800.pdf#page=16)
-
-<a name="u2f9fb"></a>
-
-## 𩐊 `U+2F9FB`　（再照合前）
-
-正準対応先　𩐊 `U+2940A`
-
-旧資料の採用字形　齏
-
-『漢語大字典』は𩐊を齏と同字とし、『正字通』も齏を本字とします。 [漢語大字典4694頁](https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4694)
 
 <a name="u2f9fc"></a>
 
