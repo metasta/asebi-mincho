@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u3c93"></a>
-
-## 㲓 `U+3C93`　（再照合前）
-
-旧資料の採用字形　㲓
-
-漢語大字典2141頁は毛の義を記し、青空文庫の本文では「㲓毛」に「わたげ」の読みが付く。採用形も毛を意符とし、旁を戍とする。 [漢語大字典2141頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2141>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000311/card2030.html>)
-
 <a name="u3e45"></a>
 
 ## 㹅 `U+3E45`　（再照合前）
@@ -67,14 +59,6 @@
 旧資料の採用字形　䔵
 
 漢語大字典3508頁は葌・蕑との同字関係を示す。『伊沢蘭軒』は䔵と蕳・葌の書き分けそのものを論じる。艸と閑を備える形を残すと、本文で指す字を識別できる。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䔵>)
-
-<a name="u45a7"></a>
-
-## 䖧 `U+45A7`　（再照合前）
-
-旧資料の採用字形　䖧
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文は虫を列挙して音を明記し、同じ段落で毒虫を説明する。古字書は虫が刺す義を載せ、通字の蜇と義が重なる。虫・旦の見出しを保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䖧>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[漢語大字典3035頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3035>)
 
 <a name="u45f9"></a>
 
@@ -158,14 +142,6 @@
 
 『廣韻』『集韻』は㒚に通じる「人に依る」義を載せます。青空文庫には「惻懚（そくいん）」の表記も見え、忄と㥯を備えた形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=懚>)・[漢語大字典2532頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2532>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000096/card2093.html>)
 
-<a name="u6287"></a>
-
-## 抇 `U+6287`　（再照合前）
-
-旧資料の採用字形　抇
-
-墓を掘り返す義で、『荀子』正論篇の四庫全書本にも手偏の抇が見えます。推薦形體表と同じ形です。 [漢語大字典1942頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1942>)・[字書の翻刻](<https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0114%E5%86%8A.djvu/106>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000372/card42810.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=抇>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=154>)
-
 <a name="u6312"></a>
 
 ## 挒 `U+6312`　（再照合前）
@@ -173,14 +149,6 @@
 旧資料の採用字形　挒
 
 『康熙字典』は捩の通用関係と、引き離す独立した見出しの両方を載せる。青空文庫の本文は古い地名「挒（カガ）」の字自体を論じる。扌と列に従う採用形で独立見出しと引用を保つ。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=挒>)・[漢語大字典1976頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1976>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001566/card58544.html>)
-
-<a name="u69c4"></a>
-
-## 槄 `U+69C4`　（再照合前）
-
-旧資料の採用字形　槄
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。青空文庫の本文は『爾雅』の樹木名を引く。『康熙字典』の木名の用例と対応し、輪郭は推薦形體表と一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=槄>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000129/card2084.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=169>)・[漢語大字典1357頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1357>)
 
 <a name="u6a70"></a>
 
@@ -213,14 +181,6 @@
 旧資料の採用字形　漵
 
 『下谷叢話』の漢詩では水辺。教育部本文は溆を異体に挙げ、水を意符、敘を声符とする漵を水辺の義に説明する。一点明朝正字が漵に選定する潊の輪郭を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62265>)・[異體字字典 2](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=62266>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)・[漢語大字典1802頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1802>)・[漢語大字典1848頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1848>)
-
-<a name="u72bf"></a>
-
-## 犿 `U+72BF`　（再照合前）
-
-旧資料の採用字形　犿
-
-漢語大字典1433頁では獾と同じ動物名と、『莊子』の「連犿」の二義を別音で掲出。青空文庫の本文は人名「何犿」で用いる。犬偏と卞を持つ採用形は推薦形體表と一致する。 [漢語大字典1433頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1433>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000488/card52714.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=犿>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=188>)
 
 <a name="u7458"></a>
 
@@ -318,14 +278,6 @@
 
 教育部対照表の親字。青空文庫の本文は害虫の名。賊との異体関係も記録されるが、虫を下に持つ虫名の造形を推薦形體表が掲出し、輪郭も一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蠈>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54861.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=234>)・[漢語大字典3092頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3092>)
 
-<a name="u8e5a"></a>
-
-## 蹚 `U+8E5A`　（再照合前）
-
-旧資料の採用字形　蹚
-
-漢語大字典3980頁には歩くさまのほか、踏む・道を探る義がある。『康熙字典』でも別の音で距する義を挙げる。青空文庫の本文は「蹚着」の表記。足と堂を持つ推薦形體表の輪郭を採用します。 [漢語大字典3980頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3980>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蹚>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000165/card49572.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=246>)
-
 <a name="u9a46"></a>
 
 ## 驆 `U+9A46`　（再照合前）
@@ -357,14 +309,6 @@
 旧資料の採用字形　鷳
 
 漢語大字典4969頁は鷴と同字とし、異體字字典は鷳の異体とする。どちらもシロキジを表す。青空文庫の本文の「白鷼亭」は鳥の名を用いた屋号。元の字形の間は門の中が日で、『說文』が声符とする閒は月を入れる。閒と鳥を持つ既存の鷳を採用します。 [漢語大字典4969頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4969>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=112835&la=0>)・[漢語多功能字庫](<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%B7%B4>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000305/card50391.html>)
-
-<a name="u9ea3"></a>
-
-## 麣 `U+9EA3`　（再照合前）
-
-旧資料の採用字形　麣
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『類篇』を引く『康熙字典』では山羊、青空文庫の本文では獣を列挙して「やまひつじ」。鹿と嚴を備えた現形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=麣>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000035/card1577.html>)・[漢語大字典5053頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5053>)
 
 <a name="u209e9"></a>
 
@@ -501,14 +445,6 @@
 旧資料の採用字形　𢴇
 
 『其中日記』は「𢴇拗」の傍らに「マヽ」と注記し、手偏のある字を底本どおり掲げている。意図された語は執拗と読めるが、注の対象を明示できる手偏・執の形を保持する。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/000146/card49258.html>)
-
-<a name="u23161"></a>
-
-## 𣅡 `U+23161`　（再照合前）
-
-旧資料の採用字形　𣅡
-
-『漢語大字典』と『異體字字典』で独立の見出しとなり、日食の色を表します。日と夬を備えた形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𣅡>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001762/card55961.html>)・[漢語大字典1604頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1604>)
 
 <a name="u235be"></a>
 
@@ -710,14 +646,6 @@
 
 教育部・漢語大字典対照表で闃の異体。青空文庫の本文の「𨶑乎（ひつそり）」は闃の静寂の義に対応します。一点明朝正字が選ぶ門・狊の形を採用します。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=74421>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000153/card45460.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000153/card45464.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001670/card56127.html>)・[漢語大字典4391頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4391>)
 
-<a name="u295bc"></a>
-
-## 𩖼 `U+295BC`　（再照合前）
-
-旧資料の採用字形　𩖼
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『康熙字典』所引『集韻』には疾風の義があり、青空文庫の本文も風が吹き来る場面に用いる。風と弗の現形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𩖼>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001373/card55993.html>)・[漢語大字典4776頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4776>)
-
 <a name="u295d6"></a>
 
 ## 𩗖 `U+295D6`　（再照合前）
@@ -773,14 +701,6 @@
 旧資料の採用字形　𩸀
 
 漢語大字典5011頁は大型の魚と河豚に似た魚の二義を記す。青空文庫の本文の「しょうさい」は河豚を表す。魚と朋を持つ採用形で両方の義に対応する。 [漢語大字典5011頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5011>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001562/card55100.html>)
-
-<a name="u2a0c8"></a>
-
-## 𪃈 `U+2A0C8`　（再照合前）
-
-旧資料の採用字形　𪃈
-
-『漢語大字典』と『異體字字典』に独立の見出しがあります。『康熙字典』に鴨に近い水鳥の義があり、日本語の本文も鴨に似た鳥「あぢ」と明記する。契と鳥に従う形を採用します。 [中國哲學書電子化計劃・字書](<https://ctext.org/kangxi-zidian/196/9/zh>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[漢語大字典4951頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4951>)
 
 <a name="u2a269"></a>
 
