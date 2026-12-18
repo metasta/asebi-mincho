@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u41ff"></a>
-
-## 䇿 `U+41FF`　（再照合前）
-
-旧資料の採用字形　策
-
-異體字字典と『洪武正韻』が策の俗字・異体とする。青空の漢詩の「奇䇿明籌」は策略の意味。元の字形では下の箱が閉じて束になる。『說文』が策の成り立ちに示す朿を持つ、一点明朝正字が策に選んだ輪郭を採用します。 [說文解字](<https://ctext.org/shuo-wen-jie-zi/zhu-bu/zh>)・[中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=901802&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001320/card48226.html>)
-
 <a name="u4535"></a>
 
 ## 䔵 `U+4535`　（再照合前）
@@ -54,30 +46,6 @@
 
 青空文庫の本文は「やさし」と読ませ、女偏に花を付けた形だと字の構成を明記する。日本語独自の用法として、この構成を持つ形を採用します。 [Unicode符号表](<https://www.unicode.org/charts/PDF/U4E00.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48392.html>)
 
-<a name="u7458"></a>
-
-## 瑘 `U+7458`　（再照合前）
-
-旧資料の採用字形　瑘
-
-『廣韻』所引の字書は琊と通じるとする。青空文庫の本文では陸奥の郡名「瑘磨」を『延喜式』から引いて一般の表記の「耶麻」と区別し、別の作品では書名「瑯瑘代酔」に用いる。王と耶を持つ形に、地名・書名を区別して表示する用途がある。 [漢語大字典1198頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1198>)・[大日本史](<https://dainihonshi.org/shi/v/258/>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001373/card56553.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001930/card58400.html>)・[青空文庫の作品 3](<https://www.aozora.gr.jp/cards/001930/card58401.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=瑘>)
-
-<a name="u76fd"></a>
-
-## 盽 `U+76FD`　（再照合前）
-
-旧資料の採用字形　盽
-
-『集韻』は䀱に同じとする。䀱の声符の夆に対し、採用形は同音の丰を持ち、目を意味要素とする構成を保つ。青空文庫の本文に「妖しき盽」の使用例があり、字書もこの形を挙げるため、目と丰の輪郭を採用します。 [漢語大字典2644頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2644>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?id=338100&if=en>)・[中央研究院・漢字構形資料庫](<https://chardb.iis.sinica.edu.tw/meancompare/4031/76FD>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000081/card4461.html>)
-
-<a name="u78f5"></a>
-
-## 磵 `U+78F5`　（再照合前）
-
-旧資料の採用字形　磵
-
-『康熙字典』が『玉篇』を引いて谷川の義を載せ、澗と通じるとする。森鷗外の文章では人名「森田梅磵」で見えます。石と間を持つ形を人名に保つ。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=磵>)・[漢語大字典2629頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2629>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001341/card58863.html>)
-
 <a name="u7d98"></a>
 
 ## 綘 `U+7D98`　（再照合前）
@@ -102,14 +70,6 @@
 
 『伊沢蘭軒』では森鷗外が、別号「蕳斎」の表記として葌・䔵と区別し、異同を論じる。字形を指す引用に三形が必要で、艸と間を備える採用形は推薦形體表とも一致する。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=310>)
 
-<a name="u210e4"></a>
-
-## 𡃤 `U+210E4`　（再照合前）
-
-旧資料の採用字形　𡃤
-
-異體字字典・漢語大字典では𡂖と同系。日本語資料では『喇嘛の行衛』のダライラマと佐藤垢石『鯰』のダライ湖に口・賴の形が用いられる。賴を声符とする採用形を、日本語の固有名の音写として残す。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?educode=C18412>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000255/card47437.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/001248/card46753.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡃤>)・[漢語大字典755頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=755>)
-
 <a name="u2124f"></a>
 
 ## 𡉏 `U+2124F`　（再照合前）
@@ -118,14 +78,6 @@
 
 『異體字字典』は、壊れる義の圮と、橋の義の圯の双方に𡉏を挙げます。土と已を備えた形で両方の用法を保ちます。 [異體字字典](<https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%F0%A1%89%8F>)・[漢語大字典451頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=451>)
 
-<a name="u21681"></a>
-
-## 𡚁 `U+21681`　（再照合前）
-
-旧資料の採用字形　𡚁
-
-漢語大字典593頁は弊と同字とする。『古代国語の音韻に就いて』は同じ列の弊・𡚁・敝などを字形ごとに掲出する。比較対象の字形が読めるよう敝・大を持つ形を採用します。 [漢語大字典593頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=593>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000061/card510.html>)
-
 <a name="u218b3"></a>
 
 ## 𡢳 `U+218B3`　（再照合前）
@@ -133,14 +85,6 @@
 旧資料の採用字形　𡢳
 
 『漢語大字典』は母方のおじの妻を指す妗と同字とします。『万葉集』巻19・4139の「𡢳嬬（をとめ）」は少女を指し、その表記には女と感の形を保ちます。 [漢語大字典1159頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1159>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001059/files/5082_32224.html>)・[上代日本語の用例](<https://www.hiroshima-u.ac.jp/system/files/112171/ueno.pdf>)
-
-<a name="u21945"></a>
-
-## 𡥅 `U+21945`　（再照合前）
-
-旧資料の採用字形　𡥅
-
-『異體字字典』は存の小篆を楷書にした形とします。『康熙字典』は手部で、杖で掘り出す𢩯の九勿切の項にも𡥅を挙げます。扌と子の形で両方の用法を保ちます。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=10422&la=1>)・[字書の翻刻](<https://zh.wikisource.org/wiki/康熙字典/手部/三畫>)
 
 <a name="u22d07"></a>
 
@@ -157,14 +101,6 @@
 旧資料の採用字形　𤞵
 
 『漢語大字典』は狗と同字とし、『異體字字典』は豹の待考附録字に挙げます。字書間で対応先が一つに定まらず、『新撰類聚往来』の「𤞵猪（カモシヽ）」にも見える犭と完の形を保ちます。 [漢語大字典1448頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1448>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=42769>)・[新撰類聚往来・影印](<https://adeac.jp/viewitem/miyoshi-lib/viewer/viewer/0425/index.html?p=28>)
-
-<a name="u259bd"></a>
-
-## 𥦽 `U+259BD`　（再照合前）
-
-旧資料の採用字形　𥦽
-
-『康熙字典』は寔の訛りとする。『創建清眞寺碑』では異なる史料における国名の表記を比較し、『往五天竺國傳』に帰す「大𥦽」と、「大石」などの表記を並べている。本文が比較する穴・是の形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𥦽>)・[Biblissima・影印](<https://iiif.biblissima.fr/collections/manifest/b67beff5d35d9cdb45cecbdd96f0601eeea2eef8>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000372/card49147.html>)・[漢語大字典2926頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2926>)
 
 <a name="u26102"></a>
 
@@ -189,14 +125,6 @@
 旧資料の採用字形　𧋬
 
 『中華字海』は螄と同字とし、『異體字字典』は螄の待考附録字とします。石井研堂『大利根の大物釣』では巻貝の螄と別に、釣り糸を指す「𧋬（す）」「鈎𧋬（はりす）」に虫と系の形を用います。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=70159>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/860397/1/161>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/860397/1/162>)
-
-<a name="u2822d"></a>
-
-## 𨈭 `U+2822D`　（再照合前）
-
-旧資料の採用字形　𨈭
-
-『康熙字典』では聃の俗字。『隋書』百済伝や俀国伝の地名では「𨈭牟羅」「𨈭羅」と書く。青空文庫の本文も出典の用字を示す注なので、身体の「身」と冉を持つ形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𨈭>)・[韓国史データベース](<https://db.history.go.kr/diachronic/level.do?levelId=jo_013_0010_0020_0010>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001408/card50161.html>)・[漢語大字典4061頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4061>)
 
 <a name="u2871f"></a>
 
@@ -285,14 +213,6 @@
 旧資料の採用字形　𫢏
 
 『異體字字典』は低の異体に挙げます。『万葉集』の「𫢏隠去者」では、亻と弖の構成が「みちて」の訓の根拠になるため、この形を保ちます。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001059/card5082.html>)・[萬葉学会の資料](<https://www.manyou.gr.jp/SMAN_1/>)
-
-<a name="u2bfbb"></a>
-
-## 𫾻 `U+2BFBB`　（再照合前）
-
-旧資料の採用字形　𫾻
-
-『漢語大字典』と『異體字字典』は敡の異体に挙げます。青空文庫の「李𫾻河」は朝鮮の人名で、この表記に見える易と攵の形を保ちます。 [漢語大字典1571頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1571>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001913/card58143.html>)
 
 <a name="u2c11a"></a>
 
