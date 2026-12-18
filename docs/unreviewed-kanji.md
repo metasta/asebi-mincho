@@ -12,14 +12,6 @@
 
 青空文庫の本文は「やさし」と読ませ、女偏に花を付けた形だと字の構成を明記する。日本語独自の用法として、この構成を持つ形を採用します。 [Unicode符号表](<https://www.unicode.org/charts/PDF/U4E00.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card48392.html>)
 
-<a name="u7d98"></a>
-
-## 綘 `U+7D98`　（再照合前）
-
-旧資料の採用字形　綘
-
-『漢語大字典』には縫合の義で縫の異体、『正字通』の絳の項には赤色の義で絳の俗形として記載があります。糸と夆を備えた形で両方の用法を保ちます。 [漢語大字典3632頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3632>)・[異體字字典・影印](<https://dict.variants.moe.edu.tw/book_piece/037/1646355.png>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
