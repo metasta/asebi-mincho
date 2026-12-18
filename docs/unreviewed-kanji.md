@@ -4,24 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u45f9"></a>
-
-## 䗹 `U+45F9`　（再照合前）
-
-同じ正準対応先を持つ字　[䗹 `U+2F9C2`](compatibility-glyph-differences.md#u2f9c2)
-
-旧資料の採用字形　䗹
-
-『漢語大字典』では毛虫の蛓と同字です。石川啄木と德冨蘆花の作品では物音を表す「じじ」の用字で、『精選版 日本国語大辞典』にも蘆花の用例が載ります。日本語の擬音の表記を保つ形です。 [漢語大字典3095頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095>)・[日本国語大辞典](<https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000153/files/4103_9484.html>)・[青空文庫の本文 2](<https://www.aozora.gr.jp/cards/000279/files/1704_6917.html>)
-
-<a name="u585c"></a>
-
-## 塜 `U+585C`　（再照合前）
-
-旧資料の採用字形　塜
-
-『漢語大字典』と『康熙字典』所引の『集韻』は塳と同字とし、塚と区別します。『近藤重藏の富士山』の駅名「大塜驛」にも見える、土と冡の形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=塜>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000237/card50033.html>)・[漢語大字典511頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=511>)
-
 <a name="u5a72"></a>
 
 ## 婲 `U+5A72`　（再照合前）
@@ -38,22 +20,6 @@
 
 『漢語大字典』には縫合の義で縫の異体、『正字通』の絳の項には赤色の義で絳の俗形として記載があります。糸と夆を備えた形で両方の用法を保ちます。 [漢語大字典3632頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3632>)・[異體字字典・影印](<https://dict.variants.moe.edu.tw/book_piece/037/1646355.png>)
 
-<a name="u82fc"></a>
-
-## 苼 `U+82FC`　（再照合前）
-
-旧資料の採用字形　苼
-
-『集韻』は師庚切で魯の地名、儒佳切で花が垂れる義とします。『漢語大字典』にはそれぞれ笙・蕤と同字という記載があります。艸と生の形で二つの音義を保ちます。 [漢語大字典3403頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3403>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=100083&la=0>)
-
-<a name="u218b3"></a>
-
-## 𡢳 `U+218B3`　（再照合前）
-
-旧資料の採用字形　𡢳
-
-『漢語大字典』は母方のおじの妻を指す妗と同字とします。『万葉集』巻19・4139の「𡢳嬬（をとめ）」は少女を指し、その表記には女と感の形を保ちます。 [漢語大字典1159頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1159>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001059/files/5082_32224.html>)・[上代日本語の用例](<https://www.hiroshima-u.ac.jp/system/files/112171/ueno.pdf>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
@@ -61,14 +27,6 @@
 旧資料の採用字形　𢴇
 
 『其中日記』は「𢴇拗」の傍らに「マヽ」と注記し、手偏のある字を底本どおり掲げている。意図された語は執拗と読めるが、注の対象を明示できる手偏・執の形を保持する。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/000146/card49258.html>)
-
-<a name="u247b5"></a>
-
-## 𤞵 `U+247B5`　（再照合前）
-
-旧資料の採用字形　𤞵
-
-『漢語大字典』は狗と同字とし、『異體字字典』は豹の待考附録字に挙げます。字書間で対応先が一つに定まらず、『新撰類聚往来』の「𤞵猪（カモシヽ）」にも見える犭と完の形を保ちます。 [漢語大字典1448頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1448>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=42769>)・[新撰類聚往来・影印](<https://adeac.jp/viewitem/miyoshi-lib/viewer/viewer/0425/index.html?p=28>)
 
 <a name="u26102"></a>
 
@@ -85,38 +43,6 @@
 旧資料の採用字形　𦼠
 
 牧野富太郎は『新撰字鏡』の「あけび」の字としてこの形を引用し、さらに『大字典』が艸・開から成る国字とする説明を掲げる。採用形の艸・開はその構成に対応します。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001266/card46820.html>)
-
-<a name="u272ec"></a>
-
-## 𧋬 `U+272EC`　（再照合前）
-
-旧資料の採用字形　𧋬
-
-『中華字海』は螄と同字とし、『異體字字典』は螄の待考附録字とします。石井研堂『大利根の大物釣』では巻貝の螄と別に、釣り糸を指す「𧋬（す）」「鈎𧋬（はりす）」に虫と系の形を用います。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=70159>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/860397/1/161>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/860397/1/162>)
-
-<a name="u28cef"></a>
-
-## 𨳯 `U+28CEF`　（再照合前）
-
-旧資料の採用字形　𨳯
-
-『漢語大字典』では閉と同字です。『和名類聚抄』の「玉莖」条では、閉じる義と別に男性器を指す表記として門と牛の形を記します。 [漢語大字典4364頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4364>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001266/files/46820_29303.html>)
-
-<a name="u295d6"></a>
-
-## 𩗖 `U+295D6`　（再照合前）
-
-旧資料の採用字形　𩗖
-
-『集韻』は北風を表す𩗬の異体とし、観智院本『類聚名義抄』は「俗浪字」と注記します。同書は浪に「ヒタヽク」の訓を載せ、『松屋筆記』もこの訓を説明する箇所で風と良の𩗖を挙げます。両方の用法を保つ形です。 [中國哲學書電子化計劃・字書](<https://ctext.org/kangxi-zidian/182/8/zh>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/2586900/1/30>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/2586895/1/14>)・[国立国会図書館・影印 3](<https://dl.ndl.go.jp/pid/993267/1/64>)
-
-<a name="u29b21"></a>
-
-## 𩬡 `U+29B21`　（再照合前）
-
-旧資料の採用字形　𩬡
-
-『漢語大字典』は嗟との関係を記します。南方熊楠が引く『桃花影』第十回の「髮倶鬆」の直前には、髪を描写する字として髟と丘を備えた形が見えます。 [漢語大字典4813頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4813>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000093/files/52937_63370.html>)・[原典の影印](<https://upload.wikimedia.org/wikipedia/commons/3/3b/Harvard_drs_9135822_%E6%A1%83%E8%8A%B1%E5%BD%B1_%E5%8D%B7%E4%B9%8B%E5%9B%9B_%E7%AC%AC%E5%8D%81%E8%87%B3%E5%8D%81%E4%BA%8C%E5%9B%9E.pdf#page=9>)
 
 <a name="u2aae7"></a>
 
