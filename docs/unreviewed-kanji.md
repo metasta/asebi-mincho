@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u4535"></a>
-
-## 䔵 `U+4535`　（再照合前）
-
-旧資料の採用字形　䔵
-
-漢語大字典3508頁は葌・蕑との同字関係を示す。『伊沢蘭軒』は䔵と蕳・葌の書き分けそのものを論じる。艸と閑を備える形を残すと、本文で指す字を識別できる。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䔵>)
-
 <a name="u45f9"></a>
 
 ## 䗹 `U+45F9`　（再照合前）
@@ -21,14 +13,6 @@
 旧資料の採用字形　䗹
 
 『漢語大字典』では毛虫の蛓と同字です。石川啄木と德冨蘆花の作品では物音を表す「じじ」の用字で、『精選版 日本国語大辞典』にも蘆花の用例が載ります。日本語の擬音の表記を保つ形です。 [漢語大字典3095頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3095>)・[日本国語大辞典](<https://kotobank.jp/word/%E3%81%98%E3%81%98-2045736>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000153/files/4103_9484.html>)・[青空文庫の本文 2](<https://www.aozora.gr.jp/cards/000279/files/1704_6917.html>)
-
-<a name="u4787"></a>
-
-## 䞇 `U+4787`　（再照合前）
-
-旧資料の採用字形　贄
-
-『漢語大詞典』は䞇を贄と同字とし、宋刊本『資治通鑑』には同一人物の「陸䞇」「陸贄」が見えます。 [漢語大詞典と本文](<https://www.shidianguji.com/character/%E4%9E%87>)
 
 <a name="u585c"></a>
 
@@ -61,22 +45,6 @@
 旧資料の採用字形　苼
 
 『集韻』は師庚切で魯の地名、儒佳切で花が垂れる義とします。『漢語大字典』にはそれぞれ笙・蕤と同字という記載があります。艸と生の形で二つの音義を保ちます。 [漢語大字典3403頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3403>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=100083&la=0>)
-
-<a name="u8573"></a>
-
-## 蕳 `U+8573`　（再照合前）
-
-旧資料の採用字形　蕳
-
-『伊沢蘭軒』では森鷗外が、別号「蕳斎」の表記として葌・䔵と区別し、異同を論じる。字形を指す引用に三形が必要で、艸と間を備える採用形は推薦形體表とも一致する。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=310>)
-
-<a name="u2124f"></a>
-
-## 𡉏 `U+2124F`　（再照合前）
-
-旧資料の採用字形　𡉏
-
-『異體字字典』は、壊れる義の圮と、橋の義の圯の双方に𡉏を挙げます。土と已を備えた形で両方の用法を保ちます。 [異體字字典](<https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%F0%A1%89%8F>)・[漢語大字典451頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=451>)
 
 <a name="u218b3"></a>
 
@@ -126,14 +94,6 @@
 
 『中華字海』は螄と同字とし、『異體字字典』は螄の待考附録字とします。石井研堂『大利根の大物釣』では巻貝の螄と別に、釣り糸を指す「𧋬（す）」「鈎𧋬（はりす）」に虫と系の形を用います。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=70159>)・[国立国会図書館・影印](<https://dl.ndl.go.jp/pid/860397/1/161>)・[国立国会図書館・影印 2](<https://dl.ndl.go.jp/pid/860397/1/162>)
 
-<a name="u2871f"></a>
-
-## 𨜟 `U+2871F`　（再照合前）
-
-旧資料の採用字形　鄭
-
-青空文庫『現代訳論語』の同じ箇所を、『論語』憲問篇では鄭と記します。『說文解字』が声符とする奠を持つ鄭を採用します。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/001097/files/43785_58836.html>)・[論語・憲問](<https://ctext.org/analects/xian-wen/zh>)
-
 <a name="u28cef"></a>
 
 ## 𨳯 `U+28CEF`　（再照合前）
@@ -158,14 +118,6 @@
 
 『漢語大字典』は嗟との関係を記します。南方熊楠が引く『桃花影』第十回の「髮倶鬆」の直前には、髪を描写する字として髟と丘を備えた形が見えます。 [漢語大字典4813頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4813>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/000093/files/52937_63370.html>)・[原典の影印](<https://upload.wikimedia.org/wikipedia/commons/3/3b/Harvard_drs_9135822_%E6%A1%83%E8%8A%B1%E5%BD%B1_%E5%8D%B7%E4%B9%8B%E5%9B%9B_%E7%AC%AC%E5%8D%81%E8%87%B3%E5%8D%81%E4%BA%8C%E5%9B%9E.pdf#page=9>)
 
-<a name="u29ce6"></a>
-
-## 𩳦 `U+29CE6`　（再照合前）
-
-旧資料の採用字形　魑
-
-漢語大字典4723頁は魑と同字で、『龍龕手鑑』が魑の俗字とする形を引く。青空での「ちみまうりやう」もその用法。一点明朝正字の魑の輪郭を採用します。 [漢語大字典4723頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4723>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card43466.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𩳦>)
-
 <a name="u2aae7"></a>
 
 ## 𪫧 `U+2AAE7`　（再照合前）
@@ -181,22 +133,6 @@
 旧資料の採用字形　𫕟
 
 『異體字字典』は霄（空）の異体とします。菅原道真の詩句では宵（夜）に当たり、気仙沼市の地名にも「よい」の字として残るため、雨冠と月の形を保ちます。 [気仙沼市の地名一覧](https://www.kesennuma.miyagi.jp/sec/s004/020/010/010/010/010/1142644843663.html) [原典の影印](<https://upload.wikimedia.org/wikipedia/commons/0/0f/NAJDA-207-0006_%E5%92%8C%E6%BC%A2%E6%9C%97%E8%A9%A0%E9%9B%86%E6%8A%841.pdf>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001930/files/58400_69157.html>)
-
-<a name="u2b742"></a>
-
-## 𫝂 `U+2B742`　（再照合前）
-
-旧資料の採用字形　所
-
-漢語大字典21頁は所と同字とする。青空の漢文調の「嚮ニ積ム𫝂ノ粮」は連体修飾を受ける所の用例。元の字形に見える省画と比べ、戸と斤を備えた既存の所の輪郭を採用します。 [漢語大字典21頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=21>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001398/card53028.html>)
-
-<a name="u2b779"></a>
-
-## 𫝹 `U+2B779`　（再照合前）
-
-旧資料の採用字形　念
-
-『異體字字典』の対照資料では念の異体です。『失念術講義』の原本の見出しにも見え、本文では念を失うことを指します。 [国立国会図書館・影印](<https://dl.ndl.go.jp/pid/759659>)・[東洋大学・井上円了の資料](<https://www.toyo.ac.jp/dp/enryo/EducationalPrinciples/data/461/234/contents.html>)・[青空文庫の本文](<https://www.aozora.gr.jp/cards/001021/files/4852_47848.html>)
 
 <a name="u2b818"></a>
 
@@ -230,14 +166,6 @@
 
 柳田國男は「ナラの木」に当てた字鏡の字として挙げ、楢と区別する。『和製漢字の辞典』の出典と、Unicodeの日本典拠の訓も一致する。木・薪の形を採用します。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001566/card58544.html>)・[和製漢字の辞典](<https://www.ksbookshelf2.sakura.ne.jp/nozomu-oohara/WaseikanjiJiten2/WaseikanjiJiten2_4f.html>)
 
-<a name="u2c3e3"></a>
-
-## 𬏣 `U+2C3E3`　（再照合前）
-
-旧資料の採用字形　疝
-
-『大岡政談』では「𬏣癪（せんしゃく）」とする。『和製漢字の辞典』は古文書の字形資料を引き、音・義が同じ疝の異体とする。疒・山を備える既存の疝を採用します。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001529/card50685.html>)・[和製漢字の辞典](<https://www.ksbookshelf2.sakura.ne.jp/nozomu-oohara/WaseikanjiJiten2/WaseikanjiJiten2_5a.html>)
-
 <a name="u2cd69"></a>
 
 ## 𬵩 `U+2CD69`　（再照合前）
@@ -253,14 +181,6 @@
 旧資料の採用字形　𭖄
 
 柳田國男が「アクツ」の用字として挙げ、山より下にある土地を示す表記として、塙と対比する。Unicodeの日本提出字形と同様に山と下を持つ形を採用します。 [青空文庫の作品](<https://www.aozora.gr.jp/cards/001566/card58544.html>)・[Unicode符号表](<https://www.unicode.org/charts/PDF/Unicode-17.0/U170-2CEB0.pdf>)
-
-<a name="u2df78"></a>
-
-## 𭽸 `U+2DF78`　（再照合前）
-
-旧資料の採用字形　鼕
-
-異體字字典は鼕の異体とする。「太鼓が𭽸々と打ち鳴らされる」は太鼓の音を表す鼕の用法。皷に従う元の字形に対し、『說文』の鼓と声符の冬を備え、一点明朝正字が選定した鼕の輪郭を採用します。 [說文解字](<https://ctext.org/shuo-wen-jie-zi/gu-bu/zh>)・[中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=826953&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000008/card47357.html>)
 
 <a name="u2ebc7"></a>
 
