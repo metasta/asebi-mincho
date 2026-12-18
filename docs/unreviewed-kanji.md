@@ -12,14 +12,6 @@
 
 異體字字典と『洪武正韻』が策の俗字・異体とする。青空の漢詩の「奇䇿明籌」は策略の意味。元の字形では下の箱が閉じて束になる。『說文』が策の成り立ちに示す朿を持つ、一点明朝正字が策に選んだ輪郭を採用します。 [說文解字](<https://ctext.org/shuo-wen-jie-zi/zhu-bu/zh>)・[中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=901802&if=gb>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001320/card48226.html>)
 
-<a name="u4324"></a>
-
-## 䌤 `U+4324`　（再照合前）
-
-旧資料の採用字形　䌤
-
-漢語大字典3693頁は䌳と同じ粗絹の義に加え、別の音で剣衣の義を載せる。青空文庫の本文は「䌤〔繍〕眼兒（メジロ）」と本文と校訂を併記する。独立した語義と本文・校訂の区別を保つため、糸と爾の現形を保ちます。 [漢語大字典3693頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3693>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001408/card50161.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=䌤>)
-
 <a name="u4535"></a>
 
 ## 䔵 `U+4535`　（再照合前）
@@ -94,14 +86,6 @@
 
 『漢語大字典』には縫合の義で縫の異体、『正字通』の絳の項には赤色の義で絳の俗形として記載があります。糸と夆を備えた形で両方の用法を保ちます。 [漢語大字典3632頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3632>)・[異體字字典・影印](<https://dict.variants.moe.edu.tw/book_piece/037/1646355.png>)
 
-<a name="u7fd1"></a>
-
-## 翑 `U+7FD1`　（再照合前）
-
-旧資料の採用字形　翑
-
-『爾雅注疏』釋畜の両後足が白い馬を示す独立した語義が、青空文庫の本文の「翑（く）」と一致。羽と句を持つ採用形は推薦形體表と一致する。 [中國哲學書電子化計劃・本文](<https://ctext.org/wiki.pl?chapter=920744&if=en>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2537.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=214>)・[漢語大字典3566頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3566>)
-
 <a name="u82fc"></a>
 
 ## 苼 `U+82FC`　（再照合前）
@@ -117,38 +101,6 @@
 旧資料の採用字形　蕳
 
 『伊沢蘭軒』では森鷗外が、別号「蕳斎」の表記として葌・䔵と区別し、異同を論じる。字形を指す引用に三形が必要で、艸と間を備える採用形は推薦形體表とも一致する。 [青空文庫の本文](<https://www.aozora.gr.jp/cards/000129/files/2084_17397.html>)・[漢語大字典3508頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3508>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=310>)
-
-<a name="u8808"></a>
-
-## 蠈 `U+8808`　（再照合前）
-
-旧資料の採用字形　蠈
-
-教育部対照表の親字。青空文庫の本文は害虫の名。賊との異体関係も記録されるが、虫を下に持つ虫名の造形を推薦形體表が掲出し、輪郭も一致する。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=蠈>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001344/card54861.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=234>)・[漢語大字典3092頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=3092>)
-
-<a name="u9bd3"></a>
-
-## 鯓 `U+9BD3`　（再照合前）
-
-旧資料の採用字形　鯓
-
-教育部対照表の親字。青空文庫の本文は台湾の地名「南鯤鯓」。固有名の表記に合い、輪郭が推薦形體表と一致する。 [台湾全字庫](<https://www.cns11643.gov.tw/>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001520/card56744.html>)・[推薦形體表](<https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=272>)
-
-<a name="u20e97"></a>
-
-## 𠺗 `U+20E97`　（再照合前）
-
-旧資料の採用字形　𠺗
-
-漢語大字典713頁は仏教の六字真言を音写する字と、海里の旧訳を載せる。青空文庫の本文も六字真言の用法。口と迷に従う形でその音写を保てる。 [漢語大字典713頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=713>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000119/card617.html>)
-
-<a name="u21017"></a>
-
-## 𡀗 `U+21017`　（再照合前）
-
-旧資料の採用字形　𡀗
-
-漢語大字典747頁の本文は口を用いる呼吸法とし、同じ六種の呼吸法の一つとして記す。青空文庫の本文の「𡀗氣」と対応し、口と詩を持つ輪郭を採用します。 [漢語大字典747頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=747>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000051/card4331.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡀗>)
 
 <a name="u210e4"></a>
 
@@ -190,14 +142,6 @@
 
 『異體字字典』は存の小篆を楷書にした形とします。『康熙字典』は手部で、杖で掘り出す𢩯の九勿切の項にも𡥅を挙げます。扌と子の形で両方の用法を保ちます。 [異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=10422&la=1>)・[字書の翻刻](<https://zh.wikisource.org/wiki/康熙字典/手部/三畫>)
 
-<a name="u21eb8"></a>
-
-## 𡺸 `U+21EB8`　（再照合前）
-
-旧資料の採用字形　𡺸
-
-康熙字典は『字彙』に基づき耆と同音で仏典に見えるとし、『正字通』の訛字説も併記する。『古代国語の音韻に就いて』と『国語音韻の変遷』では、奈良朝の「ぎ」を表す用字として耆や祇とともに比較する。山・耆の形を保ちます。 [中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𡺸>)・[漢語大字典816頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=816>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000061/card510.html>)・[青空文庫の作品 2](<https://www.aozora.gr.jp/cards/000061/card377.html>)
-
 <a name="u22d07"></a>
 
 ## 𢴇 `U+22D07`　（再照合前）
@@ -213,22 +157,6 @@
 旧資料の採用字形　𤞵
 
 『漢語大字典』は狗と同字とし、『異體字字典』は豹の待考附録字に挙げます。字書間で対応先が一つに定まらず、『新撰類聚往来』の「𤞵猪（カモシヽ）」にも見える犭と完の形を保ちます。 [漢語大字典1448頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=1448>)・[異體字字典](<https://dict.variants.moe.edu.tw/dictView.jsp?ID=42769>)・[新撰類聚往来・影印](<https://adeac.jp/viewitem/miyoshi-lib/viewer/viewer/0425/index.html?p=28>)
-
-<a name="u24fce"></a>
-
-## 𤿎 `U+24FCE`　（再照合前）
-
-旧資料の採用字形　𤿎
-
-漢語大字典2945頁は器物にひびが入る義と、披に通じる義を分け、前者は皮に従う形もあると記す。青空文庫の本文の鐘の「𤿎裂」は前者。披と区別でき、比と皮を備えた現形を保ちます。 [漢語大字典2945頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2945>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card1916.html>)
-
-<a name="u25550"></a>
-
-## 𥕐 `U+25550`　（再照合前）
-
-旧資料の採用字形　𥕐
-
-漢語大字典2627頁で落ちる、投げる、石製の搗き具などの意味を持つ親字。2587頁は石と勺を持つ𥐝をその異体とする。青空文庫の本文に出雲国風土記の異文として石を含む形が現れ、伝本の用例も字書の石に関わる義も採用形で保持できる。 [漢語大字典2627頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2627>)・[漢語大字典2587頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=2587>)・[大阪公立大学機関リポジトリ](<https://ocu-omu.repo.nii.ac.jp/record/2017995/files/111E0000014-18-7.pdf>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/001055/card46162.html>)
 
 <a name="u259bd"></a>
 
@@ -309,14 +237,6 @@
 旧資料の採用字形　魑
 
 漢語大字典4723頁は魑と同字で、『龍龕手鑑』が魑の俗字とする形を引く。青空での「ちみまうりやう」もその用法。一点明朝正字の魑の輪郭を採用します。 [漢語大字典4723頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=4723>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000050/card43466.html>)・[中國哲學書電子化計劃・字書](<https://ctext.org/dictionary.pl?if=gb&char=𩳦>)
-
-<a name="u2a571"></a>
-
-## 𪕱 `U+2A571`　（再照合前）
-
-旧資料の採用字形　𪕱
-
-漢語大字典5091頁に「獑𪕱」が載る。青空文庫の本文も同じ語で獣の名を表す。鼠と胡に従う形を採用します。 [漢語大字典5091頁](<https://ivantsoi.myds.me/web/hydzd/orgpage.html?page=5091>)・[青空文庫の作品](<https://www.aozora.gr.jp/cards/000093/card2539.html>)
 
 <a name="u2aae7"></a>
 
