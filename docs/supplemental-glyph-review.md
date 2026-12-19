@@ -4,14 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u4bfb"></a>
-
-## 䯻 `U+4BFB`　（再照合前）
-
-旧資料の採用字形　髻
-
-『漢語大詞典』は髻と同字とする。青空文庫では「もとどり」の義。 [青空文庫の用例](https://www.aozora.gr.jp/cards/000207/card47129.html)
-
 <a name="u9222"></a>
 
 ## 鈢 `U+9222`　（再照合前）
@@ -35,30 +27,6 @@
 旧資料の採用字形　吅の下に奄
 
 『泥沼呪文』の外字注は、哭の犬を奄に換えた形とする。奄の下部は中央の曲画が上へ突き出る形とする。 [檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[推薦形體表23頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=24)・[青空文庫](https://www.aozora.gr.jp/cards/000371/files/53960_57595.html)
-
-<a name="u21071"></a>
-
-## 𡁱 `U+21071`　（再照合前）
-
-旧資料の採用字形　口＋熙
-
-『努力論』の外字注は口＋煕とする。右は一点明朝正字の熙と同じく、上に𦣝と巳、下に四点を置く。 [檢校表68頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=69)・[推薦形體表60頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=61)・[青空文庫](https://www.aozora.gr.jp/cards/000051/files/4331_42264.html)
-
-<a name="u21d67"></a>
-
-## 𡵧 `U+21D67`　（再照合前）
-
-旧資料の採用字形　山冠＋元
-
-『伊沢蘭軒』の外字注の構成を採る。下の元は二本の横画と儿から成る。 [推薦形體表10頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=11)・[推薦形體表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=60)・[青空文庫](https://www.aozora.gr.jp/cards/000129/files/2084_17397.html)
-
-<a name="u2296b"></a>
-
-## 𢥫 `U+2296B`　（再照合前）
-
-旧資料の採用字形　韻の下に心
-
-韻と心の構成を採る。音の初画は横画、曰の内側の横画は右の竪画から離し、心は四画とする。 [檢校表42頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=43)・[檢校表60頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=61)・[推薦形體表110頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=111)・[青空文庫](https://www.aozora.gr.jp/cards/000684/card4829.html)
 
 <a name="u237d7"></a>
 
@@ -348,26 +316,6 @@
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
 
-<a name="u2f861"></a>
-
-## 𡛪 `U+2F861`　（再照合前）
-
-正準対応先　𡛪 `U+216EA`
-
-旧資料の採用字形　娏
-
-『異體字字典』は正準対応先の𡛪を娏の異体とする。 [異體字字典「娏」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=82259)
-
-<a name="u2f89c"></a>
-
-## 徚 `U+2F89C`　（再照合前）
-
-正準対応先　徚 `U+5F9A`
-
-旧資料の採用字形　彳＋柬
-
-正準対応先の徚の構成を採る。柬の内側は一点明朝正字の楝と同じく独立した画とする。台湾原字の東を含む形は別の符号位置（𢔅）に分離されている。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[IRGの分離一覧](https://www.unicode.org/irg/disunified.html)
-
 <a name="u2f8b8"></a>
 
 ## 𢬌 `U+2F8B8`　（再照合前）
@@ -427,16 +375,6 @@
 旧資料の採用字形　𦟞
 
 『異體字字典』の対照表では正準対応先の𦞵の異体。『廣韻』で腫れて破れそうなさまを表す字は𦟞と書く。 [字書の対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[廣韻](https://ctext.org/text.pl?if=en&node=294447)
-
-<a name="u2f9a7"></a>
-
-## 䔫 `U+2F9A7`　（再照合前）
-
-正準対応先　䔫 `U+452B`
-
-旧資料の採用字形　蔬
-
-『異體字字典』は正準対応先の䔫を蔬の異体とする。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=-38631&la=1)
 
 <a name="u2fa13"></a>
 
