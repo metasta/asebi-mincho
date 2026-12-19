@@ -12,14 +12,6 @@
 
 玉と青の構成を採る。青の下部は中央に竪画が入る円形とする。 [檢校表50頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=51)・[檢校表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=103)・[青空文庫](https://www.aozora.gr.jp/cards/001344/card50754.html)
 
-<a name="u24f82"></a>
-
-## 𤾂 `U+24F82`　（再照合前）
-
-旧資料の採用字形　白＋宛
-
-『三国志』の外字注の構成を採る。白の初画は左下へ伸ばし、宛の宀は直点とし、その下に夕と㔾を置く。 [檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[推薦形體表26頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=27)・[青空文庫](https://www.aozora.gr.jp/cards/001562/card52417.html)
-
 <a name="u25aeb"></a>
 
 ## 𥫫 `U+25AEB`　（再照合前）
@@ -27,38 +19,6 @@
 旧資料の採用字形　竹冠＋下
 
 『支那目録學』の外字注に基づき、竹冠の下に「下」を置く。下の竪画は横画に接する位置から始まる。 [推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000284/files/2938_23816.html)
-
-<a name="u25c4c"></a>
-
-## 𥱌 `U+25C4C`　（再照合前）
-
-旧資料の採用字形　竹冠＋候
-
-『白羊宮』の外字注の構成を採る。竹冠の下の候は亻の右の短い竪画を残す。 [推薦形體表8頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=9)・[推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000150/card50558.html)
-
-<a name="u25cfd"></a>
-
-## 𥳽 `U+25CFD`　（再照合前）
-
-旧資料の採用字形　竹冠＋欺
-
-竹冠と欺の構成を採る。竹冠は左右二組、欺は其と欠から成る。 [推薦形體表51頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=52)・[推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000129/card53026.html)
-
-<a name="u26788"></a>
-
-## 𦞈 `U+26788`　（再照合前）
-
-旧資料の採用字形　肉月偏＋侯
-
-台湾全字庫が肉部に収めるため、左は内側の二横が左右の竪画に接する肉月とする。右は侯とする。 [檢校表105頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=106)・[台湾全字庫](https://www.cns11643.gov.tw/wordView.jsp?ID=686416&la=0)・[青空文庫](https://www.aozora.gr.jp/cards/001566/files/52505_50610.html)
-
-<a name="u26a40"></a>
-
-## 𦩀 `U+26A40`　（再照合前）
-
-旧資料の採用字形　舟偏＋夾
-
-台湾全字庫の舟＋夾を採る。舟の第四画は右上へ挑ね、夾は大の左右に人を置く。 [檢校表71頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=72)・[推薦形體表23頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=24)・[台湾全字庫](https://www.cns11643.gov.tw/wordView.jsp?ID=686941)
 
 <a name="u26baf"></a>
 
@@ -235,26 +195,6 @@
 旧資料の採用字形　日＋閑
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
-
-<a name="u2f954"></a>
-
-## 𥚚 `U+2F954`　（再照合前）
-
-正準対応先　𥚚 `U+2569A`
-
-旧資料の採用字形　示偏＋虍＋儿
-
-正準対応先の𥚚の構成を採る。示偏の上は横画二本、虎の脚は儿とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[檢校表74頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=75)
-
-<a name="u2f97c"></a>
-
-## 𦔣 `U+2F97C`　（再照合前）
-
-正準対応先　𦔣 `U+26523`
-
-旧資料の採用字形　耒偏＋成＋母
-
-正準対応先の𦔣の構成を採る。耒の初画は左下へ伸ばし、母の内側は二点とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表69頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=70)・[檢校表86頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=87)
 
 <a name="u2f988"></a>
 

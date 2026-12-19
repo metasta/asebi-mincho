@@ -67,7 +67,7 @@
 
 <a name="reviewed"></a>
 
-## 再照合済みの記録（379件）
+## 再照合済みの記録（386件）
 
 対象字を選ぶと、調査と判断の記録を読めます。各項の「字書の照合箇所」または「資料の照合箇所」に、調べた範囲と結果を記しました。
 
@@ -842,9 +842,23 @@
 | [𤗼 `U+245FC`](glyph-records/39.md#u245fc) | 未収録 | <img src="glyph-records/forms/245fc.svg" alt="馬酔木明朝 2.007 の𤗼" width="42" height="42"> | <img src="glyph-records/forms/245fc-next.svg" alt="𤗼の次期採用形" width="42" height="42"> |
 | [𤥭 `U+2496D`](glyph-records/39.md#u2496d) | 未収録 | <img src="glyph-records/forms/2496d.svg" alt="馬酔木明朝 2.007 の𤥭" width="42" height="42"> | <img src="glyph-records/forms/2496d-next.svg" alt="𤥭の次期採用形" width="42" height="42"> |
 
+[続けて読む　40](glyph-records/40.md)
+
+| 対象字<br>符号位置 | 一点明朝正字<br>v1.1 | 馬酔木明朝<br>2.007 | 次期採用形 |
+| --- | :---: | :---: | :---: |
+| [𤾂 `U+24F82`](glyph-records/40.md#u24f82) | 未収録 | <img src="glyph-records/forms/24f82.svg" alt="馬酔木明朝 2.007 の𤾂" width="42" height="42"> | 変更なし |
+| [𥚚 `U+2569A`](glyph-records/40.md#u2569a) | 未収録 | <img src="glyph-records/forms/2569a.svg" alt="馬酔木明朝 2.007 の𥚚" width="42" height="42"> | 変更なし |
+| [𥚚 `U+2F954`](glyph-records/40.md#u2f954) | 未収録 | <img src="glyph-records/forms/2f954.svg" alt="馬酔木明朝 2.007 の𥚚" width="42" height="42"> | 変更なし |
+| [𥱌 `U+25C4C`](glyph-records/40.md#u25c4c) | 未収録 | <img src="glyph-records/forms/25c4c.svg" alt="馬酔木明朝 2.007 の𥱌" width="42" height="42"> | 変更なし |
+| [𥳽 `U+25CFD`](glyph-records/40.md#u25cfd) | 未収録 | <img src="glyph-records/forms/25cfd.svg" alt="馬酔木明朝 2.007 の𥳽" width="42" height="42"> | 変更なし |
+| [𦔣 `U+26523`](glyph-records/40.md#u26523) | 未収録 | <img src="glyph-records/forms/26523.svg" alt="馬酔木明朝 2.007 の𦔣" width="42" height="42"> | 変更なし |
+| [𦔣 `U+2F97C`](glyph-records/40.md#u2f97c) | 未収録 | <img src="glyph-records/forms/2f97c.svg" alt="馬酔木明朝 2.007 の𦔣" width="42" height="42"> | 変更なし |
+| [𦞈 `U+26788`](glyph-records/40.md#u26788) | 未収録 | <img src="glyph-records/forms/26788.svg" alt="馬酔木明朝 2.007 の𦞈" width="42" height="42"> | 変更なし |
+| [𦩀 `U+26A40`](glyph-records/40.md#u26a40) | 未収録 | <img src="glyph-records/forms/26a40.svg" alt="馬酔木明朝 2.007 の𦩀" width="42" height="42"> | 変更なし |
+
 <a name="previous"></a>
 
-## 再照合前の記録（33件）
+## 再照合前の記録（26件）
 
 再照合前の記述は次の資料に残しました。字書の記載や判断の根拠は、再照合の結果に応じて訂正します。
 
