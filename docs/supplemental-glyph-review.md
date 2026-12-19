@@ -4,78 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u26baf"></a>
-
-## 𦮯 `U+26BAF`　（再照合前）
-
-旧資料の採用字形　草冠＋刖
-
-草冠と刖の構成を採る。草冠は四画とし、刖の月の内側の二横は右の竪画から離す。 [檢校表80頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81)・[檢校表103頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=104)・[檢校表105頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=106)・[青空文庫](https://www.aozora.gr.jp/cards/001670/card55088.html)
-
-<a name="u28506"></a>
-
-## 𨔆 `U+28506`　（再照合前）
-
-旧資料の採用字形　二点の辶＋於
-
-『二、三の山名について』の外字注にある辶＋於を採る。辶は檢校表の二点の形とし、於は方の頂を直点とする。 [檢校表85頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=86)・[推薦形體表43頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=44)・[青空文庫](https://www.aozora.gr.jp/cards/001373/files/56553_54437.html)
-
-<a name="u288c9"></a>
-
-## 𨣉 `U+288C9`　（再照合前）
-
-旧資料の採用字形　酉＋閒
-
-『俳諧大要』の同句が『墨汁一滴』では「燗せ」とある。一点明朝正字の𤏐も燗の字形を採るため、門の内側は檢校表の月とする。 [檢校表25頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=26)・[青空文庫](https://www.aozora.gr.jp/cards/000305/files/57350_60028.html)・[『墨汁一滴』](https://www.aozora.gr.jp/cards/000305/files/1897_18672.html)・[一点明朝正字の選定表](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv#L13364)
-
-<a name="u28ac3"></a>
-
-## 𨫃 `U+28AC3`　（再照合前）
-
-旧資料の採用字形　金偏＋宰
-
-『「あばた」も「えくぼ」、「えくぼ」も「あばた」』の外字注の構成を採る。宀の頂は直点、辛の初画は横画とする。 [檢校表55頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=56)・[檢校表59頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=60)・[檢校表90頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=91)・[青空文庫](https://www.aozora.gr.jp/cards/001344/card49788.html)
-
-<a name="u29170"></a>
-
-## 𩅰 `U+29170`　（再照合前）
-
-旧資料の採用字形　雨冠＋斯
-
-雨冠と斯の構成を採る。雨冠の内側は短い横画を左右に二本ずつ置き、斯は其と斤で構成する。 [檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[推薦形體表43頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=44)・[青空文庫](https://www.aozora.gr.jp/cards/000129/card2084.html)
-
-<a name="u29348"></a>
-
-## 𩍈 `U+29348`　（再照合前）
-
-旧資料の採用字形　革偏＋答
-
-革と答の構成を採る。答の亼は屋根の直下の横画を独立させ、左下へ伸びる線を一画として読める形とする。 [檢校表88頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=89)・[檢校表112頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=113)・[推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000118/card49770.html)
-
-<a name="u29d5d"></a>
-
-## 𩵝 `U+29D5D`　（再照合前）
-
-旧資料の採用字形　魚偏＋才
-
-魚と才の構成を採る。右の才は末画が竪画を横切る形とする。 [檢校表88頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=89)・[推薦形體表113頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=114)・[青空文庫](https://www.aozora.gr.jp/cards/001248/card46753.html)
-
-<a name="u29f33"></a>
-
-## 𩼳 `U+29F33`　（再照合前）
-
-旧資料の採用字形　魚偏＋監
-
-魚と監の構成を採る。魚の下は四点とし、監の右上にある下側の横画は独立させる。 [檢校表44頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=45)・[推薦形體表67頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=68)・[推薦形體表114頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=115)・[青空文庫](https://www.aozora.gr.jp/cards/001875/card59874.html)
-
-<a name="u2a0ac"></a>
-
-## 𪂬 `U+2A0AC`　（再照合前）
-
-旧資料の採用字形　虎＋鳥
-
-『十二支考』の外字注の構成を採る。虎の脚には檢校表の儿を採り、鳥の下は四点とする。 [檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[檢校表111頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=112)・[推薦形體表114頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=115)・[青空文庫](https://www.aozora.gr.jp/cards/000093/files/526_28258.html)
-
 <a name="u2a915"></a>
 
 ## 𪤕 `U+2A915`　（再照合前）
@@ -179,13 +107,3 @@
 旧資料の採用字形　日＋閑
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
-
-<a name="u2fa13"></a>
-
-## 𪈎 `U+2FA13`　（再照合前）
-
-正準対応先　𪈎 `U+2A20E`
-
-旧資料の採用字形　賴＋鳥
-
-正準対応先の𪈎の構成を採る。賴の右上は刀、貝の脚は下横から離し、鳥の下は四点とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表14頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=15)・[推薦形體表114頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=115)
