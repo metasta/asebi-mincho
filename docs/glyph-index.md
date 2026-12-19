@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（399件）
+## 再照合済み（409件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -391,8 +391,18 @@
 | [𪎒 `U+2A392`](glyph-records/08.md#u2a392) | [𪎒 `U+2F88F`](glyph-records/08.md#u2f88f) |
 | [𪏆 `U+2A3C6`](glyph-records/14.md#u2a3c6) | — |
 | [𪕱 `U+2A571`](glyph-records/31.md#u2a571) | — |
+| [𪤕 `U+2A915`](glyph-records/42.md#u2a915) | — |
+| [𪥶 `U+2A976`](glyph-records/42.md#u2a976) | — |
 | [𪫧 `U+2AAE7`](glyph-records/35.md#u2aae7) | — |
 | [𪮮 `U+2ABAE`](glyph-records/26.md#u2abae) | — |
+| [𪶦 `U+2ADA6`](glyph-records/42.md#u2ada6) | — |
+| [𪸑 `U+2AE11`](glyph-records/42.md#u2ae11) | — |
+| [𪸵 `U+2AE35`](glyph-records/42.md#u2ae35) | — |
+| [𪽶 `U+2AF76`](glyph-records/42.md#u2af76) | — |
+| [𫁹 `U+2B079`](glyph-records/42.md#u2b079) | — |
+| [𫂙 `U+2B099`](glyph-records/42.md#u2b099) | — |
+| [𫃠 `U+2B0E0`](glyph-records/42.md#u2b0e0) | — |
+| [𫑿 `U+2B47F`](glyph-records/42.md#u2b47f) | — |
 | [𫕟 `U+2B55F`](glyph-records/36.md#u2b55f) | — |
 | [𫝂 `U+2B742`](glyph-records/33.md#u2b742) | — |
 | [𫝹 `U+2B779`](glyph-records/33.md#u2b779) | — |
@@ -408,20 +418,10 @@
 | [𮯇 `U+2EBC7`](glyph-records/35.md#u2ebc7) | — |
 | [𮯎 `U+2EBCE`](glyph-records/35.md#u2ebce) | — |
 
-## 再照合前（13件）
+## 再照合前（3件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
-| [𪤕 `U+2A915`](supplemental-glyph-review.md#u2a915) | — |
-| [𪥶 `U+2A976`](supplemental-glyph-review.md#u2a976) | — |
-| [𪶦 `U+2ADA6`](supplemental-glyph-review.md#u2ada6) | — |
-| [𪸑 `U+2AE11`](supplemental-glyph-review.md#u2ae11) | — |
-| [𪸵 `U+2AE35`](supplemental-glyph-review.md#u2ae35) | — |
-| [𪽶 `U+2AF76`](supplemental-glyph-review.md#u2af76) | — |
-| [𫁹 `U+2B079`](supplemental-glyph-review.md#u2b079) | — |
-| [𫂙 `U+2B099`](supplemental-glyph-review.md#u2b099) | — |
-| [𫃠 `U+2B0E0`](supplemental-glyph-review.md#u2b0e0) | — |
-| [𫑿 `U+2B47F`](supplemental-glyph-review.md#u2b47f) | — |
 | [𫞻 `U+2B7BB`](supplemental-glyph-review.md#u2b7bb) | — |
 | [𫥇 `U+2B947`](supplemental-glyph-review.md#u2b947) | — |
 | [𭧴 `U+2D9F4`](supplemental-glyph-review.md#u2d9f4) | — |
