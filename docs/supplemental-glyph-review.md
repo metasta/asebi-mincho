@@ -236,16 +236,6 @@
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
 
-<a name="u2f911"></a>
-
-## 𣾎 `U+2F911`　（再照合前）
-
-正準対応先　𣾎 `U+23F8E`
-
-旧資料の採用字形　水偏＋亟＋灬
-
-正準対応先の𣾎の構成を採る。亟の中央の人は左下へ伸びる画と竪画の二画とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表44頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=45)
-
 <a name="u2f954"></a>
 
 ## 𥚚 `U+2F954`　（再照合前）
