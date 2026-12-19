@@ -4,62 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u237d7"></a>
-
-## 𣟗 `U+237D7`　（再照合前）
-
-旧資料の採用字形　㰘
-
-『運命』の伊王は、『明史』で伊王㰘と記される。彝の上部が彑の形となる㰘の字形を共用する。 [檢校表91頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=92)・[青空文庫](https://www.aozora.gr.jp/cards/000051/files/1452_16991.html)・[『明史』巻118](https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0299%E5%86%8A.djvu/68)
-
-<a name="u23ad4"></a>
-
-## 𣫔 `U+23AD4`　（再照合前）
-
-旧資料の採用字形　豰の左下を豖とした形
-
-符号表の字形と Unihan の18画に基づき、左下に点を含む豖を採る。 [推薦形體表241頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=242)・[推薦形體表242頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=243)・[Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/PDF/U20000.pdf)・[Unihan](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=23AD4)
-
-<a name="u241a6"></a>
-
-## 𤆦 `U+241A6`　（再照合前）
-
-旧資料の採用字形　火偏＋王
-
-『新奇談クラブ』の外字注は火＋王とする。右の王は初画を横画とし、中横を最も短くする。 [檢校表85頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=86)・[檢校表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=103)・[青空文庫](https://www.aozora.gr.jp/cards/001670/files/56129_71922.html)
-
-<a name="u24385"></a>
-
-## 𤎅 `U+24385`　（再照合前）
-
-旧資料の採用字形　熬
-
-香港中文大学『漢語多功能字庫』の異体関係に合致する。『努力論』では「烹𤎅」の字で、食材を煮る・炒る義に当たる。 [漢語多功能字庫](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/searchShuowen.php?field=1%2C2%2C3%2C4%2C5%2C6%2C7&page=4&q=%E9%BA%A5)・[青空文庫の用例](https://www.aozora.gr.jp/cards/000051/card4331.html)
-
-<a name="u243cb"></a>
-
-## 𤏋 `U+243CB`　（再照合前）
-
-旧資料の採用字形　火＋發
-
-『化銀杏』の外字注にある火＋發を採る。發は癶の左右を離し、下に弓と殳を置く。 [檢校表80頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=81)・[檢校表84頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=85)・[檢校表85頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=86)・[青空文庫](https://www.aozora.gr.jp/cards/000050/card4264.html)
-
-<a name="u245fc"></a>
-
-## 𤗼 `U+245FC`　（再照合前）
-
-旧資料の採用字形　片偏＋嗇
-
-片と嗇の構成を採る。嗇は來の省形と㐭の上部を組み、下に回を置く。 [檢校表18頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=19)・[檢校表82頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=83)・[青空文庫](https://www.aozora.gr.jp/cards/000981/card3646.html)
-
-<a name="u2496d"></a>
-
-## 𤥭 `U+2496D`　（再照合前）
-
-旧資料の採用字形　玉偏＋車
-
-玉と車の構成を採る。玉偏は中横を短くし、下横は右上へ挑ねる。 [檢校表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=103)・[推薦形體表98頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=99)・[青空文庫](https://www.aozora.gr.jp/cards/001404/card49966.html)
-
 <a name="u249ad"></a>
 
 ## 𤦭 `U+249AD`　（再照合前）
@@ -291,26 +235,6 @@
 旧資料の採用字形　日＋閑
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
-
-<a name="u2f8b8"></a>
-
-## 𢬌 `U+2F8B8`　（再照合前）
-
-正準対応先　𢬌 `U+22B0C`
-
-旧資料の採用字形　拔
-
-『異體字字典』の対照表は正準対応先の𢬌を拔の異体とする。一点明朝正字の選定表でも、同系の㧞には拔を指定する。 [字書の対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[一点明朝正字の選定表](https://github.com/epistularum/kanji-restoration/blob/v1.1/seiji.tsv)
-
-<a name="u2f8ca"></a>
-
-## 𣀊 `U+2F8CA`　（再照合前）
-
-正準対応先　𣀊 `U+2300A`
-
-旧資料の採用字形　廉＋攵
-
-正準対応先の𣀊の構成を採る。廉の内側の兼は檢校表の形とする。 [Unicode符号表](https://www.unicode.org/Public/18.0.0/charts/nameslist/2f800/)・[檢校表38頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=39)
 
 <a name="u2f911"></a>
 
