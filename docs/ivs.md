@@ -48,3 +48,13 @@ IVSによる指定は文脈による字形選択に優先します。上表か�
 
 - **芸**　[『漢字ペディア』の「芸」](https://www.kanjipedia.jp/kanji/0000365500)
 - **叱**　[『異體字字典』の「叱」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=80365)・[文化審議会国語分科会の資料](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/kokugo_59/pdf/shiryo_2.pdf#page=54)
+
+## 次期版で追加する「亘」のIVS
+
+馬酔木明朝 2.007 では「亘」「亙」ともに「亙」と表示されます。次期版でも通常の表示は同じです。「亘」の中央に「日」を置く字形は、次のIVSで指定できます。
+
+| 漢字 | 通常 | 指定後 | コピー用 | セレクタ | 指定後の字形の用例・意味 |
+| :---: | :---: | :---: | :---: | :---: | --- |
+| 亘 | <img src="ivs/4e98.svg" width="56" alt="亙"> | <img src="ivs/4e98-ivs.svg" width="56" alt="亘"> | `亘󠄀` | `U+E0100` | [「亘」（セン）](https://kotobank.jp/word/亘-493796)は、めぐる意。 |
+
+[「𠄢」「𠄢」](glyph-records/28.md#u20122)には、次期版で上表の「指定後」と同じ字形を採用します。この2字には異体字セレクタを付ける必要はありません。
