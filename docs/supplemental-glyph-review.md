@@ -4,30 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u9222"></a>
-
-## 鈢 `U+9222`　（再照合前）
-
-旧資料の採用字形　璽
-
-『異體字字典』は璽の異体とする。『支那目録學』では古い印の義。 [異體字字典](https://dict.variants.moe.edu.tw/dictView.jsp?ID=27970&la=0)・[青空文庫の用例](https://www.aozora.gr.jp/cards/000284/card2938.html)
-
-<a name="u205d5"></a>
-
-## 𠗕 `U+205D5`　（再照合前）
-
-旧資料の採用字形　冫＋夋
-
-符号表の冫＋夋を採る。冫は点と右上への挑ね、夋は允と三画の夂で構成する。 [檢校表65頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=66)・[檢校表110頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=111)・[青空文庫](https://www.aozora.gr.jp/cards/000165/card1210.html)
-
-<a name="u20f05"></a>
-
-## 𠼅 `U+20F05`　（再照合前）
-
-旧資料の採用字形　吅の下に奄
-
-『泥沼呪文』の外字注は、哭の犬を奄に換えた形とする。奄の下部は中央の曲画が上へ突き出る形とする。 [檢校表52頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=53)・[推薦形體表23頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=24)・[青空文庫](https://www.aozora.gr.jp/cards/000371/files/53960_57595.html)
-
 <a name="u237d7"></a>
 
 ## 𣟗 `U+237D7`　（再照合前）
