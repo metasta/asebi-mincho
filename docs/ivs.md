@@ -17,7 +17,7 @@
 | 予 | <img src="ivs/4e88.svg" width="56" alt="豫"> | <img src="ivs/4e88-ivs.svg" width="56" alt="予"> | `予󠄀` | `U+E0100` | 一人称の「われ」。また、「予奪」の予は授ける意。 |
 | 余 | <img src="ivs/4f59.svg" width="56" alt="餘"> | <img src="ivs/4f59-ivs.svg" width="56" alt="余"> | `余󠄀` | `U+E0100` | 一人称の「われ」。 |
 | 灯 | <img src="ivs/706f.svg" width="56" alt="燈"> | <img src="ivs/706f-ivs.svg" width="56" alt="灯"> | `灯󠄀` | `U+E0100` | 激しく燃える火。 |
-| 叱 | <img src="ivs/53f1.svg" width="56" alt="𠮟"> | <img src="ivs/53f1-ivs.svg" width="56" alt="叱"> | `叱󠄀` | `U+E0100` | 口を開くさま（カ）。「しかる」の右側を「匕」とする場合にも。 |
+| 叱 | <img src="ivs/53f1.svg" width="56" alt="𠮟"> | <img src="ivs/53f1-ivs.svg" width="56" alt="叱"> | `叱󠄀` | `U+E0100` | 口を開くさま（カ）。 |
 | 芸 | <img src="ivs/82b8.svg" width="56" alt="藝"> | <img src="ivs/82b8-ivs.svg" width="56" alt="四画の草冠の芸"> | `芸󠄂` | **`U+E0102`** | 「芸香」の芸（ウン）は香草の名。草を刈る意もある。 |
 | 欠 | <img src="ivs/6b20.svg" width="56" alt="缺"> | <img src="ivs/6b20-ivs.svg" width="56" alt="欠"> | `欠󠄀` | `U+E0100` | あくび。例「欠伸」「欠申」。 |
 | 体 | <img src="ivs/4f53.svg" width="56" alt="體"> | <img src="ivs/4f53-ivs.svg" width="56" alt="体"> | `体󠄀` | `U+E0100` | 粗末なこと、劣ること（ホン）。 |
