@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（409件）
+## 再照合済み（412件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -406,22 +406,17 @@
 | [𫕟 `U+2B55F`](glyph-records/36.md#u2b55f) | — |
 | [𫝂 `U+2B742`](glyph-records/33.md#u2b742) | — |
 | [𫝹 `U+2B779`](glyph-records/33.md#u2b779) | — |
+| [𫞻 `U+2B7BB`](glyph-records/43.md#u2b7bb) | — |
 | [𫠘 `U+2B818`](glyph-records/35.md#u2b818) | — |
 | [𫢏 `U+2B88F`](glyph-records/35.md#u2b88f) | — |
+| [𫥇 `U+2B947`](glyph-records/43.md#u2b947) | — |
 | [𫾻 `U+2BFBB`](glyph-records/32.md#u2bfbb) | — |
 | [𬄚 `U+2C11A`](glyph-records/35.md#u2c11a) | — |
 | [𬅋 `U+2C14B`](glyph-records/35.md#u2c14b) | — |
 | [𬏣 `U+2C3E3`](glyph-records/33.md#u2c3e3) | — |
 | [𬵩 `U+2CD69`](glyph-records/35.md#u2cd69) | — |
 | [𭖄 `U+2D584`](glyph-records/35.md#u2d584) | — |
+| [𭧴 `U+2D9F4`](glyph-records/43.md#u2d9f4) | — |
 | [𭽸 `U+2DF78`](glyph-records/33.md#u2df78) | — |
 | [𮯇 `U+2EBC7`](glyph-records/35.md#u2ebc7) | — |
 | [𮯎 `U+2EBCE`](glyph-records/35.md#u2ebce) | — |
-
-## 再照合前（3件）
-
-| 統合漢字 | 互換漢字 |
-| --- | --- |
-| [𫞻 `U+2B7BB`](supplemental-glyph-review.md#u2b7bb) | — |
-| [𫥇 `U+2B947`](supplemental-glyph-review.md#u2b947) | — |
-| [𭧴 `U+2D9F4`](supplemental-glyph-review.md#u2d9f4) | — |
