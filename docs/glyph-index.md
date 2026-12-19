@@ -4,7 +4,7 @@
 
 漢字または符号位置（例　`U+3515`）をページ内で検索できます。互換漢字は正規化の前後のどちらからも引けます。
 
-## 再照合済み（386件）
+## 再照合済み（389件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
@@ -281,6 +281,7 @@
 | [𤠔 `U+24814`](glyph-records/17.md#u24814) | [𤠔 `U+2F927`](glyph-records/17.md#u2f927) |
 | [𤠫 `U+2482B`](glyph-records/13.md#u2482b) | — |
 | [𤥭 `U+2496D`](glyph-records/39.md#u2496d) | — |
+| [𤦭 `U+249AD`](glyph-records/40.md#u249ad) | — |
 | [𤰶 `U+24C36`](glyph-records/23.md#u24c36) | [𤰶 `U+2F935`](glyph-records/23.md#u2f935) |
 | [𤲒 `U+24C92`](glyph-records/10.md#u24c92) | [𤲒 `U+2F937`](glyph-records/10.md#u2f937) |
 | [𤶛 `U+24D9B`](glyph-records/23.md#u24d9b) | — |
@@ -304,6 +305,7 @@
 | [𥥼 `U+2597C`](glyph-records/22.md#u2597c) | [𥥼 `U+2F95C`](glyph-records/22.md#u2f95c) |
 | [𥦽 `U+259BD`](glyph-records/32.md#u259bd) | — |
 | [𥪧 `U+25AA7`](glyph-records/25.md#u25aa7) | [𥪧 `U+2F95D`](glyph-records/25.md#u2f95d)・[𥪧 `U+2F95E`](glyph-records/25.md#u2f95e) |
+| [𥫫 `U+25AEB`](glyph-records/40.md#u25aeb) | — |
 | [𥮫 `U+25BAB`](glyph-records/30.md#u25bab) | [𥮫 `U+2F961`](glyph-records/30.md#u2f961) |
 | [𥱌 `U+25C4C`](glyph-records/40.md#u25c4c) | — |
 | [𥲀 `U+25C80`](glyph-records/29.md#u25c80) | [𥲀 `U+2F965`](glyph-records/29.md#u2f965) |
@@ -321,6 +323,7 @@
 | [𦖨 `U+265A8`](glyph-records/28.md#u265a8) | [𦖨 `U+2F97E`](glyph-records/28.md#u2f97e) |
 | [𦞈 `U+26788`](glyph-records/40.md#u26788) | — |
 | [𦞧 `U+267A7`](glyph-records/18.md#u267a7) | [𦞧 `U+2F987`](glyph-records/18.md#u2f987) |
+| [𦞵 `U+267B5`](glyph-records/40.md#u267b5) | [𦞵 `U+2F988`](glyph-records/40.md#u2f988) |
 | [𦣇 `U+268C7`](glyph-records/13.md#u268c7) | — |
 | [𦩀 `U+26A40`](glyph-records/40.md#u26a40) | — |
 | [𦬼 `U+26B3C`](glyph-records/30.md#u26b3c) | [𦬼 `U+2F997`](glyph-records/30.md#u2f997) |
@@ -395,13 +398,10 @@
 | [𮯇 `U+2EBC7`](glyph-records/35.md#u2ebc7) | — |
 | [𮯎 `U+2EBCE`](glyph-records/35.md#u2ebce) | — |
 
-## 再照合前（26件）
+## 再照合前（23件）
 
 | 統合漢字 | 互換漢字 |
 | --- | --- |
-| [𤦭 `U+249AD`](supplemental-glyph-review.md#u249ad) | — |
-| [𥫫 `U+25AEB`](supplemental-glyph-review.md#u25aeb) | — |
-| [𦞵 `U+267B5`](supplemental-glyph-review.md#u2f988) | [𦞵 `U+2F988`](supplemental-glyph-review.md#u2f988) |
 | [𦮯 `U+26BAF`](supplemental-glyph-review.md#u26baf) | — |
 | [𨔆 `U+28506`](supplemental-glyph-review.md#u28506) | — |
 | [𨣉 `U+288C9`](supplemental-glyph-review.md#u288c9) | — |

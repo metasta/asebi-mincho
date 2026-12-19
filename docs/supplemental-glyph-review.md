@@ -4,22 +4,6 @@
 
 以下は再照合前の記述です。再照合済みの字は[再照合済みの記録](glyph-differences.md#reviewed)に移しました。
 
-<a name="u249ad"></a>
-
-## 𤦭 `U+249AD`　（再照合前）
-
-旧資料の採用字形　玉偏＋青
-
-玉と青の構成を採る。青の下部は中央に竪画が入る円形とする。 [檢校表50頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=51)・[檢校表102頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/component_of_recom_inherited_glyphs-1.37.pdf#page=103)・[青空文庫](https://www.aozora.gr.jp/cards/001344/card50754.html)
-
-<a name="u25aeb"></a>
-
-## 𥫫 `U+25AEB`　（再照合前）
-
-旧資料の採用字形　竹冠＋下
-
-『支那目録學』の外字注に基づき、竹冠の下に「下」を置く。下の竪画は横画に接する位置から始まる。 [推薦形體表73頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=74)・[青空文庫](https://www.aozora.gr.jp/cards/000284/files/2938_23816.html)
-
 <a name="u26baf"></a>
 
 ## 𦮯 `U+26BAF`　（再照合前）
@@ -195,16 +179,6 @@
 旧資料の採用字形　日＋閑
 
 『北越雪譜』の外字注の構成に基づき、門の内側を木とする。「寸𭧴」は寸暇の意である。 [推薦形體表106頁](https://github.com/ichitenfont/inheritedglyphs/blob/master/table_of_recom_inherited_glyphs-1.04.pdf#page=107)・[青空文庫](https://www.aozora.gr.jp/cards/001930/card58400.html)
-
-<a name="u2f988"></a>
-
-## 𦞵 `U+2F988`　（再照合前）
-
-正準対応先　𦞵 `U+267B5`
-
-旧資料の採用字形　𦟞
-
-『異體字字典』の対照表では正準対応先の𦞵の異体。『廣韻』で腫れて破れそうなさまを表す字は𦟞と書く。 [字書の対照表](https://github.com/epistularum/kanji-restoration/tree/v1.1/source/itaiji)・[廣韻](https://ctext.org/text.pl?if=en&node=294447)
 
 <a name="u2fa13"></a>
 
