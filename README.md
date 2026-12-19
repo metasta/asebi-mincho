@@ -42,9 +42,11 @@ JIS X 0213 の第1〜第4水準の漢字をすべて収録します。Unicodeの
 | フォント名 | 採用した字形 |
 | --- | --- |
 | [一点明朝正字 v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) | 漢字と、漢字を含む「㊫」「㋿」などの記号。 |
+| [一点明朝 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 中央に「日」を置く「亘」の字形。「𠄢」「𠄢」も同じ字形です。 |
+| [I.MingVar 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 「罺」「𦌾」「䍙」と、対応する互換漢字。 |
 | [錦明朝](https://www.akenotsuki.com/eyeben/fonts/nishiki.html) 1.111 | かな・欧文・約物・記号。 |
-| [三番明朝 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | 半角カタカナ・半角約物のほか、錦明朝にない組文字「㌀」や部首記号「⺅」など。 |
-| [IPAmj明朝 006.01](https://moji.or.jp/mojikiban/font/) | 「豫」「餘」と書き分けるための「予」「余」など16字形。 |
+| [三番明朝 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | 半角カタカナ・半角約物・部首記号「⺅」など。 |
+| [IPAmj明朝 006.01](https://moji.or.jp/mojikiban/font/) | 「豫」「餘」と書き分けるための「予」「余」や、「㦣」など。 |
 
 [字形の由来](docs/sources.md)
 

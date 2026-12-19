@@ -44,9 +44,11 @@ Most kana, alphabetic characters, punctuation, and symbols come from Nishiki Min
 | Font | Glyphs used in Asebi Mincho |
 | --- | --- |
 | [I.Ming Seiji v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) | Kanji and symbols containing kanji, such as ㊫ and ㋿. |
+| [I.Ming 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | The form of 亘 with 日 in the center, also used for 𠄢 and 𠄢. |
+| [I.MingVar 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 罺, 𦌾, 䍙, and their corresponding compatibility ideographs. |
 | [Nishiki Mincho](https://www.akenotsuki.com/eyeben/fonts/nishiki.html) 1.111 | Kana, alphabetic characters, punctuation, and symbols. |
-| [Sanban Mincho 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | Halfwidth katakana and punctuation, plus characters missing from Nishiki Mincho, such as the square katakana symbol ㌀ and the radical symbol ⺅. |
-| [IPAmj Mincho 006.01](https://moji.or.jp/mojikiban/font/) | Sixteen glyphs, including 予 and 余, which can be displayed separately from 豫 and 餘. |
+| [Sanban Mincho 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | Halfwidth katakana, halfwidth punctuation, and radical symbols such as ⺅. |
+| [IPAmj Mincho 006.01](https://moji.or.jp/mojikiban/font/) | 㦣 and other forms, including 予 and 余 for use alongside 豫 and 餘. |
 
 [Glyph sources (Japanese)](docs/sources.md)
 
