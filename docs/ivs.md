@@ -50,5 +50,5 @@ IVSによる指定は文脈による字形選択に優先します。上表か�
 [旧版の資料「二つ以上の旧字をもつ漢字」](https://metasta.github.io/asebi/annex/note.html)（『新字源 改訂版』に基づく）から、15字の主な語義をまとめました。残る3字の出典は次の通りです。
 
 - **芸**　[『漢字ペディア』の「芸」](https://www.kanjipedia.jp/kanji/0000365500)
-- **叱**　[『異體字字典』の「叱」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=80365)・[文化審議会国語分科会の資料](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/kokugo_59/pdf/shiryo_2.pdf#page=54)
+- **叱**　[『異體字字典』の「叱」](https://dict.variants.moe.edu.tw/dictView.jsp?ID=80365)・[文化審議会国語分科会の資料](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/kokugo/kokugo_59/pdf/shiryo_2.pdf#page=54)
 - **亘**　[コトバンクの「亘」](https://kotobank.jp/word/亘-493796)
