@@ -2,20 +2,20 @@
 
 [English](README.en.md)
 
-馬酔木（あせび）明朝は、日本語を正字で組むための明朝体です。
+馬酔木（あせび）明朝は、日本語を正字（旧字）で表示するための明朝体です。
 
-[試し書き](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [ダウンロード](https://github.com/metasta/asebi-mincho/releases)
+[書体を見る](https://metasta.github.io/back-in-type-continued/asebi-mincho/) · [ダウンロード](https://github.com/metasta/asebi-mincho/releases)
 
-![馬酔木明朝で組んだ『夢十夜』の横組みと『みだれ髪』の縦組み。ともに総ルビ。](asebi-specimen.png)
+![馬酔木明朝で組んだ『夢十夜』の横組みと『みだれ髪』の縦組み見本](asebi-specimen.png)
 
 横組み　[夏目漱石『夢十夜』第一夜](https://www.aozora.gr.jp/cards/000148/files/799_14972.html)<br>
 縦組み　[与謝野晶子『みだれ髪』](https://www.aozora.gr.jp/cards/000885/files/51307_47033.html)
 
-入力する文字は新字のままで、「靜」や「寫」などの字形を表示します。
+「静」「写」と新字で入力すると、見本の「靜」「寫」の字形で表示されます。
 
 ## 利用方法
 
-配布ZIPを展開し、`AsebiMincho2-Light.otf` をインストールします。アプリのフォント一覧で「馬酔木明朝 2」または「Asebi Mincho 2」を選びます。旧版と併用できます。
+配布ZIPを展開し、`AsebiMincho2-Light.otf` をインストールします。
 
 ウェイトは Light、PostScript名は `AsebiMincho2-Light` です。
 
@@ -41,12 +41,12 @@ JIS X 0213 の第1〜第4水準の漢字をすべて収録します。Unicodeの
 
 | フォント名 | 採用した字形 |
 | --- | --- |
-| [一点明朝正字 v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) | 漢字と、漢字を含む「㊫」「㋿」などの記号。 |
-| [一点明朝 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 中央に「日」を置く「亘」の字形。「𠄢」「𠄢」も同じ字形です。 |
-| [I.MingVar 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 「罺」「𦌾」「䍙」と、対応する互換漢字。 |
-| [錦明朝](https://www.akenotsuki.com/eyeben/fonts/nishiki.html) 1.111 | かな・欧文・約物・記号。 |
-| [三番明朝 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | 半角カタカナ・半角約物・部首記号「⺅」など。 |
-| [IPAmj明朝 006.01](https://moji.or.jp/mojikiban/font/) | 「豫」「餘」と書き分けるための「予」「余」や、「㦣」など。 |
+| [一点明朝正字 v1.1](https://github.com/epistularum/kanji-restoration/releases/tag/v1.1) | 漢字と、漢字を含む記号 |
+| [錦明朝](https://www.akenotsuki.com/eyeben/fonts/nishiki.html) 1.111 | かな・欧文・約物・記号 |
+| [三番明朝 1.001](https://www.akenotsuki.com/eyeben/fonts/sammin.html) | 半角カタカナ・半角約物・部首記号など |
+| [一点明朝 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 一部の漢字 |
+| [I.MingVar 8.10](https://github.com/ichitenfont/I.Ming/tree/master/8.10) | 一部の漢字 |
+| [IPAmj明朝 006.01](https://moji.or.jp/mojikiban/font/) | 一部の漢字 |
 
 [字形の由来](docs/sources.md)
 
@@ -54,18 +54,15 @@ JIS X 0213 の第1〜第4水準の漢字をすべて収録します。Unicodeの
 
 ### 「旧字明朝」から「正字明朝」へ
 
-[旧版](https://metasta.github.io/asebi/)は『角川 新字源』を基準とする「旧字明朝」でした。新版では漢字の字形を一点明朝正字に準じて選び、字の成り立ちに基づく「正字明朝」としました。
+[旧版](https://metasta.github.io/asebi/)は『新字源』に基づき、かつて日本で広く通用した字形を選びました。
+新版は「一点明朝正字」に基づき、字の成り立ちを受け継ぐ字形を採用しました。両者のコンセプトの差を「旧字明朝」「正字明朝」の呼称で表現しました。
 
-基準の変更により、明朝体活字の伝統的な装飾筆画を省きました。「文」「校」で右下に伸びる画の始めにあった小さな飾り（ツメ）がその一例です。
-
-<img src="docs/asebi-editions.png" width="600" alt="旧版と新版の「文」「校」。旧版には右下に伸びる画の始めに左下に突き出すツメがあり、新版にはありません。">
-
-### 正字の組版を助ける二つの機能
+### 正字（旧字）の表示を助ける二つの機能
 
 - **[文脈による字形選択（calt）](docs/contextual-forms.md)**<br>
-  フォントが前後の文字に応じて、適切な正字の形を自動で選びます。
+  前後の文字に応じて、字の表示が変化します。「弁論」「弁別」「花弁」は「辯論」「辨別」「花瓣」と表示されます。
 - **[異体字シーケンスによる字形指定（IVS）](docs/ivs.md)**<br>
-  書き手は、通常なら別の正字で表示される漢字でも、入力した字そのものの形を指定できます。
+  異体字セレクタを使用し、語を区別して入力できます。「余」は通常「餘」と表示されますが、異体字セレクタをつけると「余」と表示されます。
 
 ## 使用許諾
 
